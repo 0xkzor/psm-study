@@ -4,7 +4,7 @@
 
 ## NATIONAL AIDS CONTROL PROGRAMME
 
-National AIDS Control Programme was launched in India in the year 1987. The Ministry of Health and Family Welfare has set up National AIDS Control Organization (NACO) as a separate wing to implement and closely monitor the various components of the programme. The aim of the programme is to prevent further transmission of HIV, to decrease [p. 505] and mortality associated with HIV infection and to rorbityath the socio-eonomic impact resulting from HIV ifllige dédion. The milestones of the programme are summarized as
+National AIDS Control Programme was launched in India in the year 1987. The Ministry of Health and Family Welfare has set up National AIDS Control Organization (NACO) as a separate wing to implement and closely monitor the various components of the programme. The aim of the programme is to prevent further transmission of HIV, to decrease [p. 505] morbidity and mortality associated with HIV infection and to minimize the socio-economic impact resulting from HIV infection.
 
 **Table 3 (p. 504): NSP 2017–25 results framework**
 
@@ -30,29 +30,49 @@ National AIDS Control Programme was launched in India in the year 1987. The Mini
 
 Source : (26)
 
-(30) : olows(130) 1986- First case of HIV detected. -AIDS Task Force set up by the ICMR. National AIDS Committee established under the Ministry of Health.
+The milestones of the programme are summarized as follows (30) :
 
-1990- Medium Term Plan launched for four states and the four metr 1992- NACP–I launched to slow down the spread of HIV infection.
+1986 – First case of HIV detected.
+
+- AIDS Task Force set up by the ICMR.
+- National AIDS Committee established under the Ministry of Health.
+
+1990 – Medium Term Plan launched for four states and the four metros.
+
+1992 – NACP–I launched to slow down the spread of HIV infection.
 
 - National AIDS Control Board constituted.
+- NACO set-up.
 
-- NACO set-up. NACP–II begins, focussing on behaviour change, 1999-N increased decentralization and NGO involvement.
+1999 – NACP–II begins, focussing on behaviour change, increased decentralization and NGO involvement.
 
-- State AIDS Control Societies established. National AIDS Control Policy adopted.
+- State AIDS Control Societies established.
 
-2002-1
+2002 – National AIDS Control Policy adopted.
 
-National Blood Policy adopted.
+- National Blood Policy adopted.
 
-Anti-retroviral treatment initiated. 2006- National Council on AIDS constituted under chairmanship of the Prime Minister.
+2004 – Anti-retroviral treatment initiated.
 
-National Policy on Paediatric ART formulated. 2007- NACP-III launched for 5 years (2007-2012). 2014- NACP-IV launched for 5 years (2012-2017). 2017- National Strategic Plan for HIV/AIDS and STIS 2017-2024 2017- NACP Phase-IV (extension) 2017-2021. 2022- NACP (2021-2026).
+2006 – National Council on AIDS constituted under chairmanship of the Prime Minister.
 
--NACP Phase- The national strategy has the following components establishment of surveillance centres to cover the whole country; identification of high-risk group and their screening; issuing specific guidelines for management of detected cases and their follow-up; formulating guidelines for blood bank, blood product manufacturers, blood donors and dialysis units; information, education, and communication activities by involving mass media and research for reduction of personal and social impact of the disease; control of sexually transmitted diseases; and condom programme.
+- National Policy on Paediatric ART formulated.
 
-The Government of India initiated programmes of prevention and raising awareness under the Medium Term Plan (1990-92), NACP-I (1992-99), NACP-II (1999-2006) and NACP-III (2007-2012). Based on the lessons learnt and achievements made in Phase I, II and III. India developed the Fourth National Programme Implementation Plan (NACP-IV, 2012-2017). Phase-IV was extended from 2017 to 2021. NACP phase–V was launched in the year 2021. The duration of phase–V is from 1st April 2021 to March 31, 2026.
+2007 – NACP–III launched for 5 years (2007–2012).
 
-### NACP Phase-V (31)
+2014 – NACP–IV launched for 5 years (2012–2017).
+
+2017 – National Strategic Plan for HIV/AIDS and STIs 2017–2024
+
+2017 – NACP Phase–IV (extension) 2017–2021.
+
+2022 – NACP Phase–V (2021–2026).
+
+The national strategy has the following components : establishment of surveillance centres to cover the whole country; identification of high-risk group and their screening; issuing specific guidelines for management of detected cases and their follow-up; formulating guidelines for blood bank, blood product manufacturers, blood donors and dialysis units; information, education, and communication activities by involving mass media and research for reduction of personal and social impact of the disease; control of sexually transmitted diseases; and condom programme.
+
+The Government of India initiated programmes of prevention and raising awareness under the Medium Term Plan (1990–92), NACP–I (1992–99), NACP–II (1999–2006) and NACP–III (2007–2012). Based on the lessons learnt and achievements made in Phase I, II and III. India developed the Fourth National Programme Implementation Plan (NACP-IV, 2012–2017). Phase–IV was extended from 2017 to 2021. NACP phase–V was launched in the year 2021. The duration of phase–V is from 1st April 2021 to March 31, 2026.
+
+### NACP Phase–V (31)
 
 The NACP Phase–V consolidates the evidence and learnings from previous phases recognizing the significant progress yet the unfinished agenda. The NACP Phase–V builds on the gamechanger initiatives of the HIV and AIDS (Prevention and Control) Act, 2017 and rules thereof, Test and Treat policy, Universal Viral Load Testing, Mission Sampark, Community-Based Screening, transition to Dolutegravir-based Treatment Regimen etc. with an integral vibrant community engagement.
 
