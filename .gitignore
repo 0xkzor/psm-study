@@ -1,0 +1,10 @@
+raw/
+_build/
+_old/
+_backup/
+*.pdf
+tools/__pycache__/
+__pycache__/
+*.pyc
+tools/STOP
+PROMPT.md

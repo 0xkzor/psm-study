@@ -1,0 +1,13 @@
+# Chapter 10: Health Care of the Community
+
+Pages are PRINTED page numbers (`[p. N]`).
+
+| File | Main headings in the file | Printed pages |
+|---|---|---|
+| ch10_01_health-care-of-the-community.md | Health Care of the Community | 706–708 |
+| ch10_02_health-for-all.md | HEALTH FOR ALL | 708–709 |
+| ch10_03_health-care-delivery.md | HEALTH CARE DELIVERY; THE MODEL; RESOURCES | 709–714 |
+| ch10_04_health-care-systems.md | HEALTH CARE SYSTEMS; 1. PUBLIC HEALTH SECTOR; 2. PRIVATE SECTOR; 3. INDIGENOUS SYSTEMS OF MEDICINE; 5. NATIONAL HEALTH PROGRAMMES; PRIMARY HEALTH CARE IN INDIA; VILLAGE LEVEL | 714–716 |
+| ch10_05_indian-public-health-standards.md | INDIAN PUBLIC HEALTH STANDARDS AT PRIMARY HEALTH CARE LEVEL (2022); CITIZEN'S CHARTER (32); (HWC-PHC/HWC-UPHC/24*7 UPHC*); CITIZEN'S CHARTER | 716–726 |
+| ch10_06_job-description-of-members.md | JOB DESCRIPTION OF MEMBERS OF THE HEALTH TEAM; HEALTH WORKER FEMALE (ANM); HEALTH WORKER MALE (HWM) (33) | 726–733 |
+| ch10_07_health-insurance.md | HEALTH INSURANCE; OTHER AGENCIES; PRIVATE AGENCIES; INDIGENOUS SYSTEMS OF MEDICINE; VOLUNTARY HEALTH AGENCIES; HEALTH PROGRAMMES IN INDIA | 733–736 |

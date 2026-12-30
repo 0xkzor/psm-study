@@ -1,0 +1,26 @@
+chapter,title,folder,pdf_first,pdf_last,printed_first,printed_last,files
+1,Man and Medicine: Towards Health for All,book/01-man-and-medicine-towards-health-for-all/,13,24,1,12,3
+2,Concept of Health and Disease,book/02-concept-of-health-and-disease/,25,71,13,59,16
+3,Principles of Epidemiology and Epidemiologic Methods,book/03-principles-of-epidemiology-and-epidemiol/,72,162,60,150,28
+4,Screening for Disease,book/04-screening-for-disease/,163,170,151,158,4
+5,Epidemiology of Communicable Diseases,book/05-epidemiology-of-communicable-diseases/,171,432,159,420,73
+6,Epidemiology of Chronic Non-communicable Diseases and Conditions,book/06-epidemiology-of-chronic-non-communicable/,433,492,421,480,17
+7,Health Programmes in India,book/07-health-programmes-in-india/,493,577,481,565,21
+8,Demography and Family Planning,book/08-demography-and-family-planning/,578,619,566,607,13
+9,"Preventive Medicine in Obstetrics, Paediatrics and Geriatrics",book/09-preventive-medicine-in-obstetrics-paedia/,620,717,608,705,27
+10,Health Care of the Community,book/10-health-care-of-the-community/,718,748,706,736,7
+11,Nutrition and Health,book/11-nutrition-and-health/,749,810,737,798,15
+12,Medicine and Social Sciences,book/12-medicine-and-social-sciences/,811,847,799,835,13
+13,Tribal Health in India,book/13-tribal-health-in-india/,848,851,836,839,1
+14,Sustainable Development Goals,book/14-sustainable-development-goals/,852,859,840,847,1
+15,Environment and Health,book/15-environment-and-health/,860,942,848,930,27
+16,Hospital Waste Management,book/16-hospital-waste-management/,943,948,931,936,1
+17,Disaster Management,book/17-disaster-management/,949,957,937,945,2
+18,Occupational Health,book/18-occupational-health/,958,974,946,962,8
+19,Genetics and Health,book/19-genetics-and-health/,975,984,963,972,4
+20,Mental Health,book/20-mental-health/,985,994,973,982,2
+21,Health Information and Basic Medical Statistics,book/21-health-information-and-basic-medical-sta/,995,1009,983,997,4
+22,Communication for Health Education,book/22-communication-for-health-education/,1010,1024,998,1011,4
+23,Health Planning and Management,book/23-health-planning-and-management/,1025,1040,1012,1027,6
+24,Essential Medicines and Counterfeit Medicines,book/24-essential-medicines-and-counterfeit-medi/,1041,1053,1028,1040,3
+25,International Health,book/25-international-health/,1054,1061,1041,1048,3

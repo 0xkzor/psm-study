@@ -1,0 +1,6015 @@
+{
+"43": {
+"drop": [],
+"add": [
+{
+"kind": "box",
+"num": "",
+"box": [
+48,
+320,
+1119,
+1430
+]
+}
+]
+},
+"54": {
+"drop": [],
+"add": [
+{
+"kind": "fig",
+"num": "8",
+"box": [
+100,
+78,
+1105,
+768
+],
+"title": "Natural history of disease (From Preventive Medicine for the Doctor in His Community, by Leavell & Clark with permission of McGraw-Hill Book Co.)"
+}
+]
+},
+"58": {
+"drop": [],
+"add": [
+{
+"kind": "fig",
+"num": "10",
+"box": [
+60,
+815,
+560,
+1185
+],
+"title": "The Iceberg of disease"
+}
+]
+},
+"64": {
+"drop": [],
+"add": [
+{
+"kind": "fig",
+"num": "12",
+"box": [
+45,
+540,
+1150,
+1452
+],
+"title": "Top 10 causes of death, by World Bank income group, in 2000, 2019, 2020 and 2021"
+}
+]
+},
+"104": {
+"drop": [],
+"add": [
+{
+"kind": "fig",
+"num": "10",
+"box": [
+125,
+62,
+1125,
+628
+],
+"title": "Schematic diagram of the design of concurrent parallel and cross-over controlled therapeutic trials (73)"
+}
+]
+},
+"29": {
+"drop": [],
+"add": [
+{
+"kind": "fig",
+"num": "1",
+"box": [
+40,
+1112,
+1105,
+1465
+],
+"title": "Calculating the Human Development Index"
+}
+]
+},
+"131": {
+"drop": [],
+"add": [
+{
+"kind": "fig",
+"num": "x1",
+"box": [
+10,
+130,
+545,
+690
+],
+"title": "Cold chain equipment (chart)"
+}
+]
+},
+"133": {
+"drop": [],
+"add": [
+{
+"kind": "fig",
+"num": "23",
+"box": [
+320,
+355,
+890,
+1370
+],
+"title": "Open Vial Policy 2015"
+}
+]
+},
+"134": {
+"drop": [],
+"add": [
+{
+"kind": "fig",
+"num": "24",
+"box": [
+60,
+1005,
+1160,
+1500
+],
+"title": "VVM showing colour change sequence and interpretation"
+},
+{
+"kind": "fig",
+"num": "25",
+"box": [
+645,
+160,
+1110,
+640
+],
+"title": "Location of VVMs on ampoules and vials"
+}
+]
+},
+"149": {
+"drop": [],
+"add": [
+{
+"kind": "table",
+"num": "43",
+"box": [
+45,
+70,
+1140,
+1450
+],
+"title": "WHO Recommendations for Routine Immunizations for Children (updated April 2018)"
+}
+]
+},
+"150": {
+"drop": [],
+"add": [
+{
+"kind": "table",
+"num": "44",
+"box": [
+60,
+383,
+1085,
+1440
+],
+"title": "Immunization of health care workers"
+}
+]
+},
+"168": {
+"drop": [],
+"add": [
+{
+"kind": "table",
+"num": "7",
+"box": [
+40,
+1060,
+1155,
+1490
+],
+"title": "Predictive value of a positive gram-stained cervical smear test"
+}
+]
+},
+"170": {
+"drop": [],
+"add": [
+{
+"kind": "table",
+"num": "8",
+"box": [
+50,
+52,
+580,
+712
+],
+"title": "Some screening tests"
+}
+]
+},
+"115": {
+"drop": [],
+"add": [
+{
+"kind": "fig",
+"num": "16",
+"box": [
+15,
+60,
+1125,
+272
+],
+"title": "Chain of Infection"
+}
+]
+},
+"119": {
+"drop": [],
+"add": [
+{
+"kind": "fig",
+"num": "18",
+"box": [
+15,
+1085,
+1110,
+1435
+],
+"title": "Showing incubation periods (Ref. 3)"
+}
+]
+},
+"121": {
+"drop": [],
+"add": [
+{
+"kind": "fig",
+"num": "19",
+"box": [
+565,
+70,
+1100,
+298
+],
+"title": "The primary response"
+}
+]
+},
+"127": {
+"drop": [],
+"add": [
+{
+"kind": "fig",
+"num": "20",
+"box": [
+8,
+55,
+560,
+530
+],
+"title": "Recommended route of administration of vaccines"
+},
+{
+"kind": "fig",
+"num": "21",
+"box": [
+562,
+75,
+1100,
+532
+],
+"title": "Technique of giving vaccine injection"
+}
+]
+},
+"142": {
+"drop": [],
+"add": [
+{
+"kind": "fig",
+"num": "27",
+"box": [
+15,
+890,
+1150,
+1528
+],
+"title": "Identifying cause of AEFI cluster"
+},
+{
+"kind": "table",
+"num": "",
+"box": [
+65,
+338,
+612,
+885
+],
+"title": "Events that should be reported after immunization"
+},
+{
+"kind": "table",
+"num": "",
+"box": [
+628,
+78,
+1145,
+462
+],
+"title": "Events that should be reported after immunization, right-hand part"
+}
+]
+},
+"158": {
+"drop": [],
+"add": [
+{
+"kind": "fig",
+"num": "28",
+"box": [
+630,
+862,
+1112,
+1412
+],
+"title": "Hand washing technique with soap and water"
+}
+]
+},
+"138": {
+"drop": [],
+"add": [
+{
+"kind": "table",
+"num": "",
+"box": [
+95,
+122,
+1140,
+1470
+],
+"title": "Case definitions and treatments of adverse events following immunization (115, 130)"
+}
+]
+},
+"139": {
+"drop": [],
+"add": [
+{
+"kind": "table",
+"num": "",
+"box": [
+30,
+88,
+1105,
+1318
+],
+"title": "Case definitions and treatments of adverse events following immunization, continued"
+}
+]
+},
+"136": {
+"drop": [],
+"add": [
+{
+"kind": "table",
+"num": "35",
+"box": [
+612,
+60,
+1120,
+1188
+],
+"title": "Common, minor vaccine reactions"
+}
+]
+},
+"200": {
+"drop": [],
+"add": [
+{
+"kind": "fig",
+"num": "1",
+"box": [
+40,
+1010,
+1190,
+1545
+],
+"title": "Comparison of previous and revised classification and treatment of childhood pneumonia at health facility"
+}
+]
+},
+"206": {
+"drop": [],
+"add": [
+{
+"kind": "table",
+"num": "1",
+"box": [
+90,
+1100,
+1220,
+1520
+],
+"title": "Symptoms and risk factors associated with COVID-19"
+}
+]
+},
+"207": {
+"drop": [],
+"add": [
+{
+"kind": "table",
+"num": "2",
+"box": [
+5,
+90,
+1140,
+1530
+],
+"title": "COVID-19 disease severity"
+}
+]
+},
+"213": {
+"drop": [],
+"add": [
+{
+"kind": "fig",
+"num": "2",
+"box": [
+5,
+90,
+1190,
+1548
+],
+"title": "Comprehensive guidelines for management of COVID-19 in children and adolescents (below 18 years) (Revised on 17.01.2022)"
+}
+]
+},
+"214": {
+"drop": [],
+"add": [
+{
+"kind": "fig",
+"num": "3",
+"box": [
+120,
+800,
+1240,
+1562
+],
+"title": "Revised discharge policy for COVID-19"
+}
+]
+},
+"232": {
+"drop": [],
+"add": [
+{
+"kind": "fig",
+"num": "2",
+"box": [
+60,
+610,
+1240,
+1520
+],
+"title": "Diagnostic algorithm for pulmonary TB"
+}
+]
+},
+"235": {
+"drop": [],
+"add": [
+{
+"kind": "table",
+"num": "",
+"box": [
+0,
+85,
+575,
+565
+],
+"title": "Medicines recommended for use in longer MDR-TB regimens"
+},
+{
+"kind": "fig",
+"num": "3",
+"box": [
+0,
+630,
+1200,
+1490
+],
+"title": "Integrated drug resistant TB algorithm (2019)"
+}
+]
+},
+"242": {
+"drop": [],
+"add": [
+{
+"kind": "fig",
+"num": "4",
+"box": [
+85,
+805,
+1240,
+1500
+],
+"title": "Algorithm for paediatric pulmonary tuberculosis"
+}
+]
+},
+"244": {
+"drop": [],
+"add": [
+{
+"kind": "fig",
+"num": "5",
+"box": [
+115,
+775,
+690,
+1435
+],
+"title": "Management of MDR-TB patients during pregnancy"
+}
+]
+},
+"248": {
+"drop": [],
+"add": [
+{
+"kind": "fig",
+"num": "6",
+"box": [
+90,
+100,
+1240,
+815
+],
+"title": "Algorithm for TB screening and TPT in India (68)"
+},
+{
+"kind": "table",
+"num": "",
+"box": [
+85,
+1165,
+680,
+1540
+],
+"title": "TPT treatment options"
+}
+]
+},
+"250": {
+"drop": [],
+"add": [
+{
+"kind": "table",
+"num": "",
+"box": [
+690,
+255,
+1250,
+500
+],
+"title": "India estimates of TB cases attributable to selected comorbidities, 2021"
+}
+]
+},
+"256": {
+"drop": [],
+"add": [
+{
+"kind": "fig",
+"num": "1",
+"box": [
+85,
+1190,
+1240,
+1522
+],
+"title": "The time-bound endgame objectives"
+}
+]
+},
+"258": {
+"drop": [],
+"add": [
+{
+"kind": "table",
+"num": "",
+"box": [
+690,
+92,
+1240,
+955
+],
+"title": "Surveillance indicators (10)"
+}
+]
+},
+"268": {
+"drop": [],
+"add": [
+{
+"kind": "fig",
+"num": "2",
+"box": [
+110,
+775,
+1240,
+1480
+],
+"title": "Course of a typical acute hepatitis B"
+}
+]
+},
+"269": {
+"drop": [],
+"add": [
+{
+"kind": "table",
+"num": "2",
+"box": [
+0,
+1145,
+1180,
+1515
+],
+"title": "Common serologic patterns"
+}
+]
+},
+"272": {
+"drop": [],
+"add": [
+{
+"kind": "fig",
+"num": "3",
+"box": [
+45,
+70,
+1245,
+1512
+],
+"title": "Algorithm on managing people with chronic hepatitis B infection"
+}
+]
+},
+"273": {
+"drop": [],
+"add": [
+{
+"kind": "fig",
+"num": "4",
+"box": [
+35,
+85,
+1205,
+1515
+],
+"title": "Algorithm for testing and treatment of HCV"
+}
+]
+},
+"279": {
+"drop": [],
+"add": [
+{
+"kind": "table",
+"num": "6",
+"box": [
+0,
+85,
+1150,
+895
+],
+"title": "Nomenclature and definitions of hepatitis"
+}
+]
+},
+"280": {
+"drop": [],
+"add": [
+{
+"kind": "table",
+"num": "1",
+"box": [
+690,
+940,
+1245,
+1515
+],
+"title": "Infectious causes of diarrhoea"
+}
+]
+},
+"286": {
+"drop": [],
+"add": [
+{
+"kind": "fig",
+"num": "1",
+"box": [
+100,
+85,
+1245,
+840
+],
+"title": "Integrated global action plan for the prevention and control of pneumonia and diarrhoea"
+}
+]
+},
+"308": {
+"drop": [],
+"add": [
+{
+"kind": "fig",
+"num": "1",
+"box": [
+75,
+1105,
+1245,
+1548
+],
+"title": "Manifestations of the dengue virus infection"
+}
+]
+},
+"311": {
+"drop": [],
+"add": [
+{
+"kind": "fig",
+"num": "3",
+"box": [
+0,
+715,
+1195,
+1512
+],
+"title": "Clinical case classification of dengue"
+}
+]
+},
+"315": {
+"drop": [],
+"add": [
+{
+"kind": "fig",
+"num": "6",
+"box": [
+10,
+70,
+1185,
+825
+],
+"title": "Algorithm for management of severe dengue with decompensated shock"
+}
+]
+},
+"316": {
+"drop": [],
+"add": [
+{
+"kind": "fig",
+"num": "7",
+"box": [
+15,
+75,
+1185,
+862
+],
+"title": "Management and referral of dengue cases at PHC level"
+}
+]
+},
+"320": {
+"drop": [],
+"add": [
+{
+"kind": "fig",
+"num": "1",
+"box": [
+10,
+730,
+1215,
+1568
+],
+"title": "Lifecycle of the malaria parasite."
+}
+]
+},
+"325": {
+"drop": [],
+"add": [
+{
+"kind": "table",
+"num": "",
+"box": [
+15,
+715,
+610,
+1140
+],
+"title": "State wise targets for malaria elimination"
+}
+]
+},
+"327": {
+"drop": [],
+"add": [
+{
+"kind": "fig",
+"num": "2",
+"box": [
+55,
+65,
+1205,
+790
+],
+"title": "A. Where microscopy result is available within 24 hours"
+},
+{
+"kind": "fig",
+"num": "3",
+"box": [
+55,
+825,
+1205,
+1608
+],
+"title": "B. Where microscopy result is not available within 24 hours and monovalent RDT is used"
+}
+]
+},
+"328": {
+"drop": [],
+"add": [
+{
+"kind": "fig",
+"num": "4",
+"box": [
+0,
+85,
+1215,
+690
+],
+"title": "C. Where microscopy result is not available within 24 hours and bivalent RDT is used"
+},
+{
+"kind": "table",
+"num": "",
+"box": [
+20,
+1188,
+608,
+1634
+],
+"title": "Dosage chart for treatment of vivax malaria"
+}
+]
+},
+"329": {
+"drop": [],
+"add": [
+{
+"kind": "table",
+"num": "",
+"box": [
+0,
+85,
+612,
+640
+],
+"title": "Dosage chart for treatment of falciparum malaria with ACT-SP"
+},
+{
+"kind": "table",
+"num": "",
+"box": [
+0,
+790,
+622,
+1306
+],
+"title": "Packing size for different age groups based on Kg body weight"
+},
+{
+"kind": "table",
+"num": "",
+"box": [
+622,
+545,
+1205,
+945
+],
+"title": "Dosage chart for treatment of mixed (vivax and falciparum) malaria with ACT-SP"
+}
+]
+},
+"331": {
+"drop": [],
+"add": [
+{
+"kind": "table",
+"num": "",
+"box": [
+5,
+72,
+1215,
+512
+],
+"title": "Chemotherapy of severe and complicated malaria"
+}
+]
+},
+"333": {
+"drop": [],
+"add": [
+{
+"kind": "table",
+"num": "",
+"box": [
+640,
+620,
+1225,
+1232
+],
+"title": "Goals, milestones and targets for 2016-2030"
+}
+]
+},
+"344": {
+"drop": [],
+"add": [
+{
+"kind": "fig",
+"num": "x1",
+"box": [
+650,
+320,
+1240,
+548
+],
+"title": "Essen regimen (5 doses)"
+},
+{
+"kind": "fig",
+"num": "x2",
+"box": [
+650,
+655,
+1240,
+852
+],
+"title": "Zagreb regimen - abbreviated multisite intramuscular regimen (2-1-1)"
+},
+{
+"kind": "fig",
+"num": "x3",
+"box": [
+650,
+1185,
+1240,
+1432
+],
+"title": "2-site intradermal regimen (2+2+2+0+2)"
+}
+]
+},
+"353": {
+"drop": [],
+"add": [
+{
+"kind": "fig",
+"num": "1",
+"box": [
+20,
+205,
+1195,
+692
+],
+"title": "Causes of Acute Encephalitis Syndrome"
+},
+{
+"kind": "fig",
+"num": "2",
+"box": [
+5,
+875,
+1195,
+1575
+],
+"title": "Management of AES including Japanese Encephalitis"
+}
+]
+},
+"365": {
+"drop": [],
+"add": [
+{
+"kind": "table",
+"num": "1",
+"box": [
+20,
+960,
+1240,
+1605
+],
+"title": "Rickettsial, Ehrlichial Diseases and Q Fever"
+}
+]
+},
+"374": {
+"drop": [],
+"add": [
+{
+"kind": "table",
+"num": "",
+"box": [
+655,
+578,
+1240,
+932
+],
+"title": "Dosage guide for children (2-11 years)"
+},
+{
+"kind": "table",
+"num": "",
+"box": [
+655,
+940,
+1240,
+1134
+],
+"title": "Miltefosine dosage guide for persons (>12 years)"
+},
+{
+"kind": "table",
+"num": "f1",
+"box": [
+75,
+120,
+560,
+562
+],
+"title": "Monitoring clinical outcomes of kala-azar (11)"
+}
+]
+},
+"381": {
+"drop": [],
+"add": [
+{
+"kind": "fig",
+"num": "1",
+"box": [
+5,
+45,
+1205,
+592
+],
+"title": "Recommendations for prevention of tetanus in the wounded"
+}
+]
+},
+"382": {
+"drop": [],
+"add": [
+{
+"kind": "table",
+"num": "",
+"box": [
+635,
+378,
+1240,
+740
+],
+"title": "Vision, goal and targets: indicators"
+}
+]
+},
+"383": {
+"drop": [],
+"add": [
+{
+"kind": "table",
+"num": "",
+"box": [
+0,
+45,
+1160,
+372
+],
+"title": "Leprosy indicators, India"
+}
+]
+},
+"385": {
+"drop": [],
+"add": [
+{
+"kind": "table",
+"num": "",
+"box": [
+100,
+775,
+600,
+915
+],
+"title": "Indian and Madrid classification"
+},
+{
+"kind": "table",
+"num": "",
+"box": [
+630,
+425,
+1210,
+570
+],
+"title": "Criteria for classification (13)"
+}
+]
+},
+"394": {
+"drop": [],
+"add": [
+{
+"kind": "table",
+"num": "2",
+"box": [
+45,
+1160,
+1185,
+1562
+],
+"title": "Differences between reversal reaction and relapse"
+}
+]
+},
+"395": {
+"drop": [],
+"add": [
+{
+"kind": "fig",
+"num": "3",
+"box": [
+0,
+805,
+605,
+1592
+],
+"title": "Process of deformity in hands, feet and eyes"
+}
+]
+},
+"402": {
+"drop": [],
+"add": [
+{
+"kind": "fig",
+"num": "1",
+"box": [
+55,
+72,
+1205,
+768
+],
+"title": "Syndromic management of urethral discharge (in the absence of laboratory support)"
+}
+]
+},
+"404": {
+"drop": [],
+"add": [
+{
+"kind": "fig",
+"num": "3",
+"box": [
+55,
+72,
+1240,
+1585
+],
+"title": "Management of lower abdominal pain in females"
+}
+]
+},
+"407": {
+"drop": [],
+"add": [
+{
+"kind": "fig",
+"num": "6",
+"box": [
+0,
+75,
+1195,
+1592
+],
+"title": "Syndromic management of inguinal bubo"
+}
+]
+},
+"413": {
+"drop": [],
+"add": [
+{
+"kind": "table",
+"num": "1",
+"box": [
+95,
+68,
+1215,
+1205
+],
+"title": "Global HIV epidemic"
+}
+]
+},
+"414": {
+"drop": [],
+"add": [
+{
+"kind": "table",
+"num": "2",
+"box": [
+45,
+538,
+625,
+1565
+],
+"title": "Summary of HIV/AIDS epidemic in India, 2023"
+}
+]
+},
+"415": {
+"drop": [],
+"add": [
+{
+"kind": "table",
+"num": "",
+"box": [
+0,
+160,
+592,
+1562
+],
+"title": "Coverage of high risk groups (1-4)"
+},
+{
+"kind": "table",
+"num": "",
+"box": [
+605,
+95,
+1190,
+915
+],
+"title": "Coverage of high risk groups (5-8)"
+}
+]
+},
+"419": {
+"drop": [
+[
+200,
+300
+]
+],
+"add": []
+},
+"420": {
+"drop": [],
+"add": [
+{
+"kind": "table",
+"num": "3",
+"box": [
+0,
+58,
+632,
+1505
+],
+"title": "WHO clinical staging of HIV disease in adults"
+},
+{
+"kind": "table",
+"num": "",
+"box": [
+634,
+5,
+1168,
+358
+],
+"title": "WHO clinical staging for children"
+}
+]
+},
+"423": {
+"drop": [],
+"add": [
+{
+"kind": "fig",
+"num": "3",
+"box": [
+5,
+70,
+1185,
+1125
+],
+"title": "Rapid ART initiation algorithm in PLHIV"
+}
+]
+},
+"428": {
+"drop": [],
+"add": [
+{
+"kind": "table",
+"num": "1",
+"box": [
+25,
+72,
+1205,
+968
+],
+"title": "New infectious diseases recognised since 1973"
+}
+]
+},
+"431": {
+"drop": [],
+"add": [
+{
+"kind": "fig",
+"num": "1",
+"box": [
+5,
+58,
+605,
+432
+],
+"title": "Sites of the most common nosocomial infections"
+}
+]
+},
+"432": {
+"drop": [],
+"add": [
+{
+"kind": "table",
+"num": "2",
+"box": [
+55,
+72,
+1165,
+895
+],
+"title": "Prevention of nosocomial infection"
+}
+]
+},
+"456": {
+"drop": [],
+"add": [
+{
+"kind": "table",
+"num": "",
+"box": [
+0,
+510,
+600,
+1080
+],
+"title": "Cancer statistics for the year 2022 (world)"
+},
+{
+"kind": "fig",
+"num": "1",
+"box": [
+20,
+1125,
+600,
+1580
+],
+"title": "Age standardized incidence rates by sex, top 10 cancers (World)"
+},
+{
+"kind": "fig",
+"num": "2",
+"box": [
+605,
+1110,
+1200,
+1580
+],
+"title": "Age standardized incidence and mortality rates, top 10 cancers (World)"
+}
+]
+},
+"457": {
+"drop": [],
+"add": [
+{
+"kind": "fig",
+"num": "3",
+"box": [
+630,
+80,
+1200,
+495
+],
+"title": "Age standardized incidence rates by sex, top 10 cancers in India (2022)"
+},
+{
+"kind": "fig",
+"num": "4",
+"box": [
+630,
+510,
+1200,
+935
+],
+"title": "Age standardized incidence and mortality rates, top 10 cancers in India (2022)"
+},
+{
+"kind": "table",
+"num": "",
+"box": [
+50,
+850,
+625,
+1440
+],
+"title": "Statistics at a glance, 2022 (India)"
+}
+]
+},
+"462": {
+"drop": [],
+"add": [
+{
+"kind": "fig",
+"num": "5",
+"box": [
+60,
+85,
+640,
+215
+],
+"title": "Hypothetical model of the natural history of cervix cancer."
+}
+]
+},
+"467": {
+"drop": [],
+"add": [
+{
+"kind": "table",
+"num": "1",
+"box": [
+0,
+68,
+1175,
+1100
+],
+"title": "Types of diabetes"
+}
+]
+},
+"475": {
+"drop": [],
+"add": [
+{
+"kind": "table",
+"num": "",
+"box": [
+635,
+415,
+1200,
+565
+],
+"title": "Ponderal index interpretation"
+},
+{
+"kind": "table",
+"num": "f1",
+"box": [
+734,
+152,
+859,
+218
+],
+"title": "Body mass index (Quetelet's index)"
+},
+{
+"kind": "table",
+"num": "f2",
+"box": [
+676,
+297,
+1096,
+370
+],
+"title": "Ponderal index (PI)"
+},
+{
+"kind": "table",
+"num": "f3",
+"box": [
+680,
+733,
+979,
+798
+],
+"title": "Corpulence index"
+}
+]
+},
+"486": {
+"drop": [],
+"add": [
+{
+"kind": "fig",
+"num": "1",
+"box": [
+25,
+72,
+1242,
+1162
+],
+"title": "Primary factors in accidents"
+}
+]
+},
+"493": {
+"drop": [],
+"add": [
+{
+"kind": "table",
+"num": "",
+"box": [
+625,
+975,
+1205,
+1565
+],
+"title": "Milestones of malaria control activities in India"
+}
+]
+},
+"494": {
+"drop": [],
+"add": [
+{
+"kind": "table",
+"num": "",
+"box": [
+55,
+72,
+625,
+442
+],
+"title": "Milestones of malaria control activities in India (continued)"
+}
+]
+},
+"495": {
+"drop": [
+[
+870,
+50
+],
+[
+900,
+300
+]
+],
+"add": [
+{
+"kind": "table",
+"num": "1",
+"box": [
+605,
+40,
+1210,
+638
+]
+}
+]
+},
+"499": {
+"drop": [],
+"add": [
+{
+"kind": "table",
+"num": "2",
+"box": [
+0,
+975,
+1240,
+1548
+],
+"title": "Key indicators to measure progress towards malaria elimination"
+}
+]
+},
+"504": {
+"drop": [],
+"add": [
+{
+"kind": "fig",
+"num": "1",
+"box": [
+5,
+55,
+1240,
+1362
+],
+"title": "The treatment and care pathway in NLEP"
+}
+]
+},
+"513": {
+"drop": [],
+"add": [
+{
+"kind": "fig",
+"num": "5",
+"box": [
+25,
+1025,
+1245,
+1705
+],
+"title": "Overall PMDT structure and roles"
+}
+]
+},
+"518": {
+"drop": [],
+"add": [
+{
+"kind": "table",
+"num": "",
+"box": [
+25,
+88,
+1245,
+1155
+],
+"title": "The goals, objectives, and strategic interventions under NACP Phase-V"
+}
+]
+},
+"519": {
+"drop": [
+[
+500,
+900
+]
+],
+"add": [
+{
+"kind": "fig",
+"num": "7",
+"box": [
+0,
+80,
+1240,
+592
+],
+"title": "NACO Structure"
+},
+{
+"kind": "table",
+"num": "4",
+"box": [
+6,
+694,
+552,
+1168
+]
+},
+{
+"kind": "table",
+"num": "",
+"box": [
+566,
+694,
+1137,
+1130
+]
+}
+]
+},
+"521": {
+"drop": [],
+"add": [
+{
+"kind": "fig",
+"num": "8",
+"box": [
+0,
+80,
+562,
+705
+],
+"title": "HIV counselling and testing services in India"
+}
+]
+},
+"523": {
+"drop": [],
+"add": [
+{
+"kind": "fig",
+"num": "10",
+"box": [
+0,
+80,
+562,
+592
+],
+"title": "Model of HIV treatment services"
+}
+]
+},
+"526": {
+"drop": [],
+"add": [
+{
+"kind": "table",
+"num": "",
+"box": [
+695,
+62,
+1238,
+800
+],
+"title": "Achievement on key indicators under NACP FY 2021-22 (April to November 2021)"
+},
+{
+"kind": "table",
+"num": "",
+"box": [
+688,
+815,
+1238,
+1298
+],
+"title": "Progress on Output and Impact Indicators during 2020"
+}
+]
+},
+"528": {
+"drop": [],
+"add": [
+{
+"kind": "fig",
+"num": "11",
+"box": [
+15,
+72,
+625,
+718
+],
+"title": "Organizational structure for national programme for control of blindness"
+}
+]
+},
+"529": {
+"drop": [],
+"add": [
+{
+"kind": "table",
+"num": "7",
+"box": [
+0,
+980,
+1242,
+1762
+],
+"title": "Immunization milestones - India"
+}
+]
+},
+"530": {
+"drop": [],
+"add": [
+{
+"kind": "table",
+"num": "8",
+"box": [
+85,
+588,
+605,
+875
+],
+"title": "Decline in reported vaccine preventable diseases from 1987 to 2020"
+}
+]
+},
+"533": {
+"drop": [],
+"add": [
+{
+"kind": "table",
+"num": "",
+"box": [
+0,
+90,
+1240,
+1383
+],
+"title": "Do's and Don'ts during immunization session"
+}
+]
+},
+"535": {
+"drop": [],
+"add": [
+{
+"kind": "table",
+"num": "9",
+"box": [
+0,
+900,
+530,
+1278
+],
+"title": "Targets for NHM"
+}
+]
+},
+"536": {
+"drop": [],
+"add": [
+{
+"kind": "fig",
+"num": "12",
+"box": [
+650,
+90,
+1238,
+1048
+],
+"title": "Urban Health Care Facilities"
+}
+]
+},
+"537": {
+"drop": [],
+"add": [
+{
+"kind": "table",
+"num": "10",
+"box": [
+5,
+95,
+1240,
+1700
+],
+"title": "Service norm by level of care facility"
+}
+]
+},
+"539": {
+"drop": [],
+"add": [
+{
+"kind": "fig",
+"num": "13",
+"box": [
+15,
+295,
+625,
+1068
+],
+"title": "The NRHM infrastructure"
+}
+]
+},
+"544": {
+"drop": [],
+"add": [
+{
+"kind": "table",
+"num": "",
+"box": [
+30,
+1180,
+570,
+1331
+],
+"title": "Janani Suraksha Yojana cash assistance"
+}
+]
+},
+"547": {
+"drop": [],
+"add": [
+{
+"kind": "table",
+"num": "",
+"box": [
+0,
+1167,
+1110,
+1645
+],
+"title": "Signs on examination of a severely malnourished child"
+}
+]
+},
+"549": {
+"drop": [],
+"add": [
+{
+"kind": "fig",
+"num": "14",
+"box": [
+15,
+900,
+1120,
+1612
+],
+"title": "Triage of a sick or at-risk newborn who presents at SNCU"
+}
+]
+},
+"552": {
+"drop": [],
+"add": [
+{
+"kind": "fig",
+"num": "15",
+"box": [
+65,
+62,
+668,
+1142
+],
+"title": "The integrated case management process"
+}
+]
+},
+"554": {
+"drop": [],
+"add": [
+{
+"kind": "fig",
+"num": "16",
+"box": [
+25,
+695,
+1240,
+1665
+],
+"title": "5 x 5 matrix for high impact RMNCH+A interventions"
+}
+]
+},
+"555": {
+"drop": [],
+"add": [
+{
+"kind": "fig",
+"num": "17",
+"box": [
+0,
+655,
+1242,
+1592
+],
+"title": "Continuum of care across life cycle and different levels of health system"
+},
+{
+"kind": "table",
+"num": "13",
+"box": [
+70,
+40,
+1210,
+484
+],
+"title": "Coverage targets for key RMNCH+A interventions for 2017"
+}
+]
+},
+"558": {
+"drop": [],
+"add": [
+{
+"kind": "fig",
+"num": "18",
+"box": [
+60,
+80,
+1242,
+762
+],
+"title": "Choice of indicators for dash board"
+}
+]
+},
+"559": {
+"drop": [],
+"add": [
+{
+"kind": "fig",
+"num": "19",
+"box": [
+0,
+600,
+1242,
+1515
+],
+"title": "Interlinkages between different life stages"
+}
+]
+},
+"560": {
+"drop": [],
+"add": [
+{
+"kind": "table",
+"num": "15",
+"box": [
+0,
+735,
+1242,
+1705
+],
+"title": "Interventions under National Health Mission focusing on newborns"
+}
+]
+},
+"562": {
+"drop": [],
+"add": [
+{
+"kind": "table",
+"num": "",
+"box": [
+725,
+370,
+1242,
+1062
+],
+"title": "Care of small and sick newborn"
+},
+{
+"kind": "table",
+"num": "",
+"box": [
+10,
+1368,
+1242,
+1755
+],
+"title": "Care beyond newborn survival"
+}
+]
+},
+"563": {
+"drop": [],
+"add": [
+{
+"kind": "table",
+"num": "",
+"box": [
+0,
+240,
+1242,
+1285
+],
+"title": "Dashboard indicators for INAP"
+}
+]
+},
+"566": {
+"drop": [],
+"add": [
+{
+"kind": "table",
+"num": "17",
+"box": [
+0,
+68,
+1242,
+710
+],
+"title": "Indicators and targets for NCD prevention and control in India"
+}
+]
+},
+"570": {
+"drop": [
+[
+300,
+600
+]
+],
+"add": [
+{
+"kind": "table",
+"num": "",
+"box": [
+140,
+280,
+704,
+1030
+]
+}
+]
+},
+"575": {
+"drop": [
+[
+300,
+500
+]
+],
+"add": []
+},
+"582": {
+"drop": [
+[
+900,
+1200
+]
+],
+"add": [
+{
+"kind": "fig",
+"num": "2",
+"box": [
+40,
+65,
+1242,
+608
+],
+"title": "Percentage distribution by age of the population of India and of the population of Switzerland."
+},
+{
+"kind": "table",
+"num": "10",
+"box": [
+650,
+935,
+1215,
+1684
+]
+}
+]
+},
+"584": {
+"drop": [
+[
+300,
+1450
+]
+],
+"add": [
+{
+"kind": "fig",
+"num": "3",
+"box": [
+10,
+30,
+645,
+1092
+],
+"title": "INDIA - Growth of urban population 1901-2011"
+},
+{
+"kind": "table",
+"num": "",
+"box": [
+14,
+1242,
+575,
+1404
+]
+}
+]
+},
+"594": {
+"drop": [],
+"add": [
+{
+"kind": "fig",
+"num": "6",
+"box": [
+655,
+80,
+1242,
+922
+],
+"title": "Types of IUDs"
+}
+]
+},
+"602": {
+"drop": [],
+"add": [
+{
+"kind": "table",
+"num": "22",
+"box": [
+0,
+20,
+1242,
+578
+],
+"title": "Formulation and injection schedules of injectable contraceptives"
+}
+]
+},
+"610": {
+"drop": [
+[
+300,
+600
+]
+],
+"add": [
+{
+"kind": "table",
+"num": "23",
+"box": [
+0,
+20,
+592,
+1258
+]
+}
+]
+},
+"636": {
+"drop": [
+[
+400,
+400
+]
+],
+"add": [
+{
+"kind": "table",
+"num": "4",
+"box": [
+0,
+30,
+872,
+785
+]
+},
+{
+"kind": "table",
+"num": "f1",
+"box": [
+61,
+932,
+455,
+983
+],
+"title": "Percentage of LBW babies"
+}
+]
+},
+"638": {
+"drop": [],
+"add": [
+{
+"kind": "fig",
+"num": "3",
+"box": [
+10,
+25,
+890,
+722
+],
+"title": "Integrated service delivery packages for maternal, newborn and child health"
+}
+]
+},
+"653": {
+"drop": [],
+"add": [
+{
+"kind": "fig",
+"num": "9",
+"box": [
+40,
+40,
+920,
+662
+],
+"title": "Milestones in the establishment of the rights of women and children"
+}
+]
+},
+"656": {
+"drop": [
+[
+600,
+1050
+]
+],
+"add": [
+{
+"kind": "table",
+"num": "",
+"box": [
+425,
+957,
+825,
+1058
+]
+}
+]
+},
+"657": {
+"drop": [
+[
+700,
+300
+]
+],
+"add": [
+{
+"kind": "table",
+"num": "",
+"box": [
+50,
+40,
+480,
+1165
+],
+"title": "Child health goals/targets (continued)"
+},
+{
+"kind": "table",
+"num": "",
+"box": [
+492,
+40,
+907,
+478
+]
+}
+]
+},
+"671": {
+"drop": [],
+"add": [
+{
+"kind": "table",
+"num": "21",
+"box": [
+0,
+25,
+930,
+640
+],
+"title": "Priority areas to improve newborn health"
+},
+{
+"kind": "table",
+"num": "f1",
+"box": [
+539,
+790,
+890,
+866
+],
+"title": "Infant mortality rate (IMR)"
+}
+]
+},
+"677": {
+"drop": [],
+"add": [
+{
+"kind": "fig",
+"num": "16",
+"box": [
+200,
+798,
+905,
+1130
+],
+"title": "Global distribution of deaths among under five children by cause (2022)"
+}
+]
+},
+"691": {
+"drop": [
+[
+700,
+600
+]
+],
+"add": [
+{
+"kind": "table",
+"num": "",
+"box": [
+476,
+59,
+908,
+1072
+]
+}
+]
+},
+"697": {
+"drop": [],
+"add": [
+{
+"kind": "table",
+"num": "",
+"box": [
+462,
+240,
+908,
+1046
+],
+"title": "INSPIRE : strategies and approaches"
+}
+]
+},
+"700": {
+"drop": [],
+"add": [
+{
+"kind": "table",
+"num": "",
+"box": [
+515,
+106,
+912,
+463
+],
+"title": "ICDS : beneficiaries and package of services"
+}
+]
+},
+"725": {
+"drop": [],
+"add": [
+{
+"kind": "table",
+"num": "",
+"box": [
+5,
+70,
+612,
+462
+],
+"title": "Suggested norms for health personnel"
+}
+]
+},
+"731": {
+"drop": [],
+"add": [
+{
+"kind": "table",
+"num": "",
+"box": [
+15,
+1330,
+560,
+1520
+],
+"title": "HR at HWC-SHC"
+}
+]
+},
+"732": {
+"drop": [],
+"add": [
+{
+"kind": "table",
+"num": "",
+"box": [
+5,
+90,
+1215,
+940
+],
+"title": "Human resources for health"
+},
+{
+"kind": "table",
+"num": "",
+"box": [
+5,
+1050,
+1215,
+1700
+],
+"title": "The recommended service delivery framework (31)"
+}
+]
+},
+"733": {
+"drop": [],
+"add": [
+{
+"kind": "table",
+"num": "",
+"box": [
+0,
+85,
+1200,
+1600
+],
+"title": "The recommended service delivery framework (continued)"
+}
+]
+},
+"734": {
+"drop": [],
+"add": [
+{
+"kind": "table",
+"num": "",
+"box": [
+0,
+85,
+1215,
+1640
+],
+"title": "The recommended service delivery framework (continued)"
+}
+]
+},
+"735": {
+"drop": [],
+"add": [
+{
+"kind": "table",
+"num": "",
+"box": [
+0,
+85,
+1140,
+1600
+],
+"title": "The recommended service delivery framework (continued)"
+}
+]
+},
+"736": {
+"drop": [],
+"add": [
+{
+"kind": "table",
+"num": "",
+"box": [
+0,
+80,
+1215,
+1720
+],
+"title": "The recommended service delivery framework (continued)"
+}
+]
+},
+"737": {
+"drop": [],
+"add": [
+{
+"kind": "table",
+"num": "",
+"box": [
+0,
+75,
+1160,
+1690
+],
+"title": "The recommended service delivery framework (continued)"
+}
+]
+},
+"738": {
+"drop": [
+[
+600,
+500
+]
+],
+"add": [
+{
+"kind": "table",
+"num": "",
+"box": [
+0,
+75,
+1200,
+1030
+]
+}
+]
+},
+"777": {
+"drop": [],
+"add": [
+{
+"kind": "table",
+"num": "28",
+"box": [
+0,
+776,
+1195,
+1690
+],
+"title": "Summary of RDA for Indians – 2020"
+}
+]
+},
+"799": {
+"drop": [
+[
+800,
+700
+]
+],
+"add": [
+{
+"kind": "table",
+"num": "",
+"box": [
+585,
+572,
+1190,
+895
+]
+}
+]
+},
+"805": {
+"drop": [],
+"add": [
+{
+"kind": "box",
+"num": "",
+"box": [
+0,
+585,
+1215,
+1580
+],
+"title": "ANNEXURE-1 : Nutrition Assessment Schedule"
+}
+]
+},
+"806": {
+"drop": [
+[
+600,
+500
+],
+[
+600,
+1300
+]
+],
+"add": [
+{
+"kind": "table",
+"num": "",
+"box": [
+0,
+109,
+1163,
+935
+],
+"title": "ANNEXURE–2 Suggested food groups for a balanced diet"
+},
+{
+"kind": "table",
+"num": "",
+"box": [
+0,
+938,
+1163,
+1754
+],
+"title": "ANNEXURE–3 Low cost Indian vegetarian high protein diet"
+}
+]
+},
+"807": {
+"drop": [],
+"add": [
+{
+"kind": "table",
+"num": "",
+"box": [
+0,
+522,
+1215,
+1540
+],
+"title": "ANNEXURE-4 : Computation of energy expenditure of adult Indian population using factorial approach"
+}
+]
+},
+"808": {
+"drop": [],
+"add": [
+{
+"kind": "table",
+"num": "",
+"box": [
+0,
+85,
+1215,
+1790
+],
+"title": "ANNEXURE-5 : Approximate calorific value of some cooked preparations"
+}
+]
+},
+"809": {
+"drop": [
+[
+300,
+500
+]
+],
+"add": [
+{
+"kind": "table",
+"num": "",
+"box": [
+0,
+75,
+580,
+1026
+],
+"title": "ANNEXURE–6 Ranges of population nutrient intake goals"
+}
+]
+},
+"822": {
+"drop": [
+[
+900,
+1000
+]
+],
+"add": [
+{
+"kind": "table",
+"num": "",
+"box": [
+675,
+908,
+1225,
+1148
+]
+},
+{
+"kind": "table",
+"num": "f1",
+"box": [
+690,
+711,
+1103,
+779
+],
+"title": "Intelligence quotient (IQ)"
+}
+]
+},
+"833": {
+"drop": [],
+"add": [
+{
+"kind": "table",
+"num": "3",
+"box": [
+615,
+392,
+1225,
+1620
+],
+"title": "Per cent distribution of the population by wealth quintiles, according to residence and state, India, 2019–21"
+}
+]
+},
+"841": {
+"drop": [
+[
+300,
+300
+]
+],
+"add": [
+{
+"kind": "table",
+"num": "",
+"box": [
+0,
+170,
+600,
+428
+]
+}
+]
+},
+"855": {
+"drop": [],
+"add": [
+{
+"kind": "fig",
+"num": "1",
+"box": [
+15,
+922,
+1160,
+1585
+],
+"title": "Framework for the SDG health goals and targets"
+}
+]
+},
+"867": {
+"drop": [],
+"add": [
+{
+"kind": "fig",
+"num": "4",
+"box": [
+10,
+88,
+1200,
+682
+],
+"title": "Slow sand filter"
+}
+]
+},
+"873": {
+"drop": [],
+"add": [
+{
+"kind": "fig",
+"num": "10",
+"box": [
+655,
+1172,
+1085,
+1640
+],
+"title": "Double pot"
+},
+{
+"kind": "fig",
+"num": "9",
+"box": [
+9,
+82,
+1155,
+640
+],
+"title": "Multistage reverse osmosis purification of water"
+}
+]
+},
+"880": {
+"drop": [],
+"add": [
+{
+"kind": "table",
+"num": "",
+"box": [
+40,
+478,
+590,
+658
+],
+"title": "Sources of uncertainty and factors"
+},
+{
+"kind": "table",
+"num": "f1",
+"box": [
+183,
+880,
+489,
+962
+],
+"title": "Tolerable daily intake (TDI)"
+},
+{
+"kind": "table",
+"num": "f2",
+"box": [
+182,
+1018,
+473,
+1092
+],
+"title": "Guideline value (GV)"
+}
+]
+},
+"885": {
+"drop": [],
+"add": [
+{
+"kind": "fig",
+"num": "11",
+"box": [
+620,
+455,
+1150,
+975
+],
+"title": "Water harvesting a tube well"
+}
+]
+},
+"887": {
+"drop": [],
+"add": [
+{
+"kind": "table",
+"num": "",
+"box": [
+608,
+822,
+1190,
+1155
+],
+"title": "Comfort zones evaluated in India"
+}
+]
+},
+"881": {
+"drop": [
+[
+860,
+100
+]
+],
+"add": [
+{
+"kind": "table",
+"num": "",
+"box": [
+540,
+10,
+1110,
+208
+]
+}
+]
+},
+"899": {
+"drop": [],
+"add": [
+{
+"kind": "fig",
+"num": "x1",
+"box": [
+640,
+1135,
+1130,
+1400
+],
+"title": "Biological effects of radiation (somatic and genetic)"
+}
+]
+},
+"902": {
+"drop": [],
+"add": [
+{
+"kind": "fig",
+"num": "2",
+"box": [
+75,
+1135,
+282,
+1658
+],
+"title": "Kata thermometer"
+},
+{
+"kind": "fig",
+"num": "1",
+"box": [
+285,
+1200,
+505,
+1658
+],
+"title": "Globe thermometer"
+}
+]
+},
+"916": {
+"drop": [],
+"add": [
+{
+"kind": "fig",
+"num": "x1",
+"box": [
+720,
+210,
+1215,
+630
+],
+"title": "Working of Biological toilet System (Anaerobic)"
+}
+]
+},
+"918": {
+"drop": [],
+"add": [
+{
+"kind": "fig",
+"num": "12",
+"box": [
+260,
+1335,
+1215,
+1680
+],
+"title": "Activated sludge process"
+}
+]
+},
+"930": {
+"drop": [],
+"add": [
+{
+"kind": "fig",
+"num": "4",
+"box": [
+270,
+95,
+660,
+660
+],
+"title": "Life cycle of a sandfly"
+},
+{
+"kind": "fig",
+"num": "5",
+"box": [
+850,
+440,
+1140,
+735
+],
+"title": "Tsetse fly"
+},
+{
+"kind": "table",
+"num": "",
+"box": [
+200,
+830,
+700,
+985
+],
+"title": "Sandflies : species and diseases carried"
+}
+]
+},
+"931": {
+"drop": [
+[
+40,
+60
+],
+[
+300,
+130
+]
+],
+"add": [
+{
+"kind": "table",
+"num": "",
+"box": [
+590,
+1255,
+1130,
+1450
+],
+"title": "Lice and disease"
+}
+]
+},
+"932": {
+"drop": [],
+"add": [
+{
+"kind": "table",
+"num": "",
+"box": [
+690,
+370,
+1190,
+610
+],
+"title": "Types of fleas of importance in public health"
+}
+]
+},
+"935": {
+"drop": [],
+"add": [
+{
+"kind": "fig",
+"num": "14",
+"box": [
+580,
+260,
+1010,
+690
+],
+"title": "Life cycle of a mite"
+}
+]
+},
+"936": {
+"drop": [],
+"add": [
+{
+"kind": "fig",
+"num": "15",
+"box": [
+280,
+370,
+580,
+740
+],
+"title": "Itch mite"
+}
+]
+},
+"937": {
+"drop": [],
+"add": [
+{
+"kind": "fig",
+"num": "17",
+"box": [
+5,
+795,
+1088,
+1640
+],
+"title": "Chemical control of arthropods of public health importance"
+}
+]
+},
+"938": {
+"drop": [
+[
+240,
+90
+],
+[
+400,
+150
+]
+],
+"add": []
+},
+"941": {
+"drop": [],
+"add": [
+{
+"kind": "fig",
+"num": "2",
+"box": [
+775,
+90,
+1210,
+655
+],
+"title": "Cyanogas foot pump"
+}
+]
+},
+"942": {
+"drop": [],
+"add": [
+{
+"kind": "table",
+"num": "1",
+"box": [
+155,
+95,
+700,
+1012
+],
+"title": "Partial list of zoonoses"
+}
+]
+},
+"945": {
+"drop": [],
+"add": [
+{
+"kind": "fig",
+"num": "1",
+"box": [
+0,
+60,
+1100,
+880
+],
+"title": "Simplified flow scheme of incinerator"
+}
+]
+},
+"946": {
+"drop": [
+[
+600,
+600
+]
+],
+"add": [
+{
+"kind": "table",
+"num": "2",
+"box": [
+160,
+95,
+1193,
+1245
+],
+"title": "Main advantages and disadvantages of treatment and disposal options"
+}
+]
+},
+"947": {
+"drop": [],
+"add": [
+{
+"kind": "table",
+"num": "3",
+"box": [
+40,
+110,
+1110,
+1680
+],
+"title": "Schedule 1, Part 1 : Biomedical wastes categories and their segregation, collection, treatment, processing and disposal options"
+}
+]
+},
+"948": {
+"drop": [],
+"add": [
+{
+"kind": "box",
+"num": "",
+"box": [
+150,
+90,
+1190,
+825
+],
+"title": "Part 2 (rules printed after Table 3)"
+},
+{
+"kind": "fig",
+"num": "2",
+"box": [
+173,
+1005,
+692,
+1478
+],
+"title": "Label for bio-medical waste containers/bags"
+}
+]
+},
+"950": {
+"drop": [
+[
+600,
+1092
+],
+[
+600,
+1400
+]
+],
+"add": [
+{
+"kind": "table",
+"num": "1",
+"box": [
+0,
+1065,
+1140,
+1745
+],
+"title": "Short-term effects of major disasters"
+}
+]
+},
+"968": {
+"drop": [
+[
+400,
+400
+]
+],
+"add": [
+{
+"kind": "table",
+"num": "",
+"box": [
+170,
+262,
+712,
+552
+]
+}
+]
+},
+"978": {
+"drop": [
+[
+900,
+1300
+]
+],
+"add": [
+{
+"kind": "table",
+"num": "2",
+"box": [
+631,
+1125,
+1179,
+1440
+],
+"title": "Genotypes and phenotypes in ABO system"
+},
+{
+"kind": "fig",
+"num": "1",
+"box": [
+85,
+815,
+660,
+1662
+],
+"title": "Classical mendelian patterns of inheritance"
+}
+]
+},
+"981": {
+"drop": [],
+"add": [
+{
+"kind": "table",
+"num": "",
+"box": [
+0,
+1030,
+1100,
+1660
+],
+"title": "Uses of DNA technology"
+}
+]
+},
+"986": {
+"drop": [],
+"add": [
+{
+"kind": "fig",
+"num": "1",
+"box": [
+0,
+95,
+1190,
+830
+],
+"title": "Prevalence of mental disorders (weighted per cent)"
+}
+]
+},
+"949": {
+"drop": [],
+"add": [
+{
+"kind": "box",
+"num": "",
+"box": [
+0,
+0,
+1080,
+505
+]
+}
+]
+},
+"985": {
+"drop": [],
+"add": [
+{
+"kind": "box",
+"num": "",
+"box": [
+0,
+0,
+1080,
+500
+]
+}
+]
+},
+"975": {
+"drop": [
+[
+800,
+540
+]
+],
+"add": [
+{
+"kind": "box",
+"num": "",
+"box": [
+0,
+0,
+1075,
+462
+]
+},
+{
+"kind": "table",
+"num": "",
+"box": [
+620,
+440,
+965,
+646
+],
+"title": "Groups of the autosomes"
+}
+]
+},
+"990": {
+"drop": [
+[
+400,
+650
+]
+],
+"add": [
+{
+"kind": "table",
+"num": "",
+"box": [
+120,
+524,
+700,
+751
+]
+}
+]
+},
+"992": {
+"drop": [],
+"add": [
+{
+"kind": "table",
+"num": "1",
+"box": [
+165,
+85,
+1215,
+992
+],
+"title": "Established or suspected adverse health effects of smoking"
+}
+]
+},
+"1000": {
+"drop": [
+[
+400,
+1300
+],
+[
+900,
+300
+]
+],
+"add": [
+{
+"kind": "table",
+"num": "1",
+"box": [
+155,
+890,
+664,
+1075
+],
+"title": "Population of some states in India"
+},
+{
+"kind": "table",
+"num": "2",
+"box": [
+155,
+1080,
+664,
+1290
+],
+"title": "Population of India"
+},
+{
+"kind": "table",
+"num": "",
+"box": [
+675,
+240,
+1200,
+389
+]
+}
+]
+},
+"1003": {
+"drop": [],
+"add": [
+{
+"kind": "fig",
+"num": "11",
+"box": [
+570,
+85,
+1178,
+463
+],
+"title": "Diastolic blood pressure, data unarranged ; FIG. 12 Data arranged in order of magnitude"
+},
+{
+"kind": "fig",
+"num": "13",
+"box": [
+570,
+632,
+1178,
+1060
+],
+"title": "Diastolic blood pressure, data unarranged ; FIG. 14 Data arranged in order of magnitude"
+}
+]
+},
+"1004": {
+"drop": [],
+"add": [
+{
+"kind": "table",
+"num": "",
+"box": [
+95,
+1080,
+660,
+1550
+],
+"title": "Answer (Mean deviation)"
+},
+{
+"kind": "table",
+"num": "",
+"box": [
+665,
+1015,
+1190,
+1420
+],
+"title": "Answer (Standard deviation)"
+}
+]
+},
+"1007": {
+"drop": [],
+"add": [
+{
+"kind": "table",
+"num": "",
+"box": [
+25,
+1390,
+1130,
+1680
+],
+"title": "Confidence limits, normal deviate and significance"
+}
+]
+},
+"1008": {
+"drop": [],
+"add": [
+{
+"kind": "table",
+"num": "",
+"box": [
+150,
+1075,
+676,
+1246
+],
+"title": "Field trial of two whooping cough vaccines"
+}
+]
+},
+"1009": {
+"drop": [],
+"add": [
+{
+"kind": "table",
+"num": "",
+"box": [
+0,
+80,
+1070,
+448
+],
+"title": "Table of chi-square, Probability (P)"
+},
+{
+"kind": "table",
+"num": "",
+"box": [
+0,
+450,
+1070,
+985
+],
+"title": "Table of random numbers"
+}
+]
+},
+"1017": {
+"drop": [],
+"add": [
+{
+"kind": "fig",
+"num": "2",
+"box": [
+60,
+135,
+655,
+288
+],
+"title": "Adoption model"
+}
+]
+},
+"1020": {
+"drop": [],
+"add": [
+{
+"kind": "fig",
+"num": "3",
+"box": [
+0,
+1080,
+1090,
+1540
+],
+"title": "Methods in health communication"
+}
+]
+},
+"1022": {
+"drop": [],
+"add": [
+{
+"kind": "fig",
+"num": "4",
+"box": [
+60,
+500,
+550,
+830
+],
+"title": "A good group discussion"
+}
+]
+},
+"1029": {
+"drop": [],
+"add": [
+{
+"kind": "fig",
+"num": "2",
+"box": [
+120,
+1110,
+1060,
+1420
+],
+"title": "Network analysis"
+}
+]
+},
+"1052": {
+"drop": [],
+"add": [
+{
+"kind": "table",
+"num": "",
+"box": [
+0,
+85,
+590,
+1520
+],
+"title": "National List of Essential Medicines 2022 (continued)"
+},
+{
+"kind": "table",
+"num": "",
+"box": [
+600,
+85,
+1165,
+508
+],
+"title": "National List of Essential Medicines 2022 (continued)"
+}
+]
+},
+"1042": {
+"drop": [],
+"add": [
+{
+"kind": "table",
+"num": "",
+"box": [
+0,
+60,
+1235,
+1690
+],
+"title": "National List of Essential Medicines – 2022"
+}
+]
+},
+"1043": {
+"drop": [],
+"add": [
+{
+"kind": "table",
+"num": "",
+"box": [
+0,
+60,
+1235,
+1690
+],
+"title": "National List of Essential Medicines – 2022"
+}
+]
+},
+"1044": {
+"drop": [],
+"add": [
+{
+"kind": "table",
+"num": "",
+"box": [
+0,
+60,
+1235,
+1690
+],
+"title": "National List of Essential Medicines – 2022"
+}
+]
+},
+"1045": {
+"drop": [],
+"add": [
+{
+"kind": "table",
+"num": "",
+"box": [
+0,
+60,
+1235,
+1690
+],
+"title": "National List of Essential Medicines – 2022"
+}
+]
+},
+"1046": {
+"drop": [],
+"add": [
+{
+"kind": "table",
+"num": "",
+"box": [
+0,
+60,
+1235,
+1690
+],
+"title": "National List of Essential Medicines – 2022"
+}
+]
+},
+"1047": {
+"drop": [],
+"add": [
+{
+"kind": "table",
+"num": "",
+"box": [
+0,
+60,
+1235,
+1690
+],
+"title": "National List of Essential Medicines – 2022"
+}
+]
+},
+"1048": {
+"drop": [],
+"add": [
+{
+"kind": "table",
+"num": "",
+"box": [
+0,
+60,
+1235,
+1690
+],
+"title": "National List of Essential Medicines – 2022"
+}
+]
+},
+"1049": {
+"drop": [],
+"add": [
+{
+"kind": "table",
+"num": "",
+"box": [
+0,
+60,
+1235,
+1690
+],
+"title": "National List of Essential Medicines – 2022"
+}
+]
+},
+"1050": {
+"drop": [],
+"add": [
+{
+"kind": "table",
+"num": "",
+"box": [
+0,
+60,
+1235,
+1690
+],
+"title": "National List of Essential Medicines – 2022"
+}
+]
+},
+"1051": {
+"drop": [],
+"add": [
+{
+"kind": "table",
+"num": "",
+"box": [
+0,
+60,
+1235,
+1690
+],
+"title": "National List of Essential Medicines – 2022"
+}
+]
+},
+"318": {
+"drop": [],
+"add": [
+{
+"kind": "table",
+"num": "1",
+"box": [
+100,
+1145,
+1240,
+1640
+],
+"title": "Countrywide malaria surveillance data 2001-2022"
+}
+]
+},
+"449": {
+"drop": [],
+"add": [
+{
+"kind": "table",
+"num": "2",
+"box": [
+55,
+50,
+1145,
+430
+],
+"title": "Lifestyle modifications to manage hypertension"
+}
+]
+},
+"41": {
+"drop": [
+[
+290,
+600
+]
+],
+"add": [
+{
+"kind": "table",
+"num": "4",
+"box": [
+31,
+78,
+560,
+1218
+],
+"title": "Health Targets in Sustainable Development Goal 3"
+}
+]
+},
+"454": {
+"drop": [
+[
+600,
+300
+]
+],
+"add": [
+{
+"kind": "table",
+"num": "1",
+"box": [
+60,
+98,
+1160,
+538
+]
+}
+]
+},
+"565": {
+"drop": [
+[
+200,
+1300
+]
+],
+"add": [
+{
+"kind": "table",
+"num": "16",
+"box": [
+0,
+1200,
+527,
+1486
+]
+}
+]
+},
+"581": {
+"drop": [
+[
+900,
+900
+]
+],
+"add": [
+{
+"kind": "table",
+"num": "8",
+"box": [
+612,
+562,
+1200,
+1187
+]
+}
+]
+},
+"622": {
+"drop": [
+[
+700,
+1000
+]
+],
+"add": [
+{
+"kind": "table",
+"num": "1",
+"box": [
+493,
+788,
+901,
+1090
+]
+}
+]
+},
+"688": {
+"drop": [
+[
+650,
+350
+]
+],
+"add": [
+{
+"kind": "fig",
+"num": "x1",
+"box": [
+470,
+208,
+885,
+460
+],
+"title": "The overall organization of the classification of ICF"
+}
+]
+},
+"751": {
+"drop": [
+[
+300,
+300
+],
+[
+300,
+300
+]
+],
+"add": [
+{
+"kind": "table",
+"num": "1",
+"box": [
+15,
+90,
+560,
+565
+],
+"title": "Protein contents of some foods"
+}
+]
+},
+"774": {
+"drop": [
+[
+930,
+95
+]
+],
+"add": [
+{
+"kind": "table",
+"num": "23",
+"box": [
+648,
+75,
+1200,
+890
+],
+"title": "Energy requirement (kcal/d) as proposed by ICMR 2020"
+},
+{
+"kind": "table",
+"num": "f1",
+"box": [
+79,
+1300,
+612,
+1402
+],
+"title": "Physical Activity Ratio (PAR)"
+}
+]
+},
+"778": {
+"drop": [
+[
+600,
+300
+]
+],
+"add": [
+{
+"kind": "table",
+"num": "29",
+"box": [
+45,
+79,
+632,
+511
+],
+"title": "Acceptable macronutrients distribution range (AMDR) by age and physiological groups as per cent of energy (%E)"
+},
+{
+"kind": "table",
+"num": "30",
+"box": [
+645,
+79,
+1223,
+511
+],
+"title": "Summary of recommended intakes for other minerals and trace elements"
+}
+]
+},
+"780": {
+"drop": [
+[
+600,
+500
+],
+[
+760,
+840
+],
+[
+600,
+1200
+]
+],
+"add": [
+{
+"kind": "table",
+"num": "34",
+"box": [
+55,
+105,
+632,
+775
+],
+"title": "Average values of macronutrients and dietary fibre in various food groups"
+},
+{
+"kind": "table",
+"num": "36",
+"box": [
+645,
+105,
+1190,
+775
+],
+"title": "Average values of micronutrients (minerals) in various food groups"
+},
+{
+"kind": "table",
+"num": "35",
+"box": [
+50,
+816,
+1187,
+1475
+],
+"title": "Average values of micronutrients (vitamins) in various food groups"
+}
+]
+},
+"803": {
+"drop": [
+[
+300,
+1200
+]
+],
+"add": [
+{
+"kind": "table",
+"num": "42",
+"box": [
+39,
+994,
+584,
+1380
+],
+"title": "Nutrition programmes in India"
+}
+]
+},
+"804": {
+"drop": [
+[
+300,
+1350
+]
+],
+"add": [
+{
+"kind": "table",
+"num": "43",
+"box": [
+65,
+1233,
+613,
+1478
+],
+"title": "A mid-day school meal"
+}
+]
+},
+"853": {
+"drop": [
+[
+600,
+150
+]
+],
+"add": [
+{
+"kind": "table",
+"num": "1",
+"box": [
+0,
+70,
+1240,
+1640
+],
+"title": "Sustainable Development Goal 3 : Ensure healthy lives and promote well-being for all at all ages."
+}
+]
+},
+"856": {
+"drop": [
+[
+300,
+1100
+]
+],
+"add": [
+{
+"kind": "table",
+"num": "4",
+"box": [
+0,
+757,
+612,
+1508
+],
+"title": "Selected SDG targets and proposed indicators linked to infectious diseases, by type of indicator"
+},
+{
+"kind": "table",
+"num": "5",
+"box": [
+630,
+12,
+1216,
+845
+],
+"title": "Summary of specific targets in global plans"
+}
+]
+},
+"913": {
+"drop": [
+[
+540,
+1430
+]
+],
+"add": [
+{
+"kind": "fig",
+"num": "7",
+"box": [
+202,
+1284,
+884,
+1640
+],
+"title": "RCA Latrine (Indirect type)"
+}
+]
+},
+"915": {
+"drop": [
+[
+250,
+270
+]
+],
+"add": [
+{
+"kind": "fig",
+"num": "9",
+"box": [
+79,
+110,
+418,
+452
+],
+"title": "Aqua privy"
+}
+]
+},
+"928": {
+"drop": [
+[
+430,
+1430
+]
+],
+"add": [
+{
+"kind": "fig",
+"num": "3",
+"box": [
+180,
+1261,
+683,
+1640
+],
+"title": "Life cycle of housefly"
+}
+]
+},
+"993": {
+"drop": [
+[
+300,
+300
+]
+],
+"add": [
+{
+"kind": "table",
+"num": "2",
+"box": [
+0,
+104,
+506,
+545
+],
+"title": "Factors associated with a high risk for drug abuse"
+}
+]
+},
+"1021": {
+"drop": [],
+"add": [
+{
+"kind": "table",
+"num": "2",
+"box": [
+117,
+92,
+1218,
+402
+],
+"title": "A rundown of assets of mass media and personal communication"
+}
+]
+},
+"129": {
+"drop": [],
+"add": [
+{
+"kind": "table",
+"num": "33",
+"box": [
+27,
+70,
+1085,
+1062
+],
+"title": "Appropriate uses of human immunoglobulin in the prevention and treatment of disease"
+}
+]
+},
+"776": {
+"drop": [],
+"add": [
+{
+"kind": "table",
+"num": "26",
+"box": [
+680,
+45,
+1212,
+575
+],
+"title": "Essential amino acid (EAA) requirements : Adult"
+}
+]
+},
+"882": {
+"drop": [],
+"add": [
+{
+"kind": "table",
+"num": "9",
+"box": [
+28,
+5,
+612,
+225
+],
+"title": "Classification of hardness in water"
+}
+]
+},
+"313": {
+"drop": [],
+"add": [
+{
+"kind": "fig",
+"num": "4",
+"box": [
+55,
+82,
+1190,
+772
+],
+"title": "Algorithms for hospital management of moderate dengue patients with warning signs"
+}
+]
+},
+"405": {
+"drop": [],
+"add": [
+{
+"kind": "fig",
+"num": "4",
+"box": [
+20,
+125,
+1165,
+1590
+],
+"title": "Management of genital ulcers"
+}
+]
+},
+"314": {
+"drop": [],
+"add": [
+{
+"kind": "fig",
+"num": "5",
+"box": [
+40,
+832,
+1240,
+1545
+],
+"title": "Algorithm for management of severe dengue with compensated shock"
+}
+]
+},
+"452": {
+"drop": [],
+"add": [
+{
+"kind": "fig",
+"num": "1",
+"box": [
+55,
+72,
+1150,
+670
+],
+"title": "Algorithm for stroke patients at primary health centre"
+}
+]
+},
+"812": {
+"drop": [],
+"add": [
+{
+"kind": "fig",
+"num": "1",
+"box": [
+95,
+52,
+1240,
+835
+],
+"title": "Social factors influencing the health of people"
+}
+]
+},
+"846": {
+"drop": [],
+"add": [
+{
+"kind": "fig",
+"num": "3",
+"box": [
+100,
+62,
+1175,
+885
+],
+"title": "Reproductive health as a poverty reduction strategy"
+}
+]
+},
+"406": {
+"drop": [],
+"add": [
+{
+"kind": "fig",
+"num": "5",
+"box": [
+5,
+95,
+1215,
+1652
+],
+"title": "Syndromic management of scrotal swelling"
+}
+]
+},
+"522": {
+"drop": [],
+"add": [
+{
+"kind": "fig",
+"num": "9",
+"box": [
+90,
+1008,
+1130,
+1572
+],
+"title": "Activities to reduce HIV–TB mortality"
+}
+]
+},
+"31": {
+"drop": [],
+"add": [
+{
+"kind": "fig",
+"num": "3",
+"box": [
+60,
+70,
+580,
+715
+],
+"title": "Determinants of health"
+}
+]
+},
+"108": {
+"drop": [],
+"add": [
+{
+"kind": "fig",
+"num": "13",
+"box": [
+655,
+1085,
+1170,
+1258
+],
+"title": "Model in which one factor is shown to lead to more than one disease"
+}
+]
+},
+"164": {
+"drop": [],
+"add": [
+{
+"kind": "fig",
+"num": "1",
+"box": [
+80,
+285,
+625,
+531
+],
+"title": "Model for early detection programmes"
+}
+]
+},
+"418": {
+"drop": [],
+"add": [
+{
+"kind": "fig",
+"num": "2",
+"box": [
+86,
+50,
+643,
+552
+],
+"title": "Relationship of CD4 count to development of opportunistic infection"
+}
+]
+},
+"670": {
+"drop": [],
+"add": [
+{
+"kind": "fig",
+"num": "15",
+"box": [
+448,
+55,
+871,
+428
+],
+"title": "Causes of neonatal deaths in India, 2017"
+},
+{
+"kind": "table",
+"num": "f1",
+"box": [
+523,
+802,
+868,
+872
+],
+"title": "Post-neonatal mortality rate"
+}
+]
+},
+"679": {
+"drop": [],
+"add": [
+{
+"kind": "fig",
+"num": "18",
+"box": [
+65,
+50,
+887,
+544
+],
+"title": "Causes of death among children under 5 years, India, 2016"
+}
+]
+},
+"863": {
+"drop": [],
+"add": [
+{
+"kind": "fig",
+"num": "1",
+"box": [
+11,
+1090,
+1178,
+1614
+],
+"title": "Slow sand filtration of tank water"
+}
+]
+},
+"649": {
+"drop": [],
+"add": [
+{
+"kind": "fig",
+"num": "8",
+"box": [
+70,
+60,
+942,
+825
+],
+"title": "ICDS growth chart for girls"
+}
+]
+},
+"517": {
+"drop": [],
+"add": [
+{
+"kind": "fig",
+"num": "6",
+"box": [
+0,
+1045,
+1093,
+1652
+],
+"title": "NACP Phase–V : Guiding Principles"
+}
+]
+},
+"63": {
+"drop": [],
+"add": [
+{
+"kind": "fig",
+"num": "11",
+"box": [
+590,
+497,
+1135,
+1225
+],
+"title": "Leading causes of death globally"
+}
+]
+},
+"81": {
+"drop": [],
+"add": [
+{
+"kind": "fig",
+"num": "2",
+"box": [
+585,
+690,
+1112,
+1166
+],
+"title": "Number of cases of a disease beginning, developing and ending during a period of time"
+},
+{
+"kind": "table",
+"num": "f1",
+"box": [
+27,
+350,
+528,
+465
+],
+"title": "Attack rate"
+},
+{
+"kind": "table",
+"num": "f2",
+"box": [
+680,
+117,
+1075,
+236
+],
+"title": "Point prevalence"
+},
+{
+"kind": "table",
+"num": "f3",
+"box": [
+679,
+538,
+1083,
+643
+],
+"title": "Period prevalence"
+},
+{
+"kind": "table",
+"num": "f4",
+"box": [
+595,
+1316,
+1060,
+1446
+],
+"title": "Prevalence, incidence and duration"
+}
+]
+},
+"102": {
+"drop": [],
+"add": [
+{
+"kind": "fig",
+"num": "9",
+"box": [
+38,
+58,
+606,
+781
+],
+"title": "Design of a randomized controlled trial"
+}
+]
+},
+"109": {
+"drop": [],
+"add": [
+{
+"kind": "fig",
+"num": "14",
+"box": [
+34,
+95,
+572,
+250
+],
+"title": "A model of multifactorial causation"
+}
+]
+},
+"386": {
+"drop": [],
+"add": [
+{
+"kind": "fig",
+"num": "2",
+"box": [
+604,
+84,
+1172,
+662
+],
+"title": "Sites of nerve involvement"
+}
+]
+},
+"441": {
+"drop": [],
+"add": [
+{
+"kind": "fig",
+"num": "1",
+"box": [
+56,
+70,
+602,
+815
+],
+"title": "The importance of risk-factor combinations"
+}
+]
+},
+"579": {
+"drop": [],
+"add": [
+{
+"kind": "fig",
+"num": "1",
+"box": [
+0,
+85,
+529,
+790
+],
+"title": "Ten most populated countries of the world (mid-2024)"
+}
+]
+},
+"951": {
+"drop": [],
+"add": [
+{
+"kind": "fig",
+"num": "1",
+"box": [
+0,
+1030,
+480,
+1655
+],
+"title": "Management sequence of a sudden-onset disaster"
+}
+]
+},
+"1002": {
+"drop": [],
+"add": [
+{
+"kind": "fig",
+"num": "7",
+"box": [
+142,
+610,
+675,
+985
+],
+"title": "Malaria cases reported, 1971-1978 (excluding African Region)"
+}
+]
+},
+"52": {
+"drop": [
+[
+890,
+1100
+]
+],
+"add": [
+{
+"kind": "fig",
+"num": "5",
+"box": [
+50,
+975,
+590,
+1275
+],
+"title": "The triangle of epidemiology"
+},
+{
+"kind": "fig",
+"num": "6",
+"box": [
+619,
+986,
+1160,
+1345
+],
+"title": "Advanced model of the triangle of epidemiology"
+}
+]
+},
+"53": {
+"drop": [],
+"add": [
+{
+"kind": "fig",
+"num": "7",
+"box": [
+60,
+812,
+990,
+1515
+],
+"title": "Web of causation for myocardial infarction"
+}
+]
+},
+"143": {
+"drop": [],
+"add": [
+{
+"kind": "table",
+"num": "",
+"box": [
+45,
+224,
+552,
+1410
+],
+"title": "STEPS IN AN AEFI INVESTIGATION"
+},
+{
+"kind": "table",
+"num": "",
+"box": [
+562,
+80,
+1070,
+318
+],
+"title": "STEPS IN AN AEFI INVESTIGATION, steps 4 to 6"
+}
+]
+},
+"51": {
+"drop": [
+[
+870,
+1250
+]
+],
+"add": [
+{
+"kind": "fig",
+"num": "4",
+"box": [
+591,
+1126,
+1159,
+1417
+],
+"title": "Epidemiological triad"
+}
+]
+},
+"140": {
+"drop": [],
+"add": [
+{
+"kind": "table",
+"num": "a1",
+"box": [
+105,
+160,
+612,
+1020
+],
+"title": "Diagnostic features of anaphylaxis"
+},
+{
+"kind": "table",
+"num": "a2",
+"box": [
+635,
+68,
+1130,
+254
+],
+"title": "Diagnostic features of anaphylaxis, right-hand part"
+}
+]
+},
+"224": {
+"drop": [],
+"add": [
+{
+"kind": "table",
+"num": "a1",
+"box": [
+60,
+398,
+655,
+1060
+],
+"title": "Treatment outcomes for TB patients"
+},
+{
+"kind": "table",
+"num": "a2",
+"box": [
+38,
+1308,
+632,
+1532
+],
+"title": "Outcomes for RR-TB/MDR-TB/XDR-TB patients"
+},
+{
+"kind": "table",
+"num": "a3",
+"box": [
+665,
+98,
+1239,
+799
+],
+"title": "Outcomes for RR-TB/MDR-TB/XDR-TB patients, right-hand part"
+}
+]
+},
+"254": {
+"drop": [],
+"add": [
+{
+"kind": "table",
+"num": "a1",
+"box": [
+95,
+454,
+1225,
+1188
+],
+"title": "END TB STRATEGY"
+},
+{
+"kind": "table",
+"num": "a2",
+"box": [
+95,
+1236,
+1225,
+1474
+],
+"title": "90-90-90 targets of the Global Plan"
+}
+]
+},
+"255": {
+"drop": [],
+"add": [
+{
+"kind": "table",
+"num": "a1",
+"box": [
+22,
+345,
+576,
+944
+],
+"title": "Key Populations for TB"
+}
+]
+},
+"865": {
+"drop": [],
+"add": [
+{
+"kind": "table",
+"num": "a1",
+"box": [
+600,
+1028,
+1165,
+1330
+],
+"title": "A. Biological (Water-borne diseases)"
+}
+]
+},
+"30": {
+"drop": [],
+"add": [
+{
+"kind": "table",
+"num": "f2",
+"box": [
+103,
+868,
+600,
+1316
+],
+"title": "Human development index, worked example"
+},
+{
+"kind": "table",
+"num": "f1",
+"box": [
+106,
+296,
+547,
+352
+],
+"title": "Dimension index (equation 1)"
+}
+]
+},
+"75": {
+"drop": [],
+"add": [
+{
+"kind": "table",
+"num": "f1",
+"box": [
+72,
+675,
+486,
+736
+],
+"title": "Death rate"
+},
+{
+"kind": "table",
+"num": "f2",
+"box": [
+565,
+355,
+1118,
+442
+],
+"title": "Proportion, example"
+},
+{
+"kind": "table",
+"num": "f3",
+"box": [
+612,
+120,
+1059,
+171
+],
+"title": "Ratio, example 2"
+},
+{
+"kind": "table",
+"num": "f4",
+"box": [
+132,
+1380,
+265,
+1420
+],
+"title": "Ratio"
+}
+]
+},
+"77": {
+"drop": [],
+"add": [
+{
+"kind": "table",
+"num": "f1",
+"box": [
+131,
+711,
+473,
+766
+],
+"title": "Crude death rate"
+}
+]
+},
+"78": {
+"drop": [],
+"add": [
+{
+"kind": "table",
+"num": "f1",
+"box": [
+160,
+118,
+448,
+228
+],
+"title": "Case fatality rate (Ratio)"
+},
+{
+"kind": "table",
+"num": "f2",
+"box": [
+157,
+705,
+567,
+803
+],
+"title": "Proportional mortality from a specific disease"
+},
+{
+"kind": "table",
+"num": "f3",
+"box": [
+159,
+840,
+565,
+933
+],
+"title": "Under-5 proportionate mortality rate"
+},
+{
+"kind": "table",
+"num": "f4",
+"box": [
+159,
+991,
+565,
+1083
+],
+"title": "Proportional mortality rate for aged 50 years and above"
+},
+{
+"kind": "table",
+"num": "f5",
+"box": [
+625,
+398,
+1123,
+515
+],
+"title": "Survival rate"
+}
+]
+},
+"80": {
+"drop": [],
+"add": [
+{
+"kind": "table",
+"num": "f1",
+"box": [
+212,
+124,
+471,
+168
+],
+"title": "Standardized mortality ratio (SMR)"
+},
+{
+"kind": "table",
+"num": "f2",
+"box": [
+640,
+700,
+1105,
+792
+],
+"title": "Incidence"
+},
+{
+"kind": "table",
+"num": "f3",
+"box": [
+640,
+1262,
+1130,
+1363
+],
+"title": "Incidence rate (spells)"
+}
+]
+},
+"93": {
+"drop": [],
+"add": [
+{
+"kind": "table",
+"num": "f1",
+"box": [
+16,
+1441,
+440,
+1512
+],
+"title": "Relative risk"
+}
+]
+},
+"98": {
+"drop": [],
+"add": [
+{
+"kind": "table",
+"num": "f1",
+"box": [
+658,
+423,
+1136,
+509
+],
+"title": "Attributable risk"
+},
+{
+"kind": "table",
+"num": "f2",
+"box": [
+719,
+543,
+989,
+590
+],
+"title": "Attributable risk in the example (Table 18)"
+},
+{
+"kind": "table",
+"num": "f3",
+"box": [
+84,
+1085,
+584,
+1156
+],
+"title": "Relative risk (RR)"
+},
+{
+"kind": "table",
+"num": "f4",
+"box": [
+58,
+1184,
+363,
+1220
+],
+"title": "Relative risk of lung cancer in the example (Table 18)"
+}
+]
+},
+"120": {
+"drop": [],
+"add": [
+{
+"kind": "table",
+"num": "f1",
+"box": [
+76,
+1425,
+530,
+1550
+],
+"title": "Secondary attack rate (SAR)"
+},
+{
+"kind": "table",
+"num": "f2",
+"box": [
+625,
+547,
+1070,
+662
+],
+"title": "Secondary attack rate (SAR) with person–weeks"
+}
+]
+},
+"324": {
+"drop": [],
+"add": [
+{
+"kind": "table",
+"num": "f1",
+"box": [
+107,
+1376,
+570,
+1446
+],
+"title": "Annual parasite incidence (API)"
+},
+{
+"kind": "table",
+"num": "f2",
+"box": [
+695,
+160,
+1142,
+217
+],
+"title": "Annual blood examination rate (ABER)"
+}
+]
+},
+"373": {
+"drop": [],
+"add": [
+{
+"kind": "table",
+"num": "f1",
+"box": [
+660,
+1168,
+1203,
+1540
+],
+"title": "Kala-azar indicators"
+}
+]
+},
+"387": {
+"drop": [],
+"add": [
+{
+"kind": "table",
+"num": "f1",
+"box": [
+29,
+1484,
+568,
+1600
+],
+"title": "Bacteriological Index, example"
+}
+]
+},
+"583": {
+"drop": [],
+"add": [
+{
+"kind": "table",
+"num": "f1",
+"box": [
+3,
+638,
+543,
+735
+],
+"title": "Total dependency ratio"
+},
+{
+"kind": "table",
+"num": "f2",
+"box": [
+39,
+890,
+540,
+1012
+],
+"title": "Total dependency ratio, India mid-2023"
+}
+]
+},
+"585": {
+"drop": [],
+"add": [
+{
+"kind": "table",
+"num": "f1",
+"box": [
+0,
+100,
+501,
+172
+],
+"title": "Crude literacy rate"
+},
+{
+"kind": "table",
+"num": "f2",
+"box": [
+0,
+188,
+535,
+292
+],
+"title": "Effective literacy rate"
+}
+]
+},
+"587": {
+"drop": [],
+"add": [
+{
+"kind": "table",
+"num": "f1",
+"box": [
+588,
+797,
+1069,
+866
+],
+"title": "Birth Rate"
+},
+{
+"kind": "table",
+"num": "f2",
+"box": [
+584,
+1092,
+1051,
+1214
+],
+"title": "General Fertility Rate (GFR)"
+},
+{
+"kind": "table",
+"num": "f3",
+"box": [
+586,
+1492,
+1064,
+1592
+],
+"title": "General Marital Fertility Rate (GMFR)"
+}
+]
+},
+"588": {
+"drop": [],
+"add": [
+{
+"kind": "table",
+"num": "f1",
+"box": [
+138,
+254,
+590,
+372
+],
+"title": "Age-specific Fertility Rate (ASFR)"
+},
+{
+"kind": "table",
+"num": "f2",
+"box": [
+120,
+471,
+594,
+590
+],
+"title": "Age-specific Marital Fertility Rate (ASMFR)"
+},
+{
+"kind": "table",
+"num": "f3",
+"box": [
+140,
+826,
+357,
+958
+],
+"title": "Total Fertility Rate (TFR)"
+},
+{
+"kind": "table",
+"num": "f4",
+"box": [
+139,
+1078,
+371,
+1208
+],
+"title": "Total Marital Fertility Rate (TMFR)"
+},
+{
+"kind": "table",
+"num": "f5",
+"box": [
+139,
+1353,
+517,
+1484
+],
+"title": "Gross Reproduction Rate (GRR)"
+},
+{
+"kind": "table",
+"num": "f6",
+"box": [
+665,
+846,
+1153,
+924
+],
+"title": "Crude Marriage Rate"
+},
+{
+"kind": "table",
+"num": "f7",
+"box": [
+664,
+1035,
+1182,
+1130
+],
+"title": "General Marriage Rate"
+}
+]
+},
+"609": {
+"drop": [],
+"add": [
+{
+"kind": "table",
+"num": "f1",
+"box": [
+0,
+446,
+545,
+525
+],
+"title": "Pearl index (failure rate per HWY)"
+}
+]
+},
+"660": {
+"drop": [],
+"add": [
+{
+"kind": "table",
+"num": "f1",
+"box": [
+41,
+594,
+426,
+697
+],
+"title": "Maternal mortality rate (ratio)"
+}
+]
+},
+"666": {
+"drop": [],
+"add": [
+{
+"kind": "table",
+"num": "f1",
+"box": [
+443,
+257,
+888,
+339
+],
+"title": "Stillbirth rate"
+}
+]
+},
+"667": {
+"drop": [],
+"add": [
+{
+"kind": "table",
+"num": "f1",
+"box": [
+58,
+633,
+448,
+731
+],
+"title": "Perinatal mortality rate (PMR), WHO definition, nations with well established vital records of stillbirths"
+},
+{
+"kind": "table",
+"num": "f2",
+"box": [
+54,
+775,
+471,
+847
+],
+"title": "Perinatal mortality rate, WHO definition, nations with less well established vital records"
+},
+{
+"kind": "table",
+"num": "f3",
+"box": [
+65,
+1050,
+446,
+1160
+],
+"title": "Perinatal mortality rate for international comparison"
+}
+]
+},
+"668": {
+"drop": [],
+"add": [
+{
+"kind": "table",
+"num": "f1",
+"box": [
+518,
+92,
+812,
+158
+],
+"title": "Neonatal mortality rate"
+}
+]
+},
+"675": {
+"drop": [],
+"add": [
+{
+"kind": "table",
+"num": "f1",
+"box": [
+545,
+1089,
+931,
+1186
+],
+"title": "1–4 year mortality rate"
+}
+]
+},
+"676": {
+"drop": [],
+"add": [
+{
+"kind": "table",
+"num": "f1",
+"box": [
+445,
+733,
+861,
+797
+],
+"title": "Child mortality rate (under-5)"
+}
+]
+},
+"680": {
+"drop": [],
+"add": [
+{
+"kind": "table",
+"num": "f1",
+"box": [
+19,
+598,
+395,
+656
+],
+"title": "Child survival rate"
+}
+]
+},
+"773": {
+"drop": [],
+"add": [
+{
+"kind": "table",
+"num": "f1",
+"box": [
+616,
+1345,
+1120,
+1482
+],
+"title": "Units of energy"
+}
+]
+},
+"775": {
+"drop": [],
+"add": [
+{
+"kind": "table",
+"num": "f1",
+"box": [
+16,
+1541,
+594,
+1628
+],
+"title": "Amino acid score"
+}
+]
+},
+"844": {
+"drop": [],
+"add": [
+{
+"kind": "table",
+"num": "f1",
+"box": [
+660,
+316,
+1229,
+422
+],
+"title": "Global hunger index (GHI)"
+}
+]
+},
+"872": {
+"drop": [],
+"add": [
+{
+"kind": "table",
+"num": "f1",
+"box": [
+693,
+1351,
+1113,
+1403
+],
+"title": "Volume of water in a well"
+}
+]
+},
+"878": {
+"drop": [],
+"add": [
+{
+"kind": "table",
+"num": "f1",
+"box": [
+642,
+1357,
+1195,
+1434
+],
+"title": "Nitrate and nitrite together"
+}
+]
+},
+"895": {
+"drop": [],
+"add": [
+{
+"kind": "table",
+"num": "f1",
+"box": [
+603,
+1480,
+1173,
+1564
+],
+"title": "Daylight factor (D.F.)"
+}
+]
+},
+"904": {
+"drop": [],
+"add": [
+{
+"kind": "table",
+"num": "f1",
+"box": [
+90,
+374,
+400,
+443
+],
+"title": "Relative humidity (RH)"
+},
+{
+"kind": "table",
+"num": "f2",
+"box": [
+91,
+480,
+577,
+547
+],
+"title": "Relative humidity (RH), from the vapour pressure"
+}
+]
+},
+"624": {
+"drop": [],
+"add": [
+{
+"kind": "table",
+"num": "f1",
+"box": [
+48,
+682,
+467,
+844
+],
+"title": "Estimation of the number of pregnancies annually, example"
+}
+]
+},
+"205": {
+"drop": [
+[
+900,
+950
+],
+[
+900,
+950
+],
+[
+900,
+950
+]
+],
+"add": [
+{
+"kind": "table",
+"num": "",
+"box": [
+584,
+862,
+1145,
+1090
+],
+"title": "Variants being monitored"
+}
+]
+},
+"156": {
+"drop": [],
+"add": [
+{
+"kind": "table",
+"num": "",
+"box": [
+655,
+165,
+1155,
+760
+],
+"title": "Factors affecting the efficacy of sterilization"
+}
+]
+}
+}

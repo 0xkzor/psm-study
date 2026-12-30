@@ -1,0 +1,4517 @@
+[
+{
+"ch": 1,
+"title": "Man and Medicine: Towards Health for All",
+"dir": "01-man-and-medicine-towards-health-for-all",
+"file": "ch01_01_man-and-medicine-towards-health-for-all.md",
+"name": "Man and Medicine: Towards Health for All",
+"p0": 1,
+"p1": 5,
+"heads": [
+"I. MEDICINE IN ANTIQUITY"
+],
+"chars": 26549
+},
+{
+"ch": 1,
+"title": "Man and Medicine: Towards Health for All",
+"dir": "01-man-and-medicine-towards-health-for-all",
+"file": "ch01_02_dawn-of-scientific-medicine.md",
+"name": "Dawn of scientific medicine",
+"p0": 5,
+"p1": 9,
+"heads": [
+"II. DAWN OF SCIENTIFIC MEDICINE",
+"III. MODERN MEDICINE"
+],
+"chars": 31304
+},
+{
+"ch": 1,
+"title": "Man and Medicine: Towards Health for All",
+"dir": "01-man-and-medicine-towards-health-for-all",
+"file": "ch01_03_medical-revolution.md",
+"name": "Medical revolution",
+"p0": 9,
+"p1": 12,
+"heads": [
+"IV. MEDICAL REVOLUTION",
+"V. HEALTH CARE REVOLUTION"
+],
+"chars": 20805
+},
+{
+"ch": 2,
+"title": "Concept of Health and Disease",
+"dir": "02-concept-of-health-and-disease",
+"file": "ch02_01_concept-of-health-and-disease.md",
+"name": "Concept of Health and Disease",
+"p0": 13,
+"p1": 14,
+"heads": [
+"CHANGING CONCEPTS"
+],
+"chars": 5989
+},
+{
+"ch": 2,
+"title": "Concept of Health and Disease",
+"dir": "02-concept-of-health-and-disease",
+"file": "ch02_02_definition-of-health.md",
+"name": "Definition of health",
+"p0": 14,
+"p1": 18,
+"heads": [
+"DEFINITION OF HEALTH",
+"DIMENSIONS OF HEALTH",
+"POSITIVE HEALTH",
+"HEALTH – A RELATIVE CONCEPT",
+"CONCEPT OF WELL-BEING",
+"STEPS TO ESTIMATE THE HUMAN DEVELOPMENT INDEX (27)"
+],
+"chars": 25554
+},
+{
+"ch": 2,
+"title": "Concept of Health and Disease",
+"dir": "02-concept-of-health-and-disease",
+"file": "ch02_03_spectrum-of-health.md",
+"name": "SPECTRUM OF HEALTH",
+"p0": 18,
+"p1": 21,
+"heads": [
+"SPECTRUM OF HEALTH",
+"DETERMINANTS OF HEALTH"
+],
+"chars": 14832
+},
+{
+"ch": 2,
+"title": "Concept of Health and Disease",
+"dir": "02-concept-of-health-and-disease",
+"file": "ch02_04_ecology-of-health.md",
+"name": "Ecology of health",
+"p0": 21,
+"p1": 23,
+"heads": [
+"ECOLOGY OF HEALTH",
+"RIGHT TO HEALTH",
+"RESPONSIBILITY FOR HEALTH"
+],
+"chars": 16455
+},
+{
+"ch": 2,
+"title": "Concept of Health and Disease",
+"dir": "02-concept-of-health-and-disease",
+"file": "ch02_05_health-and-development.md",
+"name": "Health and development",
+"p0": 23,
+"p1": 24,
+"heads": [
+"HEALTH AND DEVELOPMENT",
+"HEALTH DEVELOPMENT"
+],
+"chars": 5244
+},
+{
+"ch": 2,
+"title": "Concept of Health and Disease",
+"dir": "02-concept-of-health-and-disease",
+"file": "ch02_06_indicators-of-health.md",
+"name": "Indicators of health",
+"p0": 24,
+"p1": 28,
+"heads": [
+"INDICATORS OF HEALTH"
+],
+"chars": 22767
+},
+{
+"ch": 2,
+"title": "Concept of Health and Disease",
+"dir": "02-concept-of-health-and-disease",
+"file": "ch02_07_special-indicators-series.md",
+"name": "Special indicators series",
+"p0": 28,
+"p1": 35,
+"heads": [
+"SPECIAL INDICATORS SERIES"
+],
+"chars": 38328
+},
+{
+"ch": 2,
+"title": "Concept of Health and Disease",
+"dir": "02-concept-of-health-and-disease",
+"file": "ch02_08_the-urban-rural-divide-in-health-and-developme.md",
+"name": "THE URBAN-RURAL DIVIDE IN HEALTH AND DEVELOPMENT",
+"p0": 35,
+"p1": 36,
+"heads": [
+"THE URBAN-RURAL DIVIDE IN HEALTH AND DEVELOPMENT"
+],
+"chars": 4147
+},
+{
+"ch": 2,
+"title": "Concept of Health and Disease",
+"dir": "02-concept-of-health-and-disease",
+"file": "ch02_09_health-service-philosophies.md",
+"name": "Health service philosophies",
+"p0": 36,
+"p1": 39,
+"heads": [
+"HEALTH SERVICE PHILOSOPHIES"
+],
+"chars": 18114
+},
+{
+"ch": 2,
+"title": "Concept of Health and Disease",
+"dir": "02-concept-of-health-and-disease",
+"file": "ch02_10_concept-of-disease.md",
+"name": "Concept of disease",
+"p0": 39,
+"p1": 41,
+"heads": [
+"CONCEPT OF DISEASE",
+"CONCEPT OF CAUSATION"
+],
+"chars": 13508
+},
+{
+"ch": 2,
+"title": "Concept of Health and Disease",
+"dir": "02-concept-of-health-and-disease",
+"file": "ch02_11_natural-history-of-disease.md",
+"name": "Natural history of disease",
+"p0": 41,
+"p1": 46,
+"heads": [
+"NATURAL HISTORY OF DISEASE"
+],
+"chars": 27980
+},
+{
+"ch": 2,
+"title": "Concept of Health and Disease",
+"dir": "02-concept-of-health-and-disease",
+"file": "ch02_12_concepts-of-control.md",
+"name": "Concepts of control",
+"p0": 46,
+"p1": 47,
+"heads": [
+"CONCEPTS OF CONTROL"
+],
+"chars": 8285
+},
+{
+"ch": 2,
+"title": "Concept of Health and Disease",
+"dir": "02-concept-of-health-and-disease",
+"file": "ch02_13_concepts-of-prevention.md",
+"name": "Concepts of prevention",
+"p0": 47,
+"p1": 51,
+"heads": [
+"CONCEPTS OF PREVENTION",
+"MODES OF INTERVENTION"
+],
+"chars": 24258
+},
+{
+"ch": 2,
+"title": "Concept of Health and Disease",
+"dir": "02-concept-of-health-and-disease",
+"file": "ch02_14_changing-pattern-of-disease.md",
+"name": "Changing pattern of disease",
+"p0": 51,
+"p1": 53,
+"heads": [
+"CHANGING PATTERN OF DISEASE",
+"1. COVID-19"
+],
+"chars": 8681
+},
+{
+"ch": 2,
+"title": "Concept of Health and Disease",
+"dir": "02-concept-of-health-and-disease",
+"file": "ch02_15_population-medicine.md",
+"name": "Population medicine",
+"p0": 53,
+"p1": 57,
+"heads": [
+"POPULATION MEDICINE",
+"HOSPITALS AND COMMUNITY"
+],
+"chars": 24207
+},
+{
+"ch": 2,
+"title": "Concept of Health and Disease",
+"dir": "02-concept-of-health-and-disease",
+"file": "ch02_16_disease-classification.md",
+"name": "Disease classification",
+"p0": 57,
+"p1": 59,
+"heads": [
+"DISEASE CLASSIFICATION"
+],
+"chars": 18601
+},
+{
+"ch": 3,
+"title": "Principles of Epidemiology and Epidemiologic Methods",
+"dir": "03-principles-of-epidemiology-and-epidemiol",
+"file": "ch03_01_principles-of-epidemiology-and-epidemiologic-m.md",
+"name": "Principles of Epidemiology and Epidemiologic Methods",
+"p0": 60,
+"p1": 61,
+"heads": [],
+"chars": 8323
+},
+{
+"ch": 3,
+"title": "Principles of Epidemiology and Epidemiologic Methods",
+"dir": "03-principles-of-epidemiology-and-epidemiol",
+"file": "ch03_02_aims-of-epidemiology.md",
+"name": "Aims of Epidemiology",
+"p0": 61,
+"p1": 64,
+"heads": [
+"RELATED TO HEALTH EVENTS",
+"RELATED TO HEALTH ACTION",
+"BASIC MEASUREMENTS IN EPIDEMIOLOGY",
+"3. PROPORTION"
+],
+"chars": 16406
+},
+{
+"ch": 3,
+"title": "Principles of Epidemiology and Epidemiologic Methods",
+"dir": "03-principles-of-epidemiology-and-epidemiol",
+"file": "ch03_03_measurement-of-mortality.md",
+"name": "Measurement of mortality",
+"p0": 64,
+"p1": 65,
+"heads": [
+"MEASUREMENT OF MORTALITY"
+],
+"chars": 5291
+},
+{
+"ch": 3,
+"title": "Principles of Epidemiology and Epidemiologic Methods",
+"dir": "03-principles-of-epidemiology-and-epidemiol",
+"file": "ch03_04_rates-and-ratios.md",
+"name": "Rates and ratios",
+"p0": 65,
+"p1": 68,
+"heads": [
+"MORTALITY RATES AND RATIOS",
+"DIRECT STANDARDIZATION",
+"INDIRECT AGE STANDARDIZATION"
+],
+"chars": 18285
+},
+{
+"ch": 3,
+"title": "Principles of Epidemiology and Epidemiologic Methods",
+"dir": "03-principles-of-epidemiology-and-epidemiol",
+"file": "ch03_05_measurement-of-morbidity.md",
+"name": "Measurement of morbidity",
+"p0": 68,
+"p1": 70,
+"heads": [
+"MEASUREMENT OF MORBIDITY",
+"INCIDENCE",
+"USES OF INCIDENCE RATE",
+"PREVALENCE"
+],
+"chars": 12933
+},
+{
+"ch": 3,
+"title": "Principles of Epidemiology and Epidemiologic Methods",
+"dir": "03-principles-of-epidemiology-and-epidemiol",
+"file": "ch03_06_epidemiologic-methods.md",
+"name": "Epidemiologic methods",
+"p0": 70,
+"p1": 71,
+"heads": [
+"EPIDEMIOLOGIC METHODS"
+],
+"chars": 2392
+},
+{
+"ch": 3,
+"title": "Principles of Epidemiology and Epidemiologic Methods",
+"dir": "03-principles-of-epidemiology-and-epidemiol",
+"file": "ch03_07_descriptive-epidemiology.md",
+"name": "Descriptive epidemiology",
+"p0": 71,
+"p1": 76,
+"heads": [
+"DESCRIPTIVE EPIDEMIOLOGY",
+"TIME DISTRIBUTION",
+"PLACE DISTRIBUTION"
+],
+"chars": 28890
+},
+{
+"ch": 3,
+"title": "Principles of Epidemiology and Epidemiologic Methods",
+"dir": "03-principles-of-epidemiology-and-epidemiol",
+"file": "ch03_08_person-distribution.md",
+"name": "PERSON DISTRIBUTION",
+"p0": 76,
+"p1": 78,
+"heads": [
+"PERSON DISTRIBUTION"
+],
+"chars": 14107
+},
+{
+"ch": 3,
+"title": "Principles of Epidemiology and Epidemiologic Methods",
+"dir": "03-principles-of-epidemiology-and-epidemiol",
+"file": "ch03_09_analytical-epidemiology.md",
+"name": "Analytical epidemiology",
+"p0": 78,
+"p1": 83,
+"heads": [
+"ANALYTICAL EPIDEMIOLOGY",
+"CASE CONTROL STUDY",
+"(1) SELECTION OF CASES",
+"(2) SELECTION OF CONTROLS",
+"(a) EXPOSURE RATES",
+"(b) ESTIMATION OF RISK"
+],
+"chars": 28050
+},
+{
+"ch": 3,
+"title": "Principles of Epidemiology and Epidemiologic Methods",
+"dir": "03-principles-of-epidemiology-and-epidemiol",
+"file": "ch03_10_cohort-study.md",
+"name": "Cohort study",
+"p0": 83,
+"p1": 88,
+"heads": [
+"COHORT STUDY",
+"ELEMENTS OF A COHORT STUDY",
+"RELATIVE RISK",
+"ATTRIBUTABLE RISK",
+"POPULATION-ATTRIBUTABLE RISK"
+],
+"chars": 33774
+},
+{
+"ch": 3,
+"title": "Principles of Epidemiology and Epidemiologic Methods",
+"dir": "03-principles-of-epidemiology-and-epidemiol",
+"file": "ch03_11_experimental-epidemiology.md",
+"name": "Experimental epidemiology",
+"p0": 88,
+"p1": 93,
+"heads": [
+"EXPERIMENTAL EPIDEMIOLOGY",
+"RANDOMIZED CONTROLLED TRIALS",
+"SOME STUDY DESIGNS"
+],
+"chars": 31741
+},
+{
+"ch": 3,
+"title": "Principles of Epidemiology and Epidemiologic Methods",
+"dir": "03-principles-of-epidemiology-and-epidemiol",
+"file": "ch03_12_non-randomized-trials.md",
+"name": "NON-RANDOMIZED TRIALS",
+"p0": 93,
+"p1": 95,
+"heads": [
+"NON-RANDOMIZED TRIALS"
+],
+"chars": 9937
+},
+{
+"ch": 3,
+"title": "Principles of Epidemiology and Epidemiologic Methods",
+"dir": "03-principles-of-epidemiology-and-epidemiol",
+"file": "ch03_13_association-and-causation.md",
+"name": "Association and causation",
+"p0": 95,
+"p1": 99,
+"heads": [
+"ASSOCIATION AND CAUSATION",
+"ASSOCIATION BETWEEN CIGARETTE SMOKING AND LUNG CANCER"
+],
+"chars": 24354
+},
+{
+"ch": 3,
+"title": "Principles of Epidemiology and Epidemiologic Methods",
+"dir": "03-principles-of-epidemiology-and-epidemiol",
+"file": "ch03_14_uses-of-epidemiology.md",
+"name": "Uses of epidemiology",
+"p0": 99,
+"p1": 100,
+"heads": [
+"USES OF EPIDEMIOLOGY"
+],
+"chars": 9121
+},
+{
+"ch": 3,
+"title": "Principles of Epidemiology and Epidemiologic Methods",
+"dir": "03-principles-of-epidemiology-and-epidemiol",
+"file": "ch03_15_infectious-disease-epidemiology.md",
+"name": "Infectious disease epidemiology",
+"p0": 100,
+"p1": 102,
+"heads": [
+"INFECTIOUS DISEASE EPIDEMIOLOGY",
+"INFECTIOUS DISEASE",
+"CONTAGIOUS DISEASE",
+"COMMUNICABLE DISEASE"
+],
+"chars": 11887
+},
+{
+"ch": 3,
+"title": "Principles of Epidemiology and Epidemiologic Methods",
+"dir": "03-principles-of-epidemiology-and-epidemiol",
+"file": "ch03_16_disease-transmission.md",
+"name": "Disease transmission",
+"p0": 102,
+"p1": 107,
+"heads": [
+"DYNAMICS OF DISEASE TRANSMISSION",
+"MODES OF TRANSMISSION",
+"SOF",
+"B INDIRECT TRANSMISSION"
+],
+"chars": 26288
+},
+{
+"ch": 3,
+"title": "Principles of Epidemiology and Epidemiologic Methods",
+"dir": "03-principles-of-epidemiology-and-epidemiol",
+"file": "ch03_17_susceptible-host.md",
+"name": "SUSCEPTIBLE HOST",
+"p0": 107,
+"p1": 109,
+"heads": [
+"SUSCEPTIBLE HOST",
+"HOST DEFENCES",
+"SPECIFIC DEFENCES"
+],
+"chars": 13223
+},
+{
+"ch": 3,
+"title": "Principles of Epidemiology and Epidemiologic Methods",
+"dir": "03-principles-of-epidemiology-and-epidemiol",
+"file": "ch03_18_immunity.md",
+"name": "Immunity",
+"p0": 109,
+"p1": 111,
+"heads": [],
+"chars": 13461
+},
+{
+"ch": 3,
+"title": "Principles of Epidemiology and Epidemiologic Methods",
+"dir": "03-principles-of-epidemiology-and-epidemiol",
+"file": "ch03_19_immunizing-agents.md",
+"name": "Immunizing agents",
+"p0": 111,
+"p1": 116,
+"heads": [
+"IMMUNIZING AGENTS",
+"FUTURE PROSPECTS (119)"
+],
+"chars": 33518
+},
+{
+"ch": 3,
+"title": "Principles of Epidemiology and Epidemiologic Methods",
+"dir": "03-principles-of-epidemiology-and-epidemiol",
+"file": "ch03_20_cold-chain.md",
+"name": "Cold chain",
+"p0": 116,
+"p1": 121,
+"heads": [
+"THE COLD CHAIN"
+],
+"chars": 21669
+},
+{
+"ch": 3,
+"title": "Principles of Epidemiology and Epidemiologic Methods",
+"dir": "03-principles-of-epidemiology-and-epidemiol",
+"file": "ch03_21_open-vial-policy.md",
+"name": "Open Vial Policy",
+"p0": 121,
+"p1": 123,
+"heads": [
+"OPEN VIAL POLICY (2015)"
+],
+"chars": 9522
+},
+{
+"ch": 3,
+"title": "Principles of Epidemiology and Epidemiologic Methods",
+"dir": "03-principles-of-epidemiology-and-epidemiol",
+"file": "ch03_22_adverse-events-after-immunization.md",
+"name": "Adverse events after immunization",
+"p0": 123,
+"p1": 129,
+"heads": [
+"ADVERSE EVENTS FOLLOWING IMMUNIZATION",
+"COMMON, MINOR VACCINE REACTIONS"
+],
+"chars": 28248
+},
+{
+"ch": 3,
+"title": "Principles of Epidemiology and Epidemiologic Methods",
+"dir": "03-principles-of-epidemiology-and-epidemiol",
+"file": "ch03_23_precautions-to-be-taken.md",
+"name": "PRECAUTIONS TO BE TAKEN",
+"p0": 129,
+"p1": 131,
+"heads": [
+"PRECAUTIONS TO BE TAKEN"
+],
+"chars": 11570
+},
+{
+"ch": 3,
+"title": "Principles of Epidemiology and Epidemiologic Methods",
+"dir": "03-principles-of-epidemiology-and-epidemiol",
+"file": "ch03_24_disease-prevention-and-control.md",
+"name": "Disease prevention and control",
+"p0": 131,
+"p1": 135,
+"heads": [
+"DISEASE PREVENTION AND CONTROL",
+"(1) EARLY DIAGNOSIS",
+"(2) NOTIFICATION",
+"(3) EPIDEMIOLOGICAL INVESTIGATIONS",
+"(5) TREATMENT",
+"(6) QUARANTINE",
+"(1) ACTIVE IMMUNIZATION"
+],
+"chars": 22291
+},
+{
+"ch": 3,
+"title": "Principles of Epidemiology and Epidemiologic Methods",
+"dir": "03-principles-of-epidemiology-and-epidemiol",
+"file": "ch03_25_immunization-schedule.md",
+"name": "Immunization schedule",
+"p0": 135,
+"p1": 140,
+"heads": [
+"IMMUNIZATION SCHEDULES",
+"(3) COMBINED PASSIVE AND ACTIVE",
+"(4) CHEMOPROPHYLAXIS",
+"(5) NON-SPECIFIC MEASURES"
+],
+"chars": 25712
+},
+{
+"ch": 3,
+"title": "Principles of Epidemiology and Epidemiologic Methods",
+"dir": "03-principles-of-epidemiology-and-epidemiol",
+"file": "ch03_26_health-advice-to-travellers.md",
+"name": "HEALTH ADVICE TO TRAVELLERS",
+"p0": 140,
+"p1": 140,
+"heads": [
+"HEALTH ADVICE TO TRAVELLERS"
+],
+"chars": 5263
+},
+{
+"ch": 3,
+"title": "Principles of Epidemiology and Epidemiologic Methods",
+"dir": "03-principles-of-epidemiology-and-epidemiol",
+"file": "ch03_27_disinfection.md",
+"name": "Disinfection",
+"p0": 140,
+"p1": 147,
+"heads": [
+"DISINFECTION"
+],
+"chars": 39156
+},
+{
+"ch": 3,
+"title": "Principles of Epidemiology and Epidemiologic Methods",
+"dir": "03-principles-of-epidemiology-and-epidemiol",
+"file": "ch03_28_investigation-of-an-epidemic.md",
+"name": "Investigation of an epidemic",
+"p0": 147,
+"p1": 150,
+"heads": [
+"1 NV ESTIGATION OF AN EPIDEMIC"
+],
+"chars": 25768
+},
+{
+"ch": 4,
+"title": "Screening for Disease",
+"dir": "04-screening-for-disease",
+"file": "ch04_01_concept-of-screening.md",
+"name": "Concept of screening",
+"p0": 151,
+"p1": 152,
+"heads": [],
+"chars": 8453
+},
+{
+"ch": 4,
+"title": "Screening for Disease",
+"dir": "04-screening-for-disease",
+"file": "ch04_02_uses-of-screening.md",
+"name": "Uses of screening",
+"p0": 152,
+"p1": 153,
+"heads": [],
+"chars": 5313
+},
+{
+"ch": 4,
+"title": "Screening for Disease",
+"dir": "04-screening-for-disease",
+"file": "ch04_03_criteria-for-screening.md",
+"name": "Criteria for screening",
+"p0": 153,
+"p1": 155,
+"heads": [
+"CRITERIA FOR SCREENING"
+],
+"chars": 10265
+},
+{
+"ch": 4,
+"title": "Screening for Disease",
+"dir": "04-screening-for-disease",
+"file": "ch04_04_sensitivity-and-specificity.md",
+"name": "Sensitivity and specificity",
+"p0": 155,
+"p1": 158,
+"heads": [],
+"chars": 18462
+},
+{
+"ch": 5,
+"title": "Epidemiology of Communicable Diseases",
+"dir": "05-epidemiology-of-communicable-diseases",
+"file": "ch05_01_smallpox.md",
+"name": "Smallpox",
+"p0": 159,
+"p1": 161,
+"heads": [
+"RESPIRATORY INFECTIONS",
+"SMALLPOX (VARIOLA)",
+"MPOX"
+],
+"chars": 12422
+},
+{
+"ch": 5,
+"title": "Epidemiology of Communicable Diseases",
+"dir": "05-epidemiology-of-communicable-diseases",
+"file": "ch05_02_chickenpox.md",
+"name": "Chickenpox",
+"p0": 161,
+"p1": 164,
+"heads": [
+"CHICKENPOX (VARICELLA)",
+"2. VACCINE",
+"POST-EXPOSURE PROPHYLAXIS"
+],
+"chars": 18520
+},
+{
+"ch": 5,
+"title": "Epidemiology of Communicable Diseases",
+"dir": "05-epidemiology-of-communicable-diseases",
+"file": "ch05_03_measles.md",
+"name": "Measles",
+"p0": 164,
+"p1": 168,
+"heads": [
+"MEASLES (RUBEOLA)",
+"1. PRODROMAL STAGE",
+"2. ERUPTIVE PHASE",
+"S. POST-MEASLES STAGE"
+],
+"chars": 26286
+},
+{
+"ch": 5,
+"title": "Epidemiology of Communicable Diseases",
+"dir": "05-epidemiology-of-communicable-diseases",
+"file": "ch05_04_rubella.md",
+"name": "Rubella",
+"p0": 168,
+"p1": 170,
+"heads": [
+"2021-2030 (MRSF) (24)",
+"RUBELLA (GERMAN MEASLES)",
+"CONGENITAL RUBELLA SYNDROME (CRS)"
+],
+"chars": 16814
+},
+{
+"ch": 5,
+"title": "Epidemiology of Communicable Diseases",
+"dir": "05-epidemiology-of-communicable-diseases",
+"file": "ch05_05_mumps.md",
+"name": "Mumps",
+"p0": 170,
+"p1": 172,
+"heads": [
+"MUMPS"
+],
+"chars": 9479
+},
+{
+"ch": 5,
+"title": "Epidemiology of Communicable Diseases",
+"dir": "05-epidemiology-of-communicable-diseases",
+"file": "ch05_06_influenza.md",
+"name": "Influenza",
+"p0": 172,
+"p1": 176,
+"heads": [
+"INFLUENZA",
+"SEASONAL INFLUENZA",
+"AVIAN INFLUENZA (8) (BIRD FLU)",
+"PANDEMIC INFLUENZA A (H,N,) 2009 (SWINE FLU)",
+"COVID-19 INFLUENZA"
+],
+"chars": 27149
+},
+{
+"ch": 5,
+"title": "Epidemiology of Communicable Diseases",
+"dir": "05-epidemiology-of-communicable-diseases",
+"file": "ch05_07_side-effects.md",
+"name": "SIDE EFFECTS",
+"p0": 176,
+"p1": 178,
+"heads": [
+"SIDE EFFECTS",
+"SIDE EFFECTS"
+],
+"chars": 11852
+},
+{
+"ch": 5,
+"title": "Epidemiology of Communicable Diseases",
+"dir": "05-epidemiology-of-communicable-diseases",
+"file": "ch05_08_diphtheria.md",
+"name": "Diphtheria",
+"p0": 178,
+"p1": 182,
+"heads": [
+"DIPHTHERIA",
+"CONTROL OF DIPHTHERIA",
+"3. COMMUNITY",
+"DIPHTHERIA IMMUNIZATION",
+"a. COMBINED VACCINES",
+"b. SINGLE VACCINES"
+],
+"chars": 21032
+},
+{
+"ch": 5,
+"title": "Epidemiology of Communicable Diseases",
+"dir": "05-epidemiology-of-communicable-diseases",
+"file": "ch05_09_whooping-cough.md",
+"name": "Whooping cough",
+"p0": 182,
+"p1": 184,
+"heads": [
+"WHOOPING COUGH (PERTUSSIS)",
+"3. PASSIVE IMMUNIZATION"
+],
+"chars": 12848
+},
+{
+"ch": 5,
+"title": "Epidemiology of Communicable Diseases",
+"dir": "05-epidemiology-of-communicable-diseases",
+"file": "ch05_10_meningococcal-meningitis.md",
+"name": "Meningococcal meningitis",
+"p0": 184,
+"p1": 185,
+"heads": [
+"MENINGOCOCCAL MENINGITIS"
+],
+"chars": 11256
+},
+{
+"ch": 5,
+"title": "Epidemiology of Communicable Diseases",
+"dir": "05-epidemiology-of-communicable-diseases",
+"file": "ch05_11_acute-respiratory-infections.md",
+"name": "Acute respiratory infections",
+"p0": 185,
+"p1": 191,
+"heads": [
+"Y 2 ACUTE RESPIRATORY INFECTIONS",
+"MANAGEMENT OF AU RL NO PNEUMONIA)"
+],
+"chars": 35410
+},
+{
+"ch": 5,
+"title": "Epidemiology of Communicable Diseases",
+"dir": "05-epidemiology-of-communicable-diseases",
+"file": "ch05_12_sars.md",
+"name": "SARS",
+"p0": 191,
+"p1": 197,
+"heads": [
+"SEVERE ACUTE RESPIRATORY SYNDROME (SARS)",
+"CORONAVIRUS DISEASE-19",
+"INDIA"
+],
+"chars": 37270
+},
+{
+"ch": 5,
+"title": "Epidemiology of Communicable Diseases",
+"dir": "05-epidemiology-of-communicable-diseases",
+"file": "ch05_13_molecular-test.md",
+"name": "MOLECULAR TEST",
+"p0": 197,
+"p1": 207,
+"heads": [
+"MOLECULAR TEST",
+"CHEST IMAGING"
+],
+"chars": 58121
+},
+{
+"ch": 5,
+"title": "Epidemiology of Communicable Diseases",
+"dir": "05-epidemiology-of-communicable-diseases",
+"file": "ch05_14_tuberculosis.md",
+"name": "Tuberculosis",
+"p0": 207,
+"p1": 211,
+"heads": [
+"TUBERCULOSIS"
+],
+"chars": 27153
+},
+{
+"ch": 5,
+"title": "Epidemiology of Communicable Diseases",
+"dir": "05-epidemiology-of-communicable-diseases",
+"file": "ch05_15_b-treatment-outcome-definitions.md",
+"name": "B. TREATMENT OUTCOME DEFINITIONS",
+"p0": 211,
+"p1": 216,
+"heads": [
+"B. TREATMENT OUTCOME DEFINITIONS",
+"THE CONTROL OF TUBERCULOSIS"
+],
+"chars": 26929
+},
+{
+"ch": 5,
+"title": "Epidemiology of Communicable Diseases",
+"dir": "05-epidemiology-of-communicable-diseases",
+"file": "ch05_16_tuberculin-test.md",
+"name": "TUBERCULIN TEST",
+"p0": 216,
+"p1": 222,
+"heads": [
+"TUBERCULIN TEST",
+"THE FIRST-LINE DRUGS BACTERICIDAL DRUGS",
+"THE SECOND-LINE DRUGS",
+"2. XDR-TB",
+"DOMICILIARY TREATMENT",
+"SHORT-COURSE CHEMOTHERAPY",
+"DIRECTLY OBSERVED TREATMENT, SHORT COURSE (DOTS) CHEMOTHERAPY",
+"INTRODUCTION OF DAILY DOSE REGIMEN IN NTEP",
+"1. MANAGEMENT OF DRUG SENSITIVE"
+],
+"chars": 35469
+},
+{
+"ch": 5,
+"title": "Epidemiology of Communicable Diseases",
+"dir": "05-epidemiology-of-communicable-diseases",
+"file": "ch05_17_2-management-of-drug-resistant-tb.md",
+"name": "2. MANAGEMENT OF DRUG-RESISTANT TB",
+"p0": 222,
+"p1": 229,
+"heads": [
+"2. MANAGEMENT OF DRUG-RESISTANT TB"
+],
+"chars": 39021
+},
+{
+"ch": 5,
+"title": "Epidemiology of Communicable Diseases",
+"dir": "05-epidemiology-of-communicable-diseases",
+"file": "ch05_18_childhood-tuberculosis.md",
+"name": "CHILDHOOD TUBERCULOSIS",
+"p0": 229,
+"p1": 237,
+"heads": [
+"CHILDHOOD TUBERCULOSIS",
+"TB IN PREGNANCY AND LACTATING WOMEN (34)",
+"BCG VACCINATION",
+"TB (MDR-TB) (46, 50)."
+],
+"chars": 42066
+},
+{
+"ch": 5,
+"title": "Epidemiology of Communicable Diseases",
+"dir": "05-epidemiology-of-communicable-diseases",
+"file": "ch05_19_drug-resistance.md",
+"name": "DRUG RESISTANCE",
+"p0": 237,
+"p1": 244,
+"heads": [
+"DRUG RESISTANCE",
+"TUBERCULOSIS AND HIV",
+"TUBERCULOSIS AND DIABETES",
+"TB AND TOBACCO (34)",
+"THE END TB STRATEGY"
+],
+"chars": 40389
+},
+{
+"ch": 5,
+"title": "Epidemiology of Communicable Diseases",
+"dir": "05-epidemiology-of-communicable-diseases",
+"file": "ch05_20_il-intestinal-infections.md",
+"name": "IL INTESTINAL INFECTIONS",
+"p0": 244,
+"p1": 248,
+"heads": [
+"IL INTESTINAL INFECTIONS",
+"POLIOMYELITIS",
+"VACCINE DERIVED POLIOVIRUS (VDPV) (11)"
+],
+"chars": 25888
+},
+{
+"ch": 5,
+"title": "Epidemiology of Communicable Diseases",
+"dir": "05-epidemiology-of-communicable-diseases",
+"file": "ch05_21_prevention.md",
+"name": "PREVENTION",
+"p0": 248,
+"p1": 252,
+"heads": [
+"PREVENTION"
+],
+"chars": 26956
+},
+{
+"ch": 5,
+"title": "Epidemiology of Communicable Diseases",
+"dir": "05-epidemiology-of-communicable-diseases",
+"file": "ch05_22_viral-hepatitis.md",
+"name": "Viral hepatitis",
+"p0": 252,
+"p1": 258,
+"heads": [
+"VIRAL HEPATITIS",
+"HEPATITIS A",
+"HEPATITIS B"
+],
+"chars": 32313
+},
+{
+"ch": 5,
+"title": "Epidemiology of Communicable Diseases",
+"dir": "05-epidemiology-of-communicable-diseases",
+"file": "ch05_23_prevention-and-containment.md",
+"name": "PREVENTION AND CONTAINMENT",
+"p0": 258,
+"p1": 263,
+"heads": [
+"PREVENTION AND CONTAINMENT",
+"CHRONIC HEPATITIS B AND HEPATITIS C INFECTION"
+],
+"chars": 26265
+},
+{
+"ch": 5,
+"title": "Epidemiology of Communicable Diseases",
+"dir": "05-epidemiology-of-communicable-diseases",
+"file": "ch05_24_hepatitis-c.md",
+"name": "HEPATITIS C",
+"p0": 263,
+"p1": 267,
+"heads": [
+"HEPATITIS C",
+"HEPATITIS E",
+"HEPATITIS D (36)",
+"HEPATITIS G"
+],
+"chars": 22806
+},
+{
+"ch": 5,
+"title": "Epidemiology of Communicable Diseases",
+"dir": "05-epidemiology-of-communicable-diseases",
+"file": "ch05_25_acute-diarrhoeal-diseases.md",
+"name": "Acute diarrhoeal diseases",
+"p0": 267,
+"p1": 272,
+"heads": [
+"T ACUTE DIARRHOEAL DISEASES",
+"(b) BACTERIAL CAUSES",
+"CONTROL OF DIARRHOEAL DISEASES"
+],
+"chars": 26979
+},
+{
+"ch": 5,
+"title": "Epidemiology of Communicable Diseases",
+"dir": "05-epidemiology-of-communicable-diseases",
+"file": "ch05_26_ii-intravenous-rehydration.md",
+"name": "(II) INTRAVENOUS REHYDRATION",
+"p0": 272,
+"p1": 275,
+"heads": [
+"(II) INTRAVENOUS REHYDRATION",
+"(Ill) MAINTENANCE THERAPY",
+"PRIMARY HEALTH CARE"
+],
+"chars": 16317
+},
+{
+"ch": 5,
+"title": "Epidemiology of Communicable Diseases",
+"dir": "05-epidemiology-of-communicable-diseases",
+"file": "ch05_27_cholera.md",
+"name": "Cholera",
+"p0": 275,
+"p1": 278,
+"heads": [
+"CHOLERA"
+],
+"chars": 25267
+},
+{
+"ch": 5,
+"title": "Epidemiology of Communicable Diseases",
+"dir": "05-epidemiology-of-communicable-diseases",
+"file": "ch05_28_control-of-cholera.md",
+"name": "CONTROL OF CHOLERA",
+"p0": 278,
+"p1": 281,
+"heads": [
+"CONTROL OF CHOLERA",
+"ORAL VACCINE (28)"
+],
+"chars": 18781
+},
+{
+"ch": 5,
+"title": "Epidemiology of Communicable Diseases",
+"dir": "05-epidemiology-of-communicable-diseases",
+"file": "ch05_29_typhoid-fever.md",
+"name": "Typhoid fever",
+"p0": 281,
+"p1": 285,
+"heads": [
+"TYPHOID FEVER",
+"CONTROL OF TYPHOID FEVER",
+"ANTI-TYPHOID VACCINES (2)"
+],
+"chars": 23891
+},
+{
+"ch": 5,
+"title": "Epidemiology of Communicable Diseases",
+"dir": "05-epidemiology-of-communicable-diseases",
+"file": "ch05_30_food-poisoning.md",
+"name": "Food poisoning",
+"p0": 285,
+"p1": 288,
+"heads": [
+"FOOD POISONING",
+"PREVENTION AND CONTROL"
+],
+"chars": 16968
+},
+{
+"ch": 5,
+"title": "Epidemiology of Communicable Diseases",
+"dir": "05-epidemiology-of-communicable-diseases",
+"file": "ch05_31_amoebiasis.md",
+"name": "Amoebiasis",
+"p0": 288,
+"p1": 290,
+"heads": [
+"AMOEBIASIS",
+"PREVENTION AND CONTROL",
+"SOIL-TRANSMITTED HELMINTHIASIS"
+],
+"chars": 12373
+},
+{
+"ch": 5,
+"title": "Epidemiology of Communicable Diseases",
+"dir": "05-epidemiology-of-communicable-diseases",
+"file": "ch05_32_ascariasis.md",
+"name": "Ascariasis",
+"p0": 290,
+"p1": 290,
+"heads": [
+"ASCARIASIS"
+],
+"chars": 4018
+},
+{
+"ch": 5,
+"title": "Epidemiology of Communicable Diseases",
+"dir": "05-epidemiology-of-communicable-diseases",
+"file": "ch05_33_hookworm-infection.md",
+"name": "Hookworm infection",
+"p0": 290,
+"p1": 293,
+"heads": [
+"HOOKWORM INFECTION",
+"WHIPWORM",
+"PREVENTION AND CONTROL OF SOIL-TRANSMITTED HELMINTHS"
+],
+"chars": 13217
+},
+{
+"ch": 5,
+"title": "Epidemiology of Communicable Diseases",
+"dir": "05-epidemiology-of-communicable-diseases",
+"file": "ch05_34_dracunculiasis.md",
+"name": "Dracunculiasis",
+"p0": 293,
+"p1": 293,
+"heads": [
+"DRACUNCULIASIS",
+"TIL ARTHROPOD-BORNE INFECTIONS"
+],
+"chars": 5061
+},
+{
+"ch": 5,
+"title": "Epidemiology of Communicable Diseases",
+"dir": "05-epidemiology-of-communicable-diseases",
+"file": "ch05_35_dengue-syndrome.md",
+"name": "Dengue syndrome",
+"p0": 293,
+"p1": 299,
+"heads": [
+"THE DENGUE SYNDROME"
+],
+"chars": 30572
+},
+{
+"ch": 5,
+"title": "Epidemiology of Communicable Diseases",
+"dir": "05-epidemiology-of-communicable-diseases",
+"file": "ch05_36_clinical-management.md",
+"name": "CLINICAL MANAGEMENT",
+"p0": 299,
+"p1": 305,
+"heads": [
+"CLINICAL MANAGEMENT",
+"GUIDELINES FOR TREATMENT",
+"CONTROL MEASURES"
+],
+"chars": 27193
+},
+{
+"ch": 5,
+"title": "Epidemiology of Communicable Diseases",
+"dir": "05-epidemiology-of-communicable-diseases",
+"file": "ch05_37_malaria.md",
+"name": "Malaria",
+"p0": 305,
+"p1": 311,
+"heads": [
+"MALARIA",
+"(b) RESERVOIR OF INFECTION",
+"(c) PERIOD OF COMMUNICABILITY",
+"MALARIA"
+],
+"chars": 39573
+},
+{
+"ch": 5,
+"title": "Epidemiology of Communicable Diseases",
+"dir": "05-epidemiology-of-communicable-diseases",
+"file": "ch05_38_pre-eradication-era.md",
+"name": "PRE-ERADICATION ERA",
+"p0": 311,
+"p1": 318,
+"heads": [
+"PRE-ERADICATION ERA",
+"VECTOR INDICES",
+"APPROACHES AND STRATEGIES OF MALARIA CONTROL",
+"GUIDELINES FOR DIAGNOSIS AND TREATMENT OF MALARIA IN INDIA (25, 26)",
+"TREATMENT OF P VIVAX CASES",
+"TREATMENT OF P. FALCIPARUM CASES",
+"TREATMENT OF MIXED INFECTIONS"
+],
+"chars": 33418
+},
+{
+"ch": 5,
+"title": "Epidemiology of Communicable Diseases",
+"dir": "05-epidemiology-of-communicable-diseases",
+"file": "ch05_39_clinical-features-25.md",
+"name": "CLINICAL FEATURES (25)",
+"p0": 318,
+"p1": 322,
+"heads": [
+"CLINICAL FEATURES (25)",
+"ACTIVE INTERVENTION MEASURES",
+"1. STRATIFICATION OF THE PROBLEM",
+"2. VECTOR CONTROL STRATEGIES",
+"THE GLOBAL TECHNICAL STRATEGY FOR MALARIA (2016-2030)"
+],
+"chars": 24207
+},
+{
+"ch": 5,
+"title": "Epidemiology of Communicable Diseases",
+"dir": "05-epidemiology-of-communicable-diseases",
+"file": "ch05_40_lymphatic-filariasis.md",
+"name": "Lymphatic Filariasis",
+"p0": 322,
+"p1": 326,
+"heads": [
+"LYMPHATIC FILARIASIS",
+"LIFE CYCLE",
+"RESERVOIR OF INFECTION",
+"1. LYMPHATIC FILARIASIS",
+"FILARIA SURVEY",
+"2. CLINICAL SURVEY",
+"3. SEROLOGICAL TESTS",
+"4. XENODIAGNOSIS",
+"5. ENTOMOLOGICAL SURVEY",
+"ASSESSMENT OF FILARIA CONTROL PROGRAMMES"
+],
+"chars": 24463
+},
+{
+"ch": 5,
+"title": "Epidemiology of Communicable Diseases",
+"dir": "05-epidemiology-of-communicable-diseases",
+"file": "ch05_41_control-measures.md",
+"name": "CONTROL MEASURES",
+"p0": 326,
+"p1": 328,
+"heads": [
+"CONTROL MEASURES"
+],
+"chars": 11825
+},
+{
+"ch": 5,
+"title": "Epidemiology of Communicable Diseases",
+"dir": "05-epidemiology-of-communicable-diseases",
+"file": "ch05_42_zika-virus-disease.md",
+"name": "Zika Virus Disease",
+"p0": 328,
+"p1": 329,
+"heads": [
+"ZIKA VIRUS DISEASE",
+"IV. ZOONOSES"
+],
+"chars": 7725
+},
+{
+"ch": 5,
+"title": "Epidemiology of Communicable Diseases",
+"dir": "05-epidemiology-of-communicable-diseases",
+"file": "ch05_43_rabies.md",
+"name": "Rabies",
+"p0": 329,
+"p1": 333,
+"heads": [
+"RABIES",
+"RABIES IN MAN",
+"PREVENTION OF HUMAN RABIES",
+"POST-EXPOSURE PROPHYLAXIS"
+],
+"chars": 25963
+},
+{
+"ch": 5,
+"title": "Epidemiology of Communicable Diseases",
+"dir": "05-epidemiology-of-communicable-diseases",
+"file": "ch05_44_nervous-tissue-vaccines.md",
+"name": "NERVOUS TISSUE VACCINES",
+"p0": 333,
+"p1": 335,
+"heads": [
+"NERVOUS TISSUE VACCINES",
+"RABIES IN DOGS",
+"INCUBATION PERIOD",
+"CLINICAL PICTURE",
+"LABORATORY DIAGNOSIS"
+],
+"chars": 8175
+},
+{
+"ch": 5,
+"title": "Epidemiology of Communicable Diseases",
+"dir": "05-epidemiology-of-communicable-diseases",
+"file": "ch05_45_yellow-fever.md",
+"name": "Yellow fever",
+"p0": 335,
+"p1": 337,
+"heads": [
+"YELLOW FEVER",
+"CONTROL OF YELLOW FEVER"
+],
+"chars": 15942
+},
+{
+"ch": 5,
+"title": "Epidemiology of Communicable Diseases",
+"dir": "05-epidemiology-of-communicable-diseases",
+"file": "ch05_46_nipah-virus-infection.md",
+"name": "Nipah virus infection",
+"p0": 337,
+"p1": 338,
+"heads": [
+"NIPAH VIRUS INFECTION",
+"OTHER ARBOVIRAL DISEASES",
+"CLINICAL SYNDROMES"
+],
+"chars": 6197
+},
+{
+"ch": 5,
+"title": "Epidemiology of Communicable Diseases",
+"dir": "05-epidemiology-of-communicable-diseases",
+"file": "ch05_47_japanese-encephalitis.md",
+"name": "Japanese encephalitis",
+"p0": 338,
+"p1": 343,
+"heads": [
+"GUIDELINES FOR MANAGEMENT OF AES INCLUDING JAPANESE ENCEPHALITIS IN INDIA (2014) (12)"
+],
+"chars": 23380
+},
+{
+"ch": 5,
+"title": "Epidemiology of Communicable Diseases",
+"dir": "05-epidemiology-of-communicable-diseases",
+"file": "ch05_48_chikungunya-fever.md",
+"name": "Chikungunya fever",
+"p0": 343,
+"p1": 344,
+"heads": [],
+"chars": 7459
+},
+{
+"ch": 5,
+"title": "Epidemiology of Communicable Diseases",
+"dir": "05-epidemiology-of-communicable-diseases",
+"file": "ch05_49_brucellosis.md",
+"name": "Brucellosis",
+"p0": 344,
+"p1": 345,
+"heads": [
+"BRUCELLOSIS",
+"(b) IN THE HUMANS"
+],
+"chars": 8903
+},
+{
+"ch": 5,
+"title": "Epidemiology of Communicable Diseases",
+"dir": "05-epidemiology-of-communicable-diseases",
+"file": "ch05_50_leptospirosis.md",
+"name": "Leptospirosis",
+"p0": 345,
+"p1": 347,
+"heads": [
+"LEPTOSPIROSIS"
+],
+"chars": 9109
+},
+{
+"ch": 5,
+"title": "Epidemiology of Communicable Diseases",
+"dir": "05-epidemiology-of-communicable-diseases",
+"file": "ch05_51_plague.md",
+"name": "Plague",
+"p0": 347,
+"p1": 352,
+"heads": [
+"PLAGUE",
+"PLAGUE IN RODENTS",
+"HUMAN PLAGUE",
+"PREVENTION AND CONTROL"
+],
+"chars": 31413
+},
+{
+"ch": 5,
+"title": "Epidemiology of Communicable Diseases",
+"dir": "05-epidemiology-of-communicable-diseases",
+"file": "ch05_52_human-salmonellosis.md",
+"name": "Human salmonellosis",
+"p0": 352,
+"p1": 353,
+"heads": [
+"HUMAN SALMONELLOSIS"
+],
+"chars": 8529
+},
+{
+"ch": 5,
+"title": "Epidemiology of Communicable Diseases",
+"dir": "05-epidemiology-of-communicable-diseases",
+"file": "ch05_53_rickettsial-zoonoses.md",
+"name": "Rickettsial zoonoses",
+"p0": 353,
+"p1": 354,
+"heads": [
+"RICKETTSIAL ZOONOSES"
+],
+"chars": 3445
+},
+{
+"ch": 5,
+"title": "Epidemiology of Communicable Diseases",
+"dir": "05-epidemiology-of-communicable-diseases",
+"file": "ch05_54_scrub-typhus.md",
+"name": "Scrub typhus",
+"p0": 354,
+"p1": 354,
+"heads": [
+"SCRUB TYPHUS"
+],
+"chars": 2672
+},
+{
+"ch": 5,
+"title": "Epidemiology of Communicable Diseases",
+"dir": "05-epidemiology-of-communicable-diseases",
+"file": "ch05_55_murine-typhus.md",
+"name": "Murine typhus",
+"p0": 354,
+"p1": 355,
+"heads": [
+"MURINE TYPHUS"
+],
+"chars": 1872
+},
+{
+"ch": 5,
+"title": "Epidemiology of Communicable Diseases",
+"dir": "05-epidemiology-of-communicable-diseases",
+"file": "ch05_56_tick-typhus.md",
+"name": "Tick typhus",
+"p0": 355,
+"p1": 355,
+"heads": [
+"INDIAN TICK TYPHUS"
+],
+"chars": 2104
+},
+{
+"ch": 5,
+"title": "Epidemiology of Communicable Diseases",
+"dir": "05-epidemiology-of-communicable-diseases",
+"file": "ch05_57_q-fever.md",
+"name": "Q Fever",
+"p0": 355,
+"p1": 356,
+"heads": [
+"VER Q FEVER",
+"OTHER RICKETTSIAL INFECTIONS"
+],
+"chars": 4901
+},
+{
+"ch": 5,
+"title": "Epidemiology of Communicable Diseases",
+"dir": "05-epidemiology-of-communicable-diseases",
+"file": "ch05_58_taeniasis.md",
+"name": "Taeniasis",
+"p0": 356,
+"p1": 357,
+"heads": [
+"TAENIASIS"
+],
+"chars": 7470
+},
+{
+"ch": 5,
+"title": "Epidemiology of Communicable Diseases",
+"dir": "05-epidemiology-of-communicable-diseases",
+"file": "ch05_59_hydatid-disease.md",
+"name": "Hydatid disease",
+"p0": 357,
+"p1": 359,
+"heads": [
+"HYDATID DISEASE"
+],
+"chars": 8480
+},
+{
+"ch": 5,
+"title": "Epidemiology of Communicable Diseases",
+"dir": "05-epidemiology-of-communicable-diseases",
+"file": "ch05_60_leishmaniasis.md",
+"name": "Leishmaniasis",
+"p0": 359,
+"p1": 363,
+"heads": [
+"LEISHMANIASIS",
+"WORLD",
+"CONTROL MEASURES",
+"TREATMENT GUIDELINES (2017)"
+],
+"chars": 25127
+},
+{
+"ch": 5,
+"title": "Epidemiology of Communicable Diseases",
+"dir": "05-epidemiology-of-communicable-diseases",
+"file": "ch05_61_v-surface-infections.md",
+"name": "V. SURFACE INFECTIONS",
+"p0": 363,
+"p1": 365,
+"heads": [
+"V. SURFACE INFECTIONS",
+"V.SUF CEIN",
+"TRACHOMA",
+"CONTROL OF TRACHOMA"
+],
+"chars": 11902
+},
+{
+"ch": 5,
+"title": "Epidemiology of Communicable Diseases",
+"dir": "05-epidemiology-of-communicable-diseases",
+"file": "ch05_62_tetanus.md",
+"name": "Tetanus",
+"p0": 365,
+"p1": 369,
+"heads": [
+"TETANUS",
+"PREVENTION"
+],
+"chars": 25191
+},
+{
+"ch": 5,
+"title": "Epidemiology of Communicable Diseases",
+"dir": "05-epidemiology-of-communicable-diseases",
+"file": "ch05_63_leprosy.md",
+"name": "Leprosy",
+"p0": 369,
+"p1": 374,
+"heads": [
+"LEPROSY"
+],
+"chars": 26003
+},
+{
+"ch": 5,
+"title": "Epidemiology of Communicable Diseases",
+"dir": "05-epidemiology-of-communicable-diseases",
+"file": "ch05_64_clinical-examination.md",
+"name": "CLINICAL EXAMINATION",
+"p0": 374,
+"p1": 379,
+"heads": [
+"CLINICAL EXAMINATION",
+"2. BACTERIOLOGICAL EXAMINATION",
+"3. FOOT-PAD CULTURE",
+"4. HISTAMINE TEST",
+"M. LEPRAE",
+"LEPROSY CONTROL",
+"1. MEDICAL MEASURES"
+],
+"chars": 30884
+},
+{
+"ch": 5,
+"title": "Epidemiology of Communicable Diseases",
+"dir": "05-epidemiology-of-communicable-diseases",
+"file": "ch05_65_recommended-revised-regimens-of-chemotherapy.md",
+"name": "RECOMMENDED REVISED REGIMENS OF CHEMOTHERAPY",
+"p0": 379,
+"p1": 384,
+"heads": [
+"RECOMMENDED REVISED REGIMENS OF CHEMOTHERAPY"
+],
+"chars": 29258
+},
+{
+"ch": 5,
+"title": "Epidemiology of Communicable Diseases",
+"dir": "05-epidemiology-of-communicable-diseases",
+"file": "ch05_66_2-social-support.md",
+"name": "2. SOCIAL SUPPORT",
+"p0": 384,
+"p1": 396,
+"heads": [
+"2. SOCIAL SUPPORT",
+"3. PROGRAMME MANAGEMENT",
+"4. EVALUATION"
+],
+"chars": 51776
+},
+{
+"ch": 5,
+"title": "Epidemiology of Communicable Diseases",
+"dir": "05-epidemiology-of-communicable-diseases",
+"file": "ch05_67_management-of-sexually-transmitted-diseases-9.md",
+"name": "MANAGEMENT OF SEXUALLY TRANSMITTED DISEASES (9)",
+"p0": 396,
+"p1": 398,
+"heads": [
+"MANAGEMENT OF SEXUALLY TRANSMITTED DISEASES (9)",
+"ENDEMIC TREPONEMATOSIS",
+"PINTA",
+"ENDEMIC SYPHILIS"
+],
+"chars": 14337
+},
+{
+"ch": 5,
+"title": "Epidemiology of Communicable Diseases",
+"dir": "05-epidemiology-of-communicable-diseases",
+"file": "ch05_68_yaws.md",
+"name": "Yaws",
+"p0": 398,
+"p1": 400,
+"heads": [
+"YAWS",
+"CONTROL OF YAWS",
+"EPIDEMIOLOGY OF COMMUNICABLE DISEASES"
+],
+"chars": 10788
+},
+{
+"ch": 5,
+"title": "Epidemiology of Communicable Diseases",
+"dir": "05-epidemiology-of-communicable-diseases",
+"file": "ch05_69_aids.md",
+"name": "AIDS",
+"p0": 400,
+"p1": 404,
+"heads": [
+"AIDS"
+],
+"chars": 24489
+},
+{
+"ch": 5,
+"title": "Epidemiology of Communicable Diseases",
+"dir": "05-epidemiology-of-communicable-diseases",
+"file": "ch05_70_epidemiological-features.md",
+"name": "EPIDEMIOLOGICAL FEATURES",
+"p0": 404,
+"p1": 408,
+"heads": [
+"EPIDEMIOLOGICAL FEATURES",
+"IV, AIDS.",
+"(1) INITIAL INFECTION",
+"(II) ASYMPTOMATIC CARRIER STATE",
+"(Ill) AIDS-RELATED COMPLEX",
+"DIAGNOSIS OF AIDS",
+"CLINICAL STAGING",
+"TABLE 3"
+],
+"chars": 26943
+},
+{
+"ch": 5,
+"title": "Epidemiology of Communicable Diseases",
+"dir": "05-epidemiology-of-communicable-diseases",
+"file": "ch05_71_laboratory-diagnosis.md",
+"name": "LABORATORY DIAGNOSIS",
+"p0": 408,
+"p1": 414,
+"heads": [
+"LABORATORY DIAGNOSIS",
+"(a) EDUCATION",
+"(b) COMBINATION HIV PREVENTION (24)",
+"(c) PREVENTION OF BLOOD-BORNE HIV",
+"(NACO 2021) (23)"
+],
+"chars": 34584
+},
+{
+"ch": 5,
+"title": "Epidemiology of Communicable Diseases",
+"dir": "05-epidemiology-of-communicable-diseases",
+"file": "ch05_72_emerging-and-re-emerging-infectious-diseases.md",
+"name": "Emerging and re-emerging infectious diseases",
+"p0": 414,
+"p1": 418,
+"heads": [
+"EMERGING AND RE-EMERGING INFECTIOUS DISEASES"
+],
+"chars": 24556
+},
+{
+"ch": 5,
+"title": "Epidemiology of Communicable Diseases",
+"dir": "05-epidemiology-of-communicable-diseases",
+"file": "ch05_73_hospital-acquired-infections.md",
+"name": "Hospital acquired infections",
+"p0": 418,
+"p1": 420,
+"heads": [
+"HOSPITAL-ACQUIRED INFECTION"
+],
+"chars": 12626
+},
+{
+"ch": 6,
+"title": "Epidemiology of Chronic Non-communicable Diseases and Conditions",
+"dir": "06-epidemiology-of-chronic-non-communicable",
+"file": "ch06_01_epidemiology-of-chronic-non-communicable-disea.md",
+"name": "Epidemiology of Chronic Non-communicable Diseases and Conditions",
+"p0": 421,
+"p1": 425,
+"heads": [],
+"chars": 28178
+},
+{
+"ch": 6,
+"title": "Epidemiology of Chronic Non-communicable Diseases and Conditions",
+"dir": "06-epidemiology-of-chronic-non-communicable",
+"file": "ch06_02_cardiovascular-diseases.md",
+"name": "Cardiovascular diseases",
+"p0": 425,
+"p1": 427,
+"heads": [
+"CARDIOVASCULAR DISEASES",
+"SECONDARY PREVENTION"
+],
+"chars": 9939
+},
+{
+"ch": 6,
+"title": "Epidemiology of Chronic Non-communicable Diseases and Conditions",
+"dir": "06-epidemiology-of-chronic-non-communicable",
+"file": "ch06_03_coronary-heart-disease.md",
+"name": "Coronary heart disease",
+"p0": 427,
+"p1": 431,
+"heads": [
+"CORONARY HEART DISEASE",
+"PREVENTION OF CHD",
+"PRIMORDIAL PREVENTION"
+],
+"chars": 26369
+},
+{
+"ch": 6,
+"title": "Epidemiology of Chronic Non-communicable Diseases and Conditions",
+"dir": "06-epidemiology-of-chronic-non-communicable",
+"file": "ch06_04_risk-factor-intervention-trials.md",
+"name": "RISK FACTOR INTERVENTION TRIALS",
+"p0": 431,
+"p1": 433,
+"heads": [
+"RISK FACTOR INTERVENTION TRIALS",
+"3. MRFIT (37)"
+],
+"chars": 10292
+},
+{
+"ch": 6,
+"title": "Epidemiology of Chronic Non-communicable Diseases and Conditions",
+"dir": "06-epidemiology-of-chronic-non-communicable",
+"file": "ch06_05_hypertension.md",
+"name": "Hypertension",
+"p0": 433,
+"p1": 438,
+"heads": [
+"HYPERTENSION",
+"PREVENTION OF HYPERTENSION",
+"1. PRIMARY PREVENTION",
+"a. POPULATION STRATEGY",
+"HIGH-RISK STRATEGY",
+"2. SECONDARY PREVENTION"
+],
+"chars": 27969
+},
+{
+"ch": 6,
+"title": "Epidemiology of Chronic Non-communicable Diseases and Conditions",
+"dir": "06-epidemiology-of-chronic-non-communicable",
+"file": "ch06_06_stroke.md",
+"name": "Stroke",
+"p0": 438,
+"p1": 440,
+"heads": [
+"STROKE",
+"MORBIDITY AND MORTALITY",
+"HOST FACTORS"
+],
+"chars": 12129
+},
+{
+"ch": 6,
+"title": "Epidemiology of Chronic Non-communicable Diseases and Conditions",
+"dir": "06-epidemiology-of-chronic-non-communicable",
+"file": "ch06_07_rheumatic-heart-disease.md",
+"name": "Rheumatic heart disease",
+"p0": 440,
+"p1": 443,
+"heads": [
+"RHEUMATIC HEART DISEASE",
+"1. AGENT FACTORS",
+"2. HOST AND ENVIRONMENTAL FACTORS",
+"a. PRIMARY PREVENTION",
+"b. SECONDARY PREVENTION",
+"c. NON-MEDICAL MEASURES",
+"d. EVALUATION"
+],
+"chars": 19231
+},
+{
+"ch": 6,
+"title": "Epidemiology of Chronic Non-communicable Diseases and Conditions",
+"dir": "06-epidemiology-of-chronic-non-communicable",
+"file": "ch06_08_cancer.md",
+"name": "Cancer",
+"p0": 443,
+"p1": 447,
+"heads": [
+"CANCER",
+"1. ENVIRONMENTAL FACTORS",
+"2. GENETIC FACTORS",
+"1. PRIMARY PREVENTION",
+"2. SECONDARY PREVENTION",
+"i) CANCER REGISTRATION"
+],
+"chars": 24074
+},
+{
+"ch": 6,
+"title": "Epidemiology of Chronic Non-communicable Diseases and Conditions",
+"dir": "06-epidemiology-of-chronic-non-communicable",
+"file": "ch06_09_cancer-screening.md",
+"name": "CANCER SCREENING",
+"p0": 447,
+"p1": 452,
+"heads": [
+"CANCER SCREENING",
+"METHODS OF CANCER SCREENING",
+"EPIDEMIOLOGY OF SELECTED CANCERS",
+"a. PRIMARY PREVENTION",
+"b. SECONDARY PREVENTION",
+"NATURAL HISTORY",
+"RISK FACTORS",
+"PREVENTION AND CONTROL"
+],
+"chars": 29224
+},
+{
+"ch": 6,
+"title": "Epidemiology of Chronic Non-communicable Diseases and Conditions",
+"dir": "06-epidemiology-of-chronic-non-communicable",
+"file": "ch06_10_global-breast-cancer-initiative-37.md",
+"name": "GLOBAL BREAST CANCER INITIATIVE (37)",
+"p0": 452,
+"p1": 454,
+"heads": [
+"GLOBAL BREAST CANCER INITIATIVE (37)",
+"MAGNITUDE OF THE PROBLEM",
+"EPIDEMIOLOGICAL FEATURES",
+"a. AGE AND SEX",
+"b. RISK FACTORS",
+"2. SECONDARY PREVENTION"
+],
+"chars": 15335
+},
+{
+"ch": 6,
+"title": "Epidemiology of Chronic Non-communicable Diseases and Conditions",
+"dir": "06-epidemiology-of-chronic-non-communicable",
+"file": "ch06_11_diabetes.md",
+"name": "Diabetes",
+"p0": 454,
+"p1": 459,
+"heads": [
+"DIABETES MELLITUS",
+"SCREENING FOR DIABETES"
+],
+"chars": 26964
+},
+{
+"ch": 6,
+"title": "Epidemiology of Chronic Non-communicable Diseases and Conditions",
+"dir": "06-epidemiology-of-chronic-non-communicable",
+"file": "ch06_12_prevention-and-care.md",
+"name": "PREVENTION AND CARE",
+"p0": 459,
+"p1": 460,
+"heads": [
+"PREVENTION AND CARE",
+"a. POPULATION STRATEGY",
+"b. HIGH-RISK STRATEGY"
+],
+"chars": 8362
+},
+{
+"ch": 6,
+"title": "Epidemiology of Chronic Non-communicable Diseases and Conditions",
+"dir": "06-epidemiology-of-chronic-non-communicable",
+"file": "ch06_13_obesity.md",
+"name": "Obesity",
+"p0": 460,
+"p1": 465,
+"heads": [
+"OBESITY",
+"INTRA-ABDOMINAL (CENTRAL) FAT",
+"ACCUMULATION AND INCREASED RISK",
+"1. BODY WEIGHT",
+"2. SKINFOLD THICKNESS",
+"3. WAIST CIRCUMFERENCE AND WAIST :",
+"HIP RATIO (WHR)",
+"4. OTHERS"
+],
+"chars": 29508
+},
+{
+"ch": 6,
+"title": "Epidemiology of Chronic Non-communicable Diseases and Conditions",
+"dir": "06-epidemiology-of-chronic-non-communicable",
+"file": "ch06_14_blindness.md",
+"name": "Blindness",
+"p0": 465,
+"p1": 468,
+"heads": [
+"VISUAL IMPAIRMENT AND BLINDNESS",
+"1. INITIAL ASSESSMENT",
+"2. METHODS OF INTERVENTION (15)"
+],
+"chars": 24852
+},
+{
+"ch": 6,
+"title": "Epidemiology of Chronic Non-communicable Diseases and Conditions",
+"dir": "06-epidemiology-of-chronic-non-communicable",
+"file": "ch06_15_oral-diseases.md",
+"name": "Oral diseases",
+"p0": 468,
+"p1": 470,
+"heads": [
+"ORAL DISEASES",
+"RISK FACTORS"
+],
+"chars": 12125
+},
+{
+"ch": 6,
+"title": "Epidemiology of Chronic Non-communicable Diseases and Conditions",
+"dir": "06-epidemiology-of-chronic-non-communicable",
+"file": "ch06_16_accidents-and-injuries.md",
+"name": "Accidents and Injuries",
+"p0": 470,
+"p1": 478,
+"heads": [
+"ACCIDENTS AND INJURIES",
+"a. MORTALITY",
+"b. MORBIDITY",
+"c. DISABILITY",
+"TYPES OF ACCIDENTS"
+],
+"chars": 39946
+},
+{
+"ch": 6,
+"title": "Epidemiology of Chronic Non-communicable Diseases and Conditions",
+"dir": "06-epidemiology-of-chronic-non-communicable",
+"file": "ch06_17_management-at-community-or-village-level-23.md",
+"name": "MANAGEMENT AT COMMUNITY OR VILLAGE LEVEL (23)",
+"p0": 478,
+"p1": 480,
+"heads": [
+"MANAGEMENT AT COMMUNITY OR VILLAGE LEVEL (23)",
+"ANTIVENOM (22)"
+],
+"chars": 15988
+},
+{
+"ch": 7,
+"title": "Health Programmes in India",
+"dir": "07-health-programmes-in-india",
+"file": "ch07_01_health-programmes-in-india.md",
+"name": "Health Programmes in India",
+"p0": 481,
+"p1": 488,
+"heads": [
+"NATIONAL VECTOR BORNE DISEASE CONTROL PROGRAMME",
+"(A) MALARIA",
+"DRUG DISTRIBUTION CENTRES AND FEVER TREATMENT DEPOTS",
+"URBAN MALARIA SCHEME"
+],
+"chars": 43821
+},
+{
+"ch": 7,
+"title": "Health Programmes in India",
+"dir": "07-health-programmes-in-india",
+"file": "ch07_02_elimination-of-lymphatic-filariasis.md",
+"name": "Elimination of lymphatic filariasis",
+"p0": 488,
+"p1": 490,
+"heads": [
+"(B) ELIMINATION OF LYMPHATIC FILARIASIS",
+"(C) KALA-AZAR",
+"(D) JAPANESE ENCEPHALITIS",
+"(E) DENGUE FEVER/ DENGUE HAEMORRHAGIC FEVER",
+"(F) CHIKUNGUNYA FEVER"
+],
+"chars": 13130
+},
+{
+"ch": 7,
+"title": "Health Programmes in India",
+"dir": "07-health-programmes-in-india",
+"file": "ch07_03_national-leprosy.md",
+"name": "National leprosy",
+"p0": 490,
+"p1": 495,
+"heads": [
+"NATIONAL LEPROSY \"ERADICATION\" PROGRAMME",
+"(DPMR)",
+"(IEC/BCC)"
+],
+"chars": 24191
+},
+{
+"ch": 7,
+"title": "Health Programmes in India",
+"dir": "07-health-programmes-in-india",
+"file": "ch07_04_national-tb-elimination-programme.md",
+"name": "National TB elimination programme",
+"p0": 495,
+"p1": 499,
+"heads": [
+"NATIONAL TB ELIMINATION PROGRAMME"
+],
+"chars": 24751
+},
+{
+"ch": 7,
+"title": "Health Programmes in India",
+"dir": "07-health-programmes-in-india",
+"file": "ch07_05_ntep-2014-2016-19.md",
+"name": "NTEP (2014-2016) (19)",
+"p0": 499,
+"p1": 504,
+"heads": [
+"NTEP (2014-2016) (19)",
+"MANAGEMENT OF DRUG RESISTANT TB",
+"NATIONAL STRATEGIC PLAN (2017-2025) FOR TB ELIMINATION"
+],
+"chars": 23490
+},
+{
+"ch": 7,
+"title": "Health Programmes in India",
+"dir": "07-health-programmes-in-india",
+"file": "ch07_06_national-aids-control-programme.md",
+"name": "National AIDS control programme",
+"p0": 504,
+"p1": 514,
+"heads": [
+"NATIONAL AIDS CONTROL PROGRAMME",
+"PREVENTION OF PARENT-TO-CHILD TRANSMISSION OF HIV"
+],
+"chars": 53565
+},
+{
+"ch": 7,
+"title": "Health Programmes in India",
+"dir": "07-health-programmes-in-india",
+"file": "ch07_07_national-programme-for-control-of-blindness.md",
+"name": "National programme for control of blindness",
+"p0": 514,
+"p1": 516,
+"heads": [
+"NATIONAL PROGRAMME FOR CONTROL OF BLINDNESS"
+],
+"chars": 10405
+},
+{
+"ch": 7,
+"title": "Health Programmes in India",
+"dir": "07-health-programmes-in-india",
+"file": "ch07_08_iodine-deficiency-disorders.md",
+"name": "Iodine deficiency disorders",
+"p0": 516,
+"p1": 517,
+"heads": [
+"IODINE DEFICIENCY DISORDERS (IDD) PROGRAMME"
+],
+"chars": 1847
+},
+{
+"ch": 7,
+"title": "Health Programmes in India",
+"dir": "07-health-programmes-in-india",
+"file": "ch07_09_immunization-programme.md",
+"name": "Immunization programme",
+"p0": 517,
+"p1": 521,
+"heads": [
+"IMMUNIZATION PROGRAMME"
+],
+"chars": 27087
+},
+{
+"ch": 7,
+"title": "Health Programmes in India",
+"dir": "07-health-programmes-in-india",
+"file": "ch07_10_national-health-mission.md",
+"name": "National health mission",
+"p0": 521,
+"p1": 526,
+"heads": [
+"NATIONAL HEALTH MISSION",
+"NATIONAL URBAN HEALTH MISSION"
+],
+"chars": 25052
+},
+{
+"ch": 7,
+"title": "Health Programmes in India",
+"dir": "07-health-programmes-in-india",
+"file": "ch07_11_national-rural-health-mission.md",
+"name": "National rural health mission",
+"p0": 526,
+"p1": 529,
+"heads": [
+"NATIONAL RURAL HEALTH MISSION",
+"PLAN OF ACTION TO STRENGTHEN INFRASTRUCTURE"
+],
+"chars": 19082
+},
+{
+"ch": 7,
+"title": "Health Programmes in India",
+"dir": "07-health-programmes-in-india",
+"file": "ch07_12_reproductive-and-child-health-programme.md",
+"name": "Reproductive and child health programme",
+"p0": 529,
+"p1": 532,
+"heads": [
+"REPRODUCTIVE AND CHILD HEALTH PROGRAMME",
+"RCH – PHASE 11"
+],
+"chars": 15911
+},
+{
+"ch": 7,
+"title": "Health Programmes in India",
+"dir": "07-health-programmes-in-india",
+"file": "ch07_13_janani-suraksha-yojana.md",
+"name": "Janani suraksha yojana",
+"p0": 532,
+"p1": 537,
+"heads": [
+"JANANI SURAKSHA YOJANA",
+"PRADHAN MANTRI SURAKSHIT MATRITVA ABHIYAN (PMSMA)",
+"LAQSHYA PROGRAMME (11)",
+"MOTHER'S ABSOLUTE AFFECTION (MAA)",
+"PROGRAMME :",
+"MIDWIFERY INITIATIVE :"
+],
+"chars": 30868
+},
+{
+"ch": 7,
+"title": "Health Programmes in India",
+"dir": "07-health-programmes-in-india",
+"file": "ch07_14_criteria-for-admission-to-nbsu.md",
+"name": "Criteria for admission to NBSU",
+"p0": 537,
+"p1": 545,
+"heads": [
+"A, CRITERIA FOR ADMISSION TO NBSU (61)",
+"CRITERIA FOR ADMISSION TO SNCU (61) :",
+"REPRODUCTIVE, MATERNAL, NEWBORN, CHILD AND ADOLESCENT HEALTH (RMNCH+A) STRATEGY"
+],
+"chars": 43510
+},
+{
+"ch": 7,
+"title": "Health Programmes in India",
+"dir": "07-health-programmes-in-india",
+"file": "ch07_15_newborn-and-child-care.md",
+"name": "Newborn and child care",
+"p0": 545,
+"p1": 547,
+"heads": [
+"NEWBORN AND CHILD CARE",
+"SCORE CARD (54)",
+"REPRODUCTIVE, MATERNAL, NEWBORN, CHILD, ADOLESCENT HEALTH “PLUS” NUTRITION STRATEGY (RMNCAH+N)"
+],
+"chars": 10615
+},
+{
+"ch": 7,
+"title": "Health Programmes in India",
+"dir": "07-health-programmes-in-india",
+"file": "ch07_16_india-newborn-action-plan.md",
+"name": "India newborn action plan",
+"p0": 547,
+"p1": 551,
+"heads": [
+"INDIA NEWBORN ACTION PLAN (INAP)"
+],
+"chars": 21697
+},
+{
+"ch": 7,
+"title": "Health Programmes in India",
+"dir": "07-health-programmes-in-india",
+"file": "ch07_17_national-programme-for-healthcare-of-the-elder.md",
+"name": "National programme for healthcare of the elderly",
+"p0": 551,
+"p1": 555,
+"heads": [
+"NATIONAL PROGRAMME FOR HEALTHCARE OF THE ELDERLY (NPHCE)",
+"NATIONAL PROGRAMME FOR PREVENTION AND CONTROL OF CANCER, DIABETES, CARDIOVASCULAR DISEASES AND STROKE (NPCDCS)"
+],
+"chars": 19945
+},
+{
+"ch": 7,
+"title": "Health Programmes in India",
+"dir": "07-health-programmes-in-india",
+"file": "ch07_18_national-tobacco-control-programme.md",
+"name": "National tobacco control programme",
+"p0": 555,
+"p1": 556,
+"heads": [
+"NATIONAL TOBACCO CONTROL PROGRAMME",
+"NATIONAL MENTAL HEALTH PROGRAMME"
+],
+"chars": 8499
+},
+{
+"ch": 7,
+"title": "Health Programmes in India",
+"dir": "07-health-programmes-in-india",
+"file": "ch07_19_integrated-disease-surveillance-project.md",
+"name": "Integrated disease surveillance project",
+"p0": 556,
+"p1": 558,
+"heads": [
+"INTEGRATED DISEASE SURVEILLANCE PROJECT"
+],
+"chars": 9275
+},
+{
+"ch": 7,
+"title": "Health Programmes in India",
+"dir": "07-health-programmes-in-india",
+"file": "ch07_20_ayushman-bharat-programme.md",
+"name": "Ayushman bharat programme",
+"p0": 558,
+"p1": 560,
+"heads": [
+"AYUSHMAN BHARAT PROGRAMME",
+"NATIONAL PROGRAMME FOR PREVENTION AND MANAGEMENT OF TRAUMA AND BURN INJURIES (NPPMTBI)",
+"NATIONAL GUINEAWORM ERADICATION PROGRAMME",
+"YAWS ERADICATION PROGRAMME",
+"NATIONAL PROGRAMME FOR CONTROL AND TREATMENT OF OCCUPATIONAL DISEASES",
+"NUTRITIONAL PROGRAMME",
+"NATIONAL FAMILY WELFARE PROGRAMME"
+],
+"chars": 13890
+},
+{
+"ch": 7,
+"title": "Health Programmes in India",
+"dir": "07-health-programmes-in-india",
+"file": "ch07_21_national-water-supply-and-sanitation-programme.md",
+"name": "National water supply and sanitation programme",
+"p0": 560,
+"p1": 565,
+"heads": [
+"NATIONAL WATER SUPPLY AND SANITATION PROGRAMME",
+"PRADHAN MANTRI AWAS YOJNA (URBAN)",
+"MINIMUM NEEDS PROGRAMME",
+"20-POINT PROGRAMME"
+],
+"chars": 28830
+},
+{
+"ch": 8,
+"title": "Demography and Family Planning",
+"dir": "08-demography-and-family-planning",
+"file": "ch08_01_demography-and-family-planning.md",
+"name": "Demography and Family Planning",
+"p0": 566,
+"p1": 568,
+"heads": [
+"WORLD POPULATION TRENDS"
+],
+"chars": 12778
+},
+{
+"ch": 8,
+"title": "Demography and Family Planning",
+"dir": "08-demography-and-family-planning",
+"file": "ch08_02_demographic-trends-in-india.md",
+"name": "Demographic trends in India",
+"p0": 568,
+"p1": 574,
+"heads": [
+"DEMOGRAPHIC TRENDS IN INDIA"
+],
+"chars": 28909
+},
+{
+"ch": 8,
+"title": "Demography and Family Planning",
+"dir": "08-demography-and-family-planning",
+"file": "ch08_03_fertility.md",
+"name": "Fertility",
+"p0": 574,
+"p1": 578,
+"heads": [
+"FERTILITY",
+"FERTILITY RELATED STATISTICS"
+],
+"chars": 20411
+},
+{
+"ch": 8,
+"title": "Demography and Family Planning",
+"dir": "08-demography-and-family-planning",
+"file": "ch08_04_family-planning.md",
+"name": "Family planning",
+"p0": 578,
+"p1": 580,
+"heads": [
+"FAMILY PLANNING",
+"NATIONAL POPULATION POLICY 2000"
+],
+"chars": 16113
+},
+{
+"ch": 8,
+"title": "Demography and Family Planning",
+"dir": "08-demography-and-family-planning",
+"file": "ch08_05_contraceptive-methods.md",
+"name": "Contraceptive methods",
+"p0": 580,
+"p1": 582,
+"heads": [
+"CONTRACEPTIVE METHODS",
+"BARRIER METHODS",
+"a. PHYSICAL METHODS",
+"b. CHEMICAL METHODS"
+],
+"chars": 9899
+},
+{
+"ch": 8,
+"title": "Demography and Family Planning",
+"dir": "08-demography-and-family-planning",
+"file": "ch08_06_intra-uterine-devices.md",
+"name": "Intra-uterine devices",
+"p0": 582,
+"p1": 586,
+"heads": [
+"INTRA-UTERINE DEVICES",
+"FIRST GENERATION IUDs",
+"SECOND GENERATION IUDs",
+"THIRD GENERATION IUDS",
+"SIDE-EFFECTS AND COMPLICATIONS"
+],
+"chars": 23478
+},
+{
+"ch": 8,
+"title": "Demography and Family Planning",
+"dir": "08-demography-and-family-planning",
+"file": "ch08_07_hormonal-contraceptives.md",
+"name": "Hormonal contraceptives",
+"p0": 586,
+"p1": 589,
+"heads": [
+"HORMONAL CONTRACEPTIVES",
+"A. ORAL PILLS",
+"MODE OF ACTION OF ORAL PILLS",
+"RISKS AND BENEFITS"
+],
+"chars": 18249
+},
+{
+"ch": 8,
+"title": "Demography and Family Planning",
+"dir": "08-demography-and-family-planning",
+"file": "ch08_08_depot-formulations.md",
+"name": "Depot formulations",
+"p0": 589,
+"p1": 591,
+"heads": [
+"B. DEPOT FORMULATIONS",
+"DMPA (81)",
+"NET-EN"
+],
+"chars": 10585
+},
+{
+"ch": 8,
+"title": "Demography and Family Planning",
+"dir": "08-demography-and-family-planning",
+"file": "ch08_09_post-conceptional-methods.md",
+"name": "Post-conceptional methods",
+"p0": 591,
+"p1": 593,
+"heads": [
+"POST-CONCEPTIONAL METHODS",
+"ABORTION",
+"THE MEDICAL TERMINATION OF PREGNANCY ACT OF 1971",
+"MTP RULES (1975)"
+],
+"chars": 13504
+},
+{
+"ch": 8,
+"title": "Demography and Family Planning",
+"dir": "08-demography-and-family-planning",
+"file": "ch08_10_miscellaneous.md",
+"name": "Miscellaneous",
+"p0": 593,
+"p1": 595,
+"heads": [
+"MISCELLANEOUS"
+],
+"chars": 8575
+},
+{
+"ch": 8,
+"title": "Demography and Family Planning",
+"dir": "08-demography-and-family-planning",
+"file": "ch08_11_terminal-methods.md",
+"name": "Terminal methods",
+"p0": 595,
+"p1": 599,
+"heads": [
+"TERMINAL METHODS (Sterilization)"
+],
+"chars": 22540
+},
+{
+"ch": 8,
+"title": "Demography and Family Planning",
+"dir": "08-demography-and-family-planning",
+"file": "ch08_12_delivery-system.md",
+"name": "Delivery system",
+"p0": 599,
+"p1": 604,
+"heads": [
+"DELIVERY SYSTEM",
+"New initiatives (117)"
+],
+"chars": 28643
+},
+{
+"ch": 8,
+"title": "Demography and Family Planning",
+"dir": "08-demography-and-family-planning",
+"file": "ch08_13_sociology-of-family-planning.md",
+"name": "Sociology of family planning",
+"p0": 604,
+"p1": 607,
+"heads": [
+"SOCIOLOGY OF FAMILY PLANNING",
+"EVALUATION OF FAMILY PLANNING"
+],
+"chars": 22017
+},
+{
+"ch": 9,
+"title": "Preventive Medicine in Obstetrics, Paediatrics and Geriatrics",
+"dir": "09-preventive-medicine-in-obstetrics-paedia",
+"file": "ch09_01_preventive-medicine-in-obstetrics-paediatrics.md",
+"name": "Preventive Medicine in Obstetrics, Paediatrics and Geriatrics",
+"p0": 608,
+"p1": 611,
+"heads": [
+"1. MALNUTRITION",
+"2. INFECTION",
+"3. UNCONTROLLED REPRODUCTION"
+],
+"chars": 20672
+},
+{
+"ch": 9,
+"title": "Preventive Medicine in Obstetrics, Paediatrics and Geriatrics",
+"dir": "09-preventive-medicine-in-obstetrics-paedia",
+"file": "ch09_02_antenatal-care.md",
+"name": "Antenatal care",
+"p0": 611,
+"p1": 617,
+"heads": [
+"ANTENATAL CARE",
+"PREVENTIVE SERVICES FOR MOTHERS",
+"(ANTENATAL CHECK-UP)",
+"– VDRL'RPR",
+"RISK APPROACH (10)",
+"MAINTENANCE OF RECORDS",
+"HOME VISITS"
+],
+"chars": 38199
+},
+{
+"ch": 9,
+"title": "Preventive Medicine in Obstetrics, Paediatrics and Geriatrics",
+"dir": "09-preventive-medicine-in-obstetrics-paedia",
+"file": "ch09_03_intranatal-care.md",
+"name": "Intranatal care",
+"p0": 617,
+"p1": 619,
+"heads": [
+"INTRANATAL CARE",
+"POSTNATAL CARE"
+],
+"chars": 13184
+},
+{
+"ch": 9,
+"title": "Preventive Medicine in Obstetrics, Paediatrics and Geriatrics",
+"dir": "09-preventive-medicine-in-obstetrics-paedia",
+"file": "ch09_04_care-of-children.md",
+"name": "Care of children",
+"p0": 619,
+"p1": 623,
+"heads": [
+"CARE OF CHILDREN",
+"INFANCY",
+"NEONATAL CARE",
+"3, CARE OF THE CORD",
+"6. MAINTENANCE OF BODY TEMPERATURE",
+"7. BREAST-FEEDING",
+"4, CARE OF THE EYES",
+"5. CARE OF THE SKIN",
+"a. FIRST EXAMINATION",
+"b. SECOND EXAMINATION"
+],
+"chars": 21169
+},
+{
+"ch": 9,
+"title": "Preventive Medicine in Obstetrics, Paediatrics and Geriatrics",
+"dir": "09-preventive-medicine-in-obstetrics-paedia",
+"file": "ch09_05_neonatal-screening.md",
+"name": "Neonatal screening",
+"p0": 623,
+"p1": 628,
+"heads": [
+"NEONATAL SCREENING",
+"DIRECT INTERVENTION MEASURES",
+"INDIRECT INTERVENTION"
+],
+"chars": 21593
+},
+{
+"ch": 9,
+"title": "Preventive Medicine in Obstetrics, Paediatrics and Geriatrics",
+"dir": "09-preventive-medicine-in-obstetrics-paedia",
+"file": "ch09_06_feeding-of-infants.md",
+"name": "Feeding of infants",
+"p0": 628,
+"p1": 630,
+"heads": [
+"FEEDING OF INFANTS"
+],
+"chars": 15980
+},
+{
+"ch": 9,
+"title": "Preventive Medicine in Obstetrics, Paediatrics and Geriatrics",
+"dir": "09-preventive-medicine-in-obstetrics-paedia",
+"file": "ch09_07_growth-and-development.md",
+"name": "Growth and development",
+"p0": 630,
+"p1": 634,
+"heads": [
+"GROWTH AND DEVELOPMENT",
+"CONCEPT OF NORMALITY",
+"PHYSICAL GROWTH",
+"BEHAVIOURAL DEVELOPMENT"
+],
+"chars": 20653
+},
+{
+"ch": 9,
+"title": "Preventive Medicine in Obstetrics, Paediatrics and Geriatrics",
+"dir": "09-preventive-medicine-in-obstetrics-paedia",
+"file": "ch09_08_the-growth-chart.md",
+"name": "The growth chart",
+"p0": 634,
+"p1": 639,
+"heads": [
+"THE GROWTH CHART",
+"CARE OF THE PRE-SCHOOL CHILD"
+],
+"chars": 15723
+},
+{
+"ch": 9,
+"title": "Preventive Medicine in Obstetrics, Paediatrics and Geriatrics",
+"dir": "09-preventive-medicine-in-obstetrics-paedia",
+"file": "ch09_09_child-health-problems.md",
+"name": "Child health problems",
+"p0": 639,
+"p1": 641,
+"heads": [
+"CHILD HEALTH PROBLEMS"
+],
+"chars": 14964
+},
+{
+"ch": 9,
+"title": "Preventive Medicine in Obstetrics, Paediatrics and Geriatrics",
+"dir": "09-preventive-medicine-in-obstetrics-paedia",
+"file": "ch09_10_rights-of-the-women-and-children.md",
+"name": "Rights of the women and children",
+"p0": 641,
+"p1": 645,
+"heads": [
+"RIGHTS OF THE WOMEN AND CHILDREN",
+"RIGHTS OF THE CHILD",
+"UNIVERSAL CHILDREN'S DAY",
+"NATIONAL POLICY FOR CHILDREN"
+],
+"chars": 24019
+},
+{
+"ch": 9,
+"title": "Preventive Medicine in Obstetrics, Paediatrics and Geriatrics",
+"dir": "09-preventive-medicine-in-obstetrics-paedia",
+"file": "ch09_11_child-health-goals-targets.md",
+"name": "CHILD HEALTH GOALS/TARGETS",
+"p0": 645,
+"p1": 646,
+"heads": [
+"CHILD HEALTH GOALS/TARGETS"
+],
+"chars": 3620
+},
+{
+"ch": 9,
+"title": "Preventive Medicine in Obstetrics, Paediatrics and Geriatrics",
+"dir": "09-preventive-medicine-in-obstetrics-paedia",
+"file": "ch09_12_delivering-the-mch-services.md",
+"name": "Delivering the MCH services",
+"p0": 646,
+"p1": 649,
+"heads": [
+"DELIVERING THE MCH SERVICES"
+],
+"chars": 12395
+},
+{
+"ch": 9,
+"title": "Preventive Medicine in Obstetrics, Paediatrics and Geriatrics",
+"dir": "09-preventive-medicine-in-obstetrics-paedia",
+"file": "ch09_13_indicators-of-mch-care.md",
+"name": "Indicators of MCH care",
+"p0": 649,
+"p1": 655,
+"heads": [
+"INDICATORS OF MCH CARE",
+"MATERNAL MORTALITY RATIO",
+"WORLD SCENARIO"
+],
+"chars": 36418
+},
+{
+"ch": 9,
+"title": "Preventive Medicine in Obstetrics, Paediatrics and Geriatrics",
+"dir": "09-preventive-medicine-in-obstetrics-paedia",
+"file": "ch09_14_stillbirth-rate.md",
+"name": "Stillbirth rate",
+"p0": 655,
+"p1": 656,
+"heads": [
+"STILLBIRTH RATE"
+],
+"chars": 3298
+},
+{
+"ch": 9,
+"title": "Preventive Medicine in Obstetrics, Paediatrics and Geriatrics",
+"dir": "09-preventive-medicine-in-obstetrics-paedia",
+"file": "ch09_15_perinatal-mortality-rate.md",
+"name": "Perinatal mortality rate",
+"p0": 656,
+"p1": 657,
+"heads": [
+"PERINATAL MORTALITY RATE",
+"DEFINITIONS (86)"
+],
+"chars": 8011
+},
+{
+"ch": 9,
+"title": "Preventive Medicine in Obstetrics, Paediatrics and Geriatrics",
+"dir": "09-preventive-medicine-in-obstetrics-paedia",
+"file": "ch09_16_neonatal-mortality-rate.md",
+"name": "Neonatal mortality rate",
+"p0": 657,
+"p1": 660,
+"heads": [
+"NEONATAL MORTALITY RATE",
+"CAUSES OF NEONATAL DEATHS IN INDIA",
+"POST-NEONATAL MORTALITY RATE"
+],
+"chars": 18269
+},
+{
+"ch": 9,
+"title": "Preventive Medicine in Obstetrics, Paediatrics and Geriatrics",
+"dir": "09-preventive-medicine-in-obstetrics-paedia",
+"file": "ch09_17_infant-mortality-rate.md",
+"name": "Infant mortality rate",
+"p0": 660,
+"p1": 664,
+"heads": [
+"INFANT MORTALITY RATE",
+"(2) ECONOMIC FACTORS",
+"(3) CULTURAL AND SOCIAL FACTORS"
+],
+"chars": 25074
+},
+{
+"ch": 9,
+"title": "Preventive Medicine in Obstetrics, Paediatrics and Geriatrics",
+"dir": "09-preventive-medicine-in-obstetrics-paedia",
+"file": "ch09_18_1-4-year-mortality-rate.md",
+"name": "1-4 year mortality rate",
+"p0": 664,
+"p1": 669,
+"heads": [
+"1-4 YEAR MORTALITY RATE",
+"UNDER-5 MORTALITY RATE"
+],
+"chars": 23284
+},
+{
+"ch": 9,
+"title": "Preventive Medicine in Obstetrics, Paediatrics and Geriatrics",
+"dir": "09-preventive-medicine-in-obstetrics-paedia",
+"file": "ch09_19_child-survival-index.md",
+"name": "Child survival index",
+"p0": 669,
+"p1": 671,
+"heads": [
+"INTEGRATED MANAGEMENT OF CHILDHOOD ILLNESS (IMCI)",
+"CONGENITAL MALFORMATIONS",
+"PREVENTION OF CONGENITAL DEFORMITIES"
+],
+"chars": 15791
+},
+{
+"ch": 9,
+"title": "Preventive Medicine in Obstetrics, Paediatrics and Geriatrics",
+"dir": "09-preventive-medicine-in-obstetrics-paedia",
+"file": "ch09_20_school-health-service.md",
+"name": "School health service",
+"p0": 671,
+"p1": 675,
+"heads": [
+"SCHOOL HEALTH SERVICE"
+],
+"chars": 26983
+},
+{
+"ch": 9,
+"title": "Preventive Medicine in Obstetrics, Paediatrics and Geriatrics",
+"dir": "09-preventive-medicine-in-obstetrics-paedia",
+"file": "ch09_21_handicapped-children.md",
+"name": "Handicapped children",
+"p0": 675,
+"p1": 679,
+"heads": [
+"HANDICAPPED CHILDREN"
+],
+"chars": 21334
+},
+{
+"ch": 9,
+"title": "Preventive Medicine in Obstetrics, Paediatrics and Geriatrics",
+"dir": "09-preventive-medicine-in-obstetrics-paedia",
+"file": "ch09_22_behaviour-problems.md",
+"name": "Behaviour problems",
+"p0": 679,
+"p1": 686,
+"heads": [
+"BEHAVIOUR PROBLEMS",
+"JUVENILE DELINQUENCY"
+],
+"chars": 44410
+},
+{
+"ch": 9,
+"title": "Preventive Medicine in Obstetrics, Paediatrics and Geriatrics",
+"dir": "09-preventive-medicine-in-obstetrics-paedia",
+"file": "ch09_23_the-children-act-1960.md",
+"name": "THE CHILDREN ACT, 1960",
+"p0": 686,
+"p1": 687,
+"heads": [
+"THE CHILDREN ACT, 1960",
+"JUVENILE JUSTICE ACT 1986"
+],
+"chars": 3771
+},
+{
+"ch": 9,
+"title": "Preventive Medicine in Obstetrics, Paediatrics and Geriatrics",
+"dir": "09-preventive-medicine-in-obstetrics-paedia",
+"file": "ch09_24_social-welfare-programmes.md",
+"name": "Social welfare programmes",
+"p0": 687,
+"p1": 691,
+"heads": [
+"SOCIAL WELFARE PROGRAMMES",
+"CHILD WELFARE",
+"CHILD WELFARE AGENCIES",
+"INTEGRATED CHILD DEVELOPMENT SERVICES (ICDS)"
+],
+"chars": 22599
+},
+{
+"ch": 9,
+"title": "Preventive Medicine in Obstetrics, Paediatrics and Geriatrics",
+"dir": "09-preventive-medicine-in-obstetrics-paedia",
+"file": "ch09_25_preventive-medicine-and-geriatrics.md",
+"name": "Preventive medicine and geriatrics",
+"p0": 691,
+"p1": 694,
+"heads": [
+"PREVENTIVE MEDICINE AND GERIATRICS"
+],
+"chars": 18674
+},
+{
+"ch": 9,
+"title": "Preventive Medicine in Obstetrics, Paediatrics and Geriatrics",
+"dir": "09-preventive-medicine-in-obstetrics-paedia",
+"file": "ch09_26_annexure-a.md",
+"name": "Annexure A",
+"p0": 694,
+"p1": 702,
+"heads": [
+"ANNEXURE A (149)",
+"SICK YOUNG INFANT AGE UPTO 2 MONTHS",
+"SICK CHILD AGE 2 MONTHS UPTO 5 YEARS"
+],
+"chars": 26925
+},
+{
+"ch": 9,
+"title": "Preventive Medicine in Obstetrics, Paediatrics and Geriatrics",
+"dir": "09-preventive-medicine-in-obstetrics-paedia",
+"file": "ch09_27_give-extra-fluid-for-diarrhoea-and-continue-fe.md",
+"name": "GIVE EXTRA FLUID FOR DIARRHOEA AND CONTINUE FEEDING",
+"p0": 702,
+"p1": 705,
+"heads": [
+"GIVE EXTRA FLUID FOR DIARRHOEA AND CONTINUE FEEDING",
+"GIVE EXTRA FLUID FOR DIARRHOEA AND CONTINUE FEEDING",
+"References"
+],
+"chars": 19591
+},
+{
+"ch": 10,
+"title": "Health Care of the Community",
+"dir": "10-health-care-of-the-community",
+"file": "ch10_01_health-care-of-the-community.md",
+"name": "Health Care of the Community",
+"p0": 706,
+"p1": 708,
+"heads": [],
+"chars": 15891
+},
+{
+"ch": 10,
+"title": "Health Care of the Community",
+"dir": "10-health-care-of-the-community",
+"file": "ch10_02_health-for-all.md",
+"name": "Health for all",
+"p0": 708,
+"p1": 709,
+"heads": [
+"HEALTH FOR ALL"
+],
+"chars": 5723
+},
+{
+"ch": 10,
+"title": "Health Care of the Community",
+"dir": "10-health-care-of-the-community",
+"file": "ch10_03_health-care-delivery.md",
+"name": "Health care delivery",
+"p0": 709,
+"p1": 714,
+"heads": [
+"HEALTH CARE DELIVERY",
+"THE MODEL",
+"RESOURCES"
+],
+"chars": 27303
+},
+{
+"ch": 10,
+"title": "Health Care of the Community",
+"dir": "10-health-care-of-the-community",
+"file": "ch10_04_health-care-systems.md",
+"name": "Health care systems",
+"p0": 714,
+"p1": 716,
+"heads": [
+"HEALTH CARE SYSTEMS",
+"1. PUBLIC HEALTH SECTOR",
+"2. PRIVATE SECTOR",
+"3. INDIGENOUS SYSTEMS OF MEDICINE",
+"5. NATIONAL HEALTH PROGRAMMES",
+"PRIMARY HEALTH CARE IN INDIA",
+"VILLAGE LEVEL"
+],
+"chars": 10657
+},
+{
+"ch": 10,
+"title": "Health Care of the Community",
+"dir": "10-health-care-of-the-community",
+"file": "ch10_05_indian-public-health-standards.md",
+"name": "Indian public health standards",
+"p0": 716,
+"p1": 726,
+"heads": [
+"INDIAN PUBLIC HEALTH STANDARDS AT PRIMARY HEALTH CARE LEVEL (2022)",
+"CITIZEN'S CHARTER (32)",
+"(HWC-PHC/HWC-UPHC/24*7 UPHC*)",
+"CITIZEN'S CHARTER"
+],
+"chars": 49522
+},
+{
+"ch": 10,
+"title": "Health Care of the Community",
+"dir": "10-health-care-of-the-community",
+"file": "ch10_06_job-description-of-members.md",
+"name": "Job description of members",
+"p0": 726,
+"p1": 733,
+"heads": [
+"JOB DESCRIPTION OF MEMBERS OF THE HEALTH TEAM",
+"HEALTH WORKER FEMALE (ANM)",
+"HEALTH WORKER MALE (HWM) (33)"
+],
+"chars": 36699
+},
+{
+"ch": 10,
+"title": "Health Care of the Community",
+"dir": "10-health-care-of-the-community",
+"file": "ch10_07_health-insurance.md",
+"name": "Health insurance",
+"p0": 733,
+"p1": 736,
+"heads": [
+"HEALTH INSURANCE",
+"OTHER AGENCIES",
+"PRIVATE AGENCIES",
+"INDIGENOUS SYSTEMS OF MEDICINE",
+"VOLUNTARY HEALTH AGENCIES",
+"HEALTH PROGRAMMES IN INDIA"
+],
+"chars": 23237
+},
+{
+"ch": 11,
+"title": "Nutrition and Health",
+"dir": "11-nutrition-and-health",
+"file": "ch11_01_nutrition-and-health.md",
+"name": "Nutrition and Health",
+"p0": 737,
+"p1": 742,
+"heads": [
+"CLASSIFICATION OF FOODS",
+"NUTRIENTS",
+"PROTEINS"
+],
+"chars": 34010
+},
+{
+"ch": 11,
+"title": "Nutrition and Health",
+"dir": "11-nutrition-and-health",
+"file": "ch11_02_carbohydrates.md",
+"name": "Carbohydrates",
+"p0": 742,
+"p1": 744,
+"heads": [
+"CARBOHYDRATES",
+"DIETARY FIBRE"
+],
+"chars": 8742
+},
+{
+"ch": 11,
+"title": "Nutrition and Health",
+"dir": "11-nutrition-and-health",
+"file": "ch11_03_vitamins.md",
+"name": "Vitamins",
+"p0": 744,
+"p1": 747,
+"heads": [
+"VITAMINS",
+"VITAMIN A",
+"EXTRA-OCULAR MANIFESTATIONS",
+"VITAMIN D",
+"VITAMIN E",
+"VITAMIN K"
+],
+"chars": 19496
+},
+{
+"ch": 11,
+"title": "Nutrition and Health",
+"dir": "11-nutrition-and-health",
+"file": "ch11_04_b-group-of-vitamins.md",
+"name": "B group of vitamins",
+"p0": 747,
+"p1": 750,
+"heads": [
+"B GROUP OF VITAMINS: THIAMINE (B₁)",
+"RIBOFLAVIN (B₂)",
+"NIACIN (B3)",
+"PYRIDOXINE (B6)",
+"PANTOTHENIC ACID (Bs)",
+"FOLATE",
+"VITAMIN B12",
+"VITAMIN C"
+],
+"chars": 16774
+},
+{
+"ch": 11,
+"title": "Nutrition and Health",
+"dir": "11-nutrition-and-health",
+"file": "ch11_05_minerals.md",
+"name": "Minerals",
+"p0": 750,
+"p1": 755,
+"heads": [
+"MINERALS",
+"CALCIUM",
+"PHOSPHORUS",
+"SODIUM",
+"POTASSIUM",
+"MAGNESIUM",
+"EVALUATION OF IRON STATUS",
+"IODINE",
+"FLUORINE",
+"OTHER TRACE ELEMENTS"
+],
+"chars": 28261
+},
+{
+"ch": 11,
+"title": "Nutrition and Health",
+"dir": "11-nutrition-and-health",
+"file": "ch11_06_nutritional-profiles-of-principal-foods.md",
+"name": "Nutritional profiles of principal foods",
+"p0": 755,
+"p1": 760,
+"heads": [
+"NUTRITIONAL PROFILES OF PRINCIPAL FOODS",
+"CEREALS",
+"MILLETS"
+],
+"chars": 31648
+},
+{
+"ch": 11,
+"title": "Nutrition and Health",
+"dir": "11-nutrition-and-health",
+"file": "ch11_07_nutritional-requirements.md",
+"name": "Nutritional requirements",
+"p0": 760,
+"p1": 765,
+"heads": [
+"NUTRITIONAL REQUIREMENTS",
+"REFERENCE BODY WEIGHTS (9)",
+"ENERGY",
+"PROTEIN"
+],
+"chars": 26062
+},
+{
+"ch": 11,
+"title": "Nutrition and Health",
+"dir": "11-nutrition-and-health",
+"file": "ch11_08_carbohydrate.md",
+"name": "CARBOHYDRATE",
+"p0": 765,
+"p1": 768,
+"heads": [
+"CARBOHYDRATE",
+"OTHER RECOMMENDED INTAKES",
+"BALANCED DIET"
+],
+"chars": 19152
+},
+{
+"ch": 11,
+"title": "Nutrition and Health",
+"dir": "11-nutrition-and-health",
+"file": "ch11_09_dietary-goals.md",
+"name": "Dietary goals",
+"p0": 768,
+"p1": 776,
+"heads": [
+"DIETARY GOALS"
+],
+"chars": 46235
+},
+{
+"ch": 11,
+"title": "Nutrition and Health",
+"dir": "11-nutrition-and-health",
+"file": "ch11_10_nutritional-factors-in-selected-diseases.md",
+"name": "Nutritional factors in selected diseases",
+"p0": 776,
+"p1": 781,
+"heads": [
+"NUTRITIONAL FACTORS IN SELECTED DISEASES"
+],
+"chars": 29695
+},
+{
+"ch": 11,
+"title": "Nutrition and Health",
+"dir": "11-nutrition-and-health",
+"file": "ch11_11_nutritional-surveillance.md",
+"name": "Nutritional surveillance",
+"p0": 781,
+"p1": 785,
+"heads": [
+"NUTRITIONAL SURVEILLANCE",
+"SOCIAL ASPECTS OF NUTRITION",
+"ACTION AT THE FAMILY LEVEL",
+"ACTION AT THE COMMUNITY LEVEL",
+"ACTION AT THE NATIONAL LEVEL",
+"ACTION AT THE INTERNATIONAL LEVEL",
+"FOOD SURVEILLANCE"
+],
+"chars": 24569
+},
+{
+"ch": 11,
+"title": "Nutrition and Health",
+"dir": "11-nutrition-and-health",
+"file": "ch11_12_food-hygiene.md",
+"name": "Food hygiene",
+"p0": 785,
+"p1": 787,
+"heads": [
+"FOOD HYGIENE",
+"MILK HYGIENE",
+"MEAT HYGIENE",
+"FRUITS AND VEGETABLES",
+"FOOD-BORNE DISEASES"
+],
+"chars": 15930
+},
+{
+"ch": 11,
+"title": "Nutrition and Health",
+"dir": "11-nutrition-and-health",
+"file": "ch11_13_food-toxicants.md",
+"name": "Food toxicants",
+"p0": 787,
+"p1": 791,
+"heads": [
+"FOOD TOXICANTS"
+],
+"chars": 21173
+},
+{
+"ch": 11,
+"title": "Nutrition and Health",
+"dir": "11-nutrition-and-health",
+"file": "ch11_14_community-nutrition-programmes.md",
+"name": "Community nutrition programmes",
+"p0": 791,
+"p1": 795,
+"heads": [
+"COMMUNITY NUTRITION PROGRAMMES",
+"MODEL MENU"
+],
+"chars": 19132
+},
+{
+"ch": 11,
+"title": "Nutrition and Health",
+"dir": "11-nutrition-and-health",
+"file": "ch11_15_annexure.md",
+"name": "Annexure",
+"p0": 795,
+"p1": 798,
+"heads": [
+"ANNEXURE-4"
+],
+"chars": 20037
+},
+{
+"ch": 12,
+"title": "Medicine and Social Sciences",
+"dir": "12-medicine-and-social-sciences",
+"file": "ch12_01_medicine-and-social-sciences.md",
+"name": "Medicine and Social Sciences",
+"p0": 799,
+"p1": 801,
+"heads": [
+"1. COMMUNITY HEALTH",
+"2. CLINICAL MEDICINE",
+"3. EPIDEMIOLOGY",
+"SOCIAL AND BEHAVIOURAL SCIENCES",
+"(a) ECONOMICS",
+"(b) POLITICAL SCIENCE",
+"(c) SOCIOLOGY",
+"(d) SOCIAL PSYCHOLOGY",
+"(e) ANTHROPOLOGY"
+],
+"chars": 13153
+},
+{
+"ch": 12,
+"title": "Medicine and Social Sciences",
+"dir": "12-medicine-and-social-sciences",
+"file": "ch12_02_concepts-in-sociology.md",
+"name": "Concepts in sociology",
+"p0": 801,
+"p1": 804,
+"heads": [
+"SOCIOLOGY",
+"SPECIALIZATION WITHIN SOCIOLOGY",
+"MEDICAL SOCIOLOGY",
+"CONCEPTS IN SOCIOLOGY",
+"SOCIAL STRUCTURE",
+"SOCIAL INSTITUTIONS",
+"SOCIAL CONTROL MECHANISMS",
+"STANDARD OF LIVING",
+"DYNAMICS OF SOCIAL CHANGE",
+"SOCIAL STRESS"
+],
+"chars": 21618
+},
+{
+"ch": 12,
+"title": "Medicine and Social Sciences",
+"dir": "12-medicine-and-social-sciences",
+"file": "ch12_03_psychology.md",
+"name": "Psychology",
+"p0": 804,
+"p1": 808,
+"heads": [
+"PSYCHOLOGY",
+"DYNAMICS OF BEHAVIOUR",
+"EMOTIONS",
+"ATTITUDES",
+"OPINIONS AND BELIEFS",
+"LEARNING",
+"HABITS"
+],
+"chars": 25216
+},
+{
+"ch": 12,
+"title": "Medicine and Social Sciences",
+"dir": "12-medicine-and-social-sciences",
+"file": "ch12_04_frustrations-and-conflicts.md",
+"name": "FRUSTRATIONS AND CONFLICTS",
+"p0": 808,
+"p1": 809,
+"heads": [
+"FRUSTRATIONS AND CONFLICTS",
+"DEFENCE MECHANISMS"
+],
+"chars": 3334
+},
+{
+"ch": 12,
+"title": "Medicine and Social Sciences",
+"dir": "12-medicine-and-social-sciences",
+"file": "ch12_05_personality.md",
+"name": "Personality",
+"p0": 809,
+"p1": 811,
+"heads": [
+"PERSONALITY",
+"INTELLIGENCE",
+"ADULT INTELLIGENCE"
+],
+"chars": 13958
+},
+{
+"ch": 12,
+"title": "Medicine and Social Sciences",
+"dir": "12-medicine-and-social-sciences",
+"file": "ch12_06_social-psychology.md",
+"name": "Social psychology",
+"p0": 811,
+"p1": 813,
+"heads": [
+"SOCIAL PSYCHOLOGY",
+"THE INDIVIDUAL",
+"SOCIAL ORGANIZATION",
+"2. RELIGION AND CASTE",
+"3. TEMPORARY SOCIAL GROUPS",
+"4. PERMANENT SPATIAL GROUPS"
+],
+"chars": 13463
+},
+{
+"ch": 12,
+"title": "Medicine and Social Sciences",
+"dir": "12-medicine-and-social-sciences",
+"file": "ch12_07_the-family.md",
+"name": "The family",
+"p0": 813,
+"p1": 817,
+"heads": [
+"THE FAMILY",
+"1. NUCLEAR FAMILY",
+"3. THREE GENERATION FAMILY",
+"FAMILY IN HEALTH AND DISEASE",
+"1. CHILD REARING",
+"2. SOCIALIZATION",
+"3. PERSONALITY FORMATION",
+"4. CARE OF DEPENDANT ADULTS",
+"7. BROKEN FAMILY",
+"8. PROBLEM FAMILIES"
+],
+"chars": 23405
+},
+{
+"ch": 12,
+"title": "Medicine and Social Sciences",
+"dir": "12-medicine-and-social-sciences",
+"file": "ch12_08_cultural-factors-in-health-and-disease.md",
+"name": "Cultural factors in health and disease",
+"p0": 817,
+"p1": 819,
+"heads": [
+"CULTURAL FACTORS IN HEALTH AND DISEASE"
+],
+"chars": 12630
+},
+{
+"ch": 12,
+"title": "Medicine and Social Sciences",
+"dir": "12-medicine-and-social-sciences",
+"file": "ch12_09_the-community.md",
+"name": "The community",
+"p0": 819,
+"p1": 822,
+"heads": [
+"THE COMMUNITY",
+"SOCIAL CLASS"
+],
+"chars": 24738
+},
+{
+"ch": 12,
+"title": "Medicine and Social Sciences",
+"dir": "12-medicine-and-social-sciences",
+"file": "ch12_10_hospital-sociology.md",
+"name": "Hospital sociology",
+"p0": 822,
+"p1": 826,
+"heads": [
+"HOSPITAL SOCIOLOGY",
+"THE ART OF INTERVIEWING (40)"
+],
+"chars": 25462
+},
+{
+"ch": 12,
+"title": "Medicine and Social Sciences",
+"dir": "12-medicine-and-social-sciences",
+"file": "ch12_11_1-establishing-contact.md",
+"name": "1. ESTABLISHING CONTACT",
+"p0": 826,
+"p1": 829,
+"heads": [
+"1. ESTABLISHING CONTACT",
+"2. STARTING AN INTERVIEW",
+"3. SECURING RAPPORT",
+"4. RECALL",
+"5. PROBE QUESTIONS",
+"6. ENCOURAGEMENT",
+"8. RECORDING",
+"9. CLOSING THE INTERVIEW",
+"10. REPORT",
+"OPERATIONAL RESEARCH"
+],
+"chars": 15932
+},
+{
+"ch": 12,
+"title": "Medicine and Social Sciences",
+"dir": "12-medicine-and-social-sciences",
+"file": "ch12_12_social-agencies.md",
+"name": "Social agencies",
+"p0": 829,
+"p1": 830,
+"heads": [
+"SOCIAL AGENCIES",
+"COMMUNITY SERVICES",
+"(1) CENTRE",
+"(2) STATE",
+"(3) LOCAL GOVERNMENT",
+"EDUCATIONAL SERVICES",
+"RECREATION AND CULTURAL ACTIVITIES"
+],
+"chars": 7550
+},
+{
+"ch": 12,
+"title": "Medicine and Social Sciences",
+"dir": "12-medicine-and-social-sciences",
+"file": "ch12_13_economics.md",
+"name": "Economics",
+"p0": 830,
+"p1": 835,
+"heads": [
+"ECONOMICS",
+"ECONOMIC LEVELS",
+"PER CAPITA INCOME",
+"STANDARD OF LIVING",
+"SOCIAL SECURITY"
+],
+"chars": 25794
+},
+{
+"ch": 13,
+"title": "Tribal Health in India",
+"dir": "13-tribal-health-in-india",
+"file": "ch13_01_tribal-health-in-india.md",
+"name": "Tribal Health in India",
+"p0": 836,
+"p1": 839,
+"heads": [],
+"chars": 19490
+},
+{
+"ch": 14,
+"title": "Sustainable Development Goals",
+"dir": "14-sustainable-development-goals",
+"file": "ch14_01_sustainable-development-goals.md",
+"name": "Sustainable Development Goals",
+"p0": 840,
+"p1": 847,
+"heads": [],
+"chars": 46283
+},
+{
+"ch": 15,
+"title": "Environment and Health",
+"dir": "15-environment-and-health",
+"file": "ch15_01_environment-and-health.md",
+"name": "Environment and Health",
+"p0": 848,
+"p1": 853,
+"heads": [
+"WATER",
+"1. RAIN",
+"2. SURFACE WATER",
+"3. GROUND WATER",
+"(1) IMPOUNDING RESERVOIRS",
+"(2) RIVERS",
+"(3) TANKS (5,6)"
+],
+"chars": 29857
+},
+{
+"ch": 15,
+"title": "Environment and Health",
+"dir": "15-environment-and-health",
+"file": "ch15_02_tube-wells.md",
+"name": "TUBE WELLS",
+"p0": 853,
+"p1": 853,
+"heads": [
+"TUBE WELLS"
+],
+"chars": 2314
+},
+{
+"ch": 15,
+"title": "Environment and Health",
+"dir": "15-environment-and-health",
+"file": "ch15_03_water-pollution.md",
+"name": "Water pollution",
+"p0": 853,
+"p1": 854,
+"heads": [
+"WATER POLLUTION",
+"WATER POLLUTION LAW"
+],
+"chars": 5758
+},
+{
+"ch": 15,
+"title": "Environment and Health",
+"dir": "15-environment-and-health",
+"file": "ch15_04_purification-of-water.md",
+"name": "Purification of water",
+"p0": 854,
+"p1": 859,
+"heads": [
+"PURIFICATION OF WATER",
+"1. PURIFICATION OF WATER ON A LARGE SCALE",
+"RAPID SAND OR MECHANICAL FILTERS",
+"METHOD OF CHLORINATION",
+"BREAK POINT CHLORINATION",
+"ORTHOTOLIDINE (OT) TEST",
+"ORTHOTOLIDINE-ARSENITE (OTA) TEST"
+],
+"chars": 28482
+},
+{
+"ch": 15,
+"title": "Environment and Health",
+"dir": "15-environment-and-health",
+"file": "ch15_05_2-purification-of-water-on-a-small-scale.md",
+"name": "2. PURIFICATION OF WATER ON A SMALL SCALE",
+"p0": 859,
+"p1": 862,
+"heads": [
+"2. PURIFICATION OF WATER ON A SMALL SCALE",
+"(b) CHEMICAL DISINFECTION",
+"(c) FILTRATION",
+"(d) ULTRAVIOLET IRRADIATION",
+"STEPS IN WELL DISINFECTION",
+"THE DOUBLE POT METHOD (13, 18)"
+],
+"chars": 12272
+},
+{
+"ch": 15,
+"title": "Environment and Health",
+"dir": "15-environment-and-health",
+"file": "ch15_06_water-quality.md",
+"name": "Water quality",
+"p0": 862,
+"p1": 868,
+"heads": [
+"WATER QUALITY – CRITERIA AND STANDARDS",
+"1. ACCEPTABILITY ASPECTS",
+"II. MICROBIOLOGICAL ASPECTS",
+"III. CHEMICAL ASPECTS"
+],
+"chars": 39155
+},
+{
+"ch": 15,
+"title": "Environment and Health",
+"dir": "15-environment-and-health",
+"file": "ch15_07_iv-radiological-aspects.md",
+"name": "IV. RADIOLOGICAL ASPECTS",
+"p0": 868,
+"p1": 868,
+"heads": [
+"IV. RADIOLOGICAL ASPECTS"
+],
+"chars": 1557
+},
+{
+"ch": 15,
+"title": "Environment and Health",
+"dir": "15-environment-and-health",
+"file": "ch15_08_surveillance-of-drinking-water-quality.md",
+"name": "Surveillance of drinking water quality",
+"p0": 868,
+"p1": 873,
+"heads": [
+"SURVEILLANCE OF DRINKING WATER QUALITY (20)",
+"HARDNESS OF WATER",
+"DISADVANTAGES OF HARDNESS",
+"SPECIAL TREATMENT",
+"1. BOILING",
+"2. ADDITION OF LIME",
+"3. ADDITION OF SODIUM CARBONATE",
+"SELECTION OF SOURCE OF WATER",
+"DISTRIBUTION OF WATER",
+"SANITATION MEASURES"
+],
+"chars": 27065
+},
+{
+"ch": 15,
+"title": "Environment and Health",
+"dir": "15-environment-and-health",
+"file": "ch15_09_appendix-iv-water-conservation.md",
+"name": "APPENDIX IV WATER CONSERVATION",
+"p0": 873,
+"p1": 874,
+"heads": [
+"APPENDIX IV WATER CONSERVATION"
+],
+"chars": 5015
+},
+{
+"ch": 15,
+"title": "Environment and Health",
+"dir": "15-environment-and-health",
+"file": "ch15_10_air.md",
+"name": "Air",
+"p0": 874,
+"p1": 881,
+"heads": [
+"AIR",
+"AIR POLLUTION"
+],
+"chars": 52444
+},
+{
+"ch": 15,
+"title": "Environment and Health",
+"dir": "15-environment-and-health",
+"file": "ch15_11_ventilation.md",
+"name": "Ventilation",
+"p0": 881,
+"p1": 884,
+"heads": [
+"VENTILATION",
+"1. NATURAL VENTILATION",
+"2. MECHANICAL VENTILATION",
+"LIGHT"
+],
+"chars": 19179
+},
+{
+"ch": 15,
+"title": "Environment and Health",
+"dir": "15-environment-and-health",
+"file": "ch15_12_noise.md",
+"name": "Noise",
+"p0": 884,
+"p1": 886,
+"heads": [
+"NOISE"
+],
+"chars": 10632
+},
+{
+"ch": 15,
+"title": "Environment and Health",
+"dir": "15-environment-and-health",
+"file": "ch15_13_radiation.md",
+"name": "Radiation",
+"p0": 886,
+"p1": 888,
+"heads": [
+"RADIATION"
+],
+"chars": 13953
+},
+{
+"ch": 15,
+"title": "Environment and Health",
+"dir": "15-environment-and-health",
+"file": "ch15_14_meteorological-environment.md",
+"name": "Meteorological environment",
+"p0": 888,
+"p1": 892,
+"heads": [
+"METEOROLOGICAL ENVIRONMENT",
+"LOW ALTITUDES",
+"AIR TEMPERATURE",
+"PREVENTIVE MEASURES",
+"HUMIDITY",
+"DRY AND WET BULB HYGROMETER"
+],
+"chars": 24269
+},
+{
+"ch": 15,
+"title": "Environment and Health",
+"dir": "15-environment-and-health",
+"file": "ch15_15_sling-psychrometer.md",
+"name": "SLING PSYCHROMETER",
+"p0": 892,
+"p1": 893,
+"heads": [
+"SLING PSYCHROMETER",
+"ASSMANN PSYCHROMETER",
+"PRECIPITATION",
+"AIR VELOCITY"
+],
+"chars": 5529
+},
+{
+"ch": 15,
+"title": "Environment and Health",
+"dir": "15-environment-and-health",
+"file": "ch15_16_housing.md",
+"name": "Housing",
+"p0": 893,
+"p1": 896,
+"heads": [
+"HOUSING",
+"CRITERIA FOR HEALTHFUL HOUSING"
+],
+"chars": 18262
+},
+{
+"ch": 15,
+"title": "Environment and Health",
+"dir": "15-environment-and-health",
+"file": "ch15_17_disposal-of-wastes.md",
+"name": "Disposal of wastes",
+"p0": 896,
+"p1": 899,
+"heads": [
+"DISPOSAL OF WASTES",
+"SOLID WASTES",
+"(2) MECHANICAL COMPOSTING"
+],
+"chars": 17388
+},
+{
+"ch": 15,
+"title": "Environment and Health",
+"dir": "15-environment-and-health",
+"file": "ch15_18_excreta-disposal.md",
+"name": "Excreta disposal",
+"p0": 899,
+"p1": 904,
+"heads": [
+"EXCRETA DISPOSAL",
+"1. SERVICE TYPE LATRINES (CONSERVANCY SYSTEM)",
+"3. LATRINES SUITABLE FOR CAMPS AND TEMPORARY USE",
+"2. NON-SERVICE TYPE OF LATRINES (SANITARY LATRINES)",
+"WATER SEAL LATRINE",
+"RCA LATRINE",
+"(1) LOCATION",
+"(2) SQUATTING PLATE",
+"SEPTIC TANK",
+"AQUA PRIVY"
+],
+"chars": 25986
+},
+{
+"ch": 15,
+"title": "Environment and Health",
+"dir": "15-environment-and-health",
+"file": "ch15_19_modern-sewage-treatment.md",
+"name": "Modern sewage treatment",
+"p0": 904,
+"p1": 909,
+"heads": [
+"Sewage",
+"MODERN SEWAGE TREATMENT",
+"a. PRIMARY TREATMENT",
+"SOCIAL ASPECTS OF EXCRETA DISPOSAL IN INDIA"
+],
+"chars": 27271
+},
+{
+"ch": 15,
+"title": "Environment and Health",
+"dir": "15-environment-and-health",
+"file": "ch15_20_medical-entomology.md",
+"name": "Medical entomology",
+"p0": 909,
+"p1": 911,
+"heads": [
+"MEDICAL ENTOMOLOGY"
+],
+"chars": 9583
+},
+{
+"ch": 15,
+"title": "Environment and Health",
+"dir": "15-environment-and-health",
+"file": "ch15_21_mosquito.md",
+"name": "Mosquito",
+"p0": 911,
+"p1": 916,
+"heads": [
+"MOSQUITO",
+"1. Anti-larval measures",
+"2. Anti-adult measures",
+"1. ANTI-LARVAL MEASURES",
+"2. ANTI-ADULT MEASURES",
+"3. PROTECTION AGAINST MOSQUITO BITES"
+],
+"chars": 23516
+},
+{
+"ch": 15,
+"title": "Environment and Health",
+"dir": "15-environment-and-health",
+"file": "ch15_22_houseflies.md",
+"name": "Houseflies",
+"p0": 916,
+"p1": 917,
+"heads": [
+"HOUSEFLIES",
+"FLY CONTROL MEASURES"
+],
+"chars": 9613
+},
+{
+"ch": 15,
+"title": "Environment and Health",
+"dir": "15-environment-and-health",
+"file": "ch15_23_sandflies.md",
+"name": "Sandflies",
+"p0": 917,
+"p1": 920,
+"heads": [
+"SANDFLIES",
+"TSETSE FLIES",
+"BLACKFLIES"
+],
+"chars": 15670
+},
+{
+"ch": 15,
+"title": "Environment and Health",
+"dir": "15-environment-and-health",
+"file": "ch15_24_fleas.md",
+"name": "Fleas",
+"p0": 920,
+"p1": 922,
+"heads": [
+"FLEAS",
+"SAND FLEA",
+"REDUVIID BUGS"
+],
+"chars": 9607
+},
+{
+"ch": 15,
+"title": "Environment and Health",
+"dir": "15-environment-and-health",
+"file": "ch15_25_ticks-and-mites.md",
+"name": "Ticks and mites",
+"p0": 922,
+"p1": 925,
+"heads": [
+"TICKS AND MITES",
+"TROMBICULID MITES",
+"ITCH MITE",
+"CYCLOPS"
+],
+"chars": 14675
+},
+{
+"ch": 15,
+"title": "Environment and Health",
+"dir": "15-environment-and-health",
+"file": "ch15_26_insecticides.md",
+"name": "Insecticides",
+"p0": 925,
+"p1": 928,
+"heads": [
+"INSECTICIDES",
+"2. HCH (BHC)",
+"INSECTICIDE RESISTANCE",
+"TOXICITY OF INSECTICIDES"
+],
+"chars": 17113
+},
+{
+"ch": 15,
+"title": "Environment and Health",
+"dir": "15-environment-and-health",
+"file": "ch15_27_rodents.md",
+"name": "Rodents",
+"p0": 928,
+"p1": 930,
+"heads": [
+"RODENTS",
+"ZOONOSES"
+],
+"chars": 15748
+},
+{
+"ch": 16,
+"title": "Hospital Waste Management",
+"dir": "16-hospital-waste-management",
+"file": "ch16_01_hospital-waste-management.md",
+"name": "Hospital Waste Management",
+"p0": 931,
+"p1": 936,
+"heads": [
+"TYPES OF INCINERATORS"
+],
+"chars": 29832
+},
+{
+"ch": 17,
+"title": "Disaster Management",
+"dir": "17-disaster-management",
+"file": "ch17_01_disaster-management.md",
+"name": "Disaster Management",
+"p0": 937,
+"p1": 943,
+"heads": [
+"DISASTER MANAGEMENT"
+],
+"chars": 37744
+},
+{
+"ch": 17,
+"title": "Disaster Management",
+"dir": "17-disaster-management",
+"file": "ch17_02_clouds-of-toxic-fumes.md",
+"name": "CLOUDS OF TOXIC FUMES",
+"p0": 943,
+"p1": 945,
+"heads": [
+"CLOUDS OF TOXIC FUMES",
+"MAN-MADE DISASTERS"
+],
+"chars": 10762
+},
+{
+"ch": 18,
+"title": "Occupational Health",
+"dir": "18-occupational-health",
+"file": "ch18_01_occupational-health.md",
+"name": "Occupational Health",
+"p0": 946,
+"p1": 946,
+"heads": [],
+"chars": 3497
+},
+{
+"ch": 18,
+"title": "Occupational Health",
+"dir": "18-occupational-health",
+"file": "ch18_02_occupational-hazards.md",
+"name": "Occupational hazards",
+"p0": 946,
+"p1": 947,
+"heads": [
+"MAN AND PHYSICAL, CHEMICAL AND BIOLOGICAL AGENTS",
+"MAN AND MACHINE"
+],
+"chars": 3459
+},
+{
+"ch": 18,
+"title": "Occupational Health",
+"dir": "18-occupational-health",
+"file": "ch18_03_occupational-diseases.md",
+"name": "Occupational diseases",
+"p0": 947,
+"p1": 951,
+"heads": [
+"OCCUPATIONAL HAZARDS",
+"OCCUPATIONAL DISEASES",
+"PNEUMOCONIOSIS",
+"LEAD POISONING"
+],
+"chars": 25115
+},
+{
+"ch": 18,
+"title": "Occupational Health",
+"dir": "18-occupational-health",
+"file": "ch18_04_diagnosis-26-27.md",
+"name": "DIAGNOSIS (26, 27)",
+"p0": 951,
+"p1": 951,
+"heads": [
+"DIAGNOSIS (26, 27)",
+"PREVENTIVE MEASURES"
+],
+"chars": 3197
+},
+{
+"ch": 18,
+"title": "Occupational Health",
+"dir": "18-occupational-health",
+"file": "ch18_05_occupational-cancer.md",
+"name": "Occupational cancer",
+"p0": 951,
+"p1": 954,
+"heads": [
+"OCCUPATIONAL CANCER",
+"OCCUPATIONAL DERMATITIS",
+"RADIATION HAZARDS",
+"OCCUPATIONAL HAZARDS OF AGRICULTURAL WORKERS",
+"ACCIDENTS IN INDUSTRY",
+"SICKNESS ABSENTEEISM",
+"HEALTH PROBLEMS DUE TO INDUSTRIALIZATION"
+],
+"chars": 18419
+},
+{
+"ch": 18,
+"title": "Occupational Health",
+"dir": "18-occupational-health",
+"file": "ch18_06_measures-for-health-protection-of-workers.md",
+"name": "Measures for health protection of workers",
+"p0": 954,
+"p1": 958,
+"heads": [
+"MEASURES FOR HEALTH PROTECTION OF WORKERS",
+"PREVENTION OF OCCUPATIONAL DISEASES",
+"2. ENGINEERING MEASURES"
+],
+"chars": 22483
+},
+{
+"ch": 18,
+"title": "Occupational Health",
+"dir": "18-occupational-health",
+"file": "ch18_07_legislation.md",
+"name": "Legislation",
+"p0": 958,
+"p1": 961,
+"heads": [
+"3. LEGISLATION",
+"BENEFITS TO EMPLOYEES"
+],
+"chars": 21686
+},
+{
+"ch": 18,
+"title": "Occupational Health",
+"dir": "18-occupational-health",
+"file": "ch18_08_occupational-health-in-india.md",
+"name": "Occupational health in India",
+"p0": 961,
+"p1": 962,
+"heads": [
+"OCCUPATIONAL HEALTH IN INDIA"
+],
+"chars": 7000
+},
+{
+"ch": 19,
+"title": "Genetics and Health",
+"dir": "19-genetics-and-health",
+"file": "ch19_01_genetics-and-health.md",
+"name": "Genetics and Health",
+"p0": 963,
+"p1": 965,
+"heads": [
+"CHROMOSOMAL DISORDERS"
+],
+"chars": 18078
+},
+{
+"ch": 19,
+"title": "Genetics and Health",
+"dir": "19-genetics-and-health",
+"file": "ch19_02_mendelian-diseases.md",
+"name": "Mendelian diseases",
+"p0": 965,
+"p1": 968,
+"heads": [
+"MENDELIAN DISEASES"
+],
+"chars": 14673
+},
+{
+"ch": 19,
+"title": "Genetics and Health",
+"dir": "19-genetics-and-health",
+"file": "ch19_03_multifactorial-disorders.md",
+"name": "Multifactorial disorders",
+"p0": 968,
+"p1": 970,
+"heads": [
+"MULTIFACTORIAL DISORDERS"
+],
+"chars": 13993
+},
+{
+"ch": 19,
+"title": "Genetics and Health",
+"dir": "19-genetics-and-health",
+"file": "ch19_04_preventive-and-social-measures.md",
+"name": "Preventive and social measures",
+"p0": 970,
+"p1": 972,
+"heads": [
+"PREVENTIVE AND SOCIAL MEASURES"
+],
+"chars": 15403
+},
+{
+"ch": 20,
+"title": "Mental Health",
+"dir": "20-mental-health",
+"file": "ch20_01_mental-health.md",
+"name": "Mental Health",
+"p0": 973,
+"p1": 976,
+"heads": [],
+"chars": 18886
+},
+{
+"ch": 20,
+"title": "Mental Health",
+"dir": "20-mental-health",
+"file": "ch20_02_alcoholism-and-drug-dependence.md",
+"name": "Alcoholism and drug dependence",
+"p0": 976,
+"p1": 982,
+"heads": [
+"ALCOHOLISM AND DRUG DEPENDENCE"
+],
+"chars": 40039
+},
+{
+"ch": 21,
+"title": "Health Information and Basic Medical Statistics",
+"dir": "21-health-information-and-basic-medical-sta",
+"file": "ch21_01_health-information-and-basic-medical-statistic.md",
+"name": "Health Information and Basic Medical Statistics",
+"p0": 983,
+"p1": 987,
+"heads": [],
+"chars": 30746
+},
+{
+"ch": 21,
+"title": "Health Information and Basic Medical Statistics",
+"dir": "21-health-information-and-basic-medical-sta",
+"file": "ch21_02_elementary-statistical-methods.md",
+"name": "Elementary statistical methods",
+"p0": 987,
+"p1": 992,
+"heads": [
+"ELEMENTARY STATISTICAL METHODS",
+"TABULATION",
+"CHARTS AND DIAGRAMS",
+"(b) MULTIPLE BAR CHART",
+"(c) COMPONENT BAR CHART",
+"FREQUENCY POLYGON",
+"LINE DIAGRAM",
+"STATISTICAL MAPS",
+"STATISTICAL AVERAGES"
+],
+"chars": 17943
+},
+{
+"ch": 21,
+"title": "Health Information and Basic Medical Statistics",
+"dir": "21-health-information-and-basic-medical-sta",
+"file": "ch21_03_measures-of-dispersion.md",
+"name": "Measures of dispersion",
+"p0": 992,
+"p1": 994,
+"heads": [
+"MEASURES OF DISPERSION",
+"NORMAL DISTRIBUTION",
+"SAMPLING"
+],
+"chars": 13492
+},
+{
+"ch": 21,
+"title": "Health Information and Basic Medical Statistics",
+"dir": "21-health-information-and-basic-medical-sta",
+"file": "ch21_04_tests-of-significance.md",
+"name": "Tests of significance",
+"p0": 994,
+"p1": 997,
+"heads": [
+"TESTS OF SIGNIFICANCE",
+"CHI-SQUARE TEST",
+"CORRELATION AND REGRESSION"
+],
+"chars": 16859
+},
+{
+"ch": 22,
+"title": "Communication for Health Education",
+"dir": "22-communication-for-health-education",
+"file": "ch22_01_communication-for-health-education.md",
+"name": "Communication for Health Education",
+"p0": 998,
+"p1": 1000,
+"heads": [
+"THE COMMUNICATION PROCESS",
+"TYPES OF COMMUNICATION",
+"BARRIERS OF COMMUNICATION"
+],
+"chars": 10773
+},
+{
+"ch": 22,
+"title": "Communication for Health Education",
+"dir": "22-communication-for-health-education",
+"file": "ch22_02_health-communication.md",
+"name": "Health communication",
+"p0": 1000,
+"p1": 1004,
+"heads": [
+"HEALTH COMMUNICATION",
+"HEALTH EDUCATION",
+"APPROACH TO HEALTH EDUCATION",
+"MODELS OF HEALTH EDUCATION"
+],
+"chars": 23945
+},
+{
+"ch": 22,
+"title": "Communication for Health Education",
+"dir": "22-communication-for-health-education",
+"file": "ch22_03_contents-of-health-education.md",
+"name": "Contents of health education",
+"p0": 1004,
+"p1": 1007,
+"heads": [
+"CONTENTS OF HEALTH EDUCATION",
+"PRINCIPLES OF HEALTH EDUCATION"
+],
+"chars": 17263
+},
+{
+"ch": 22,
+"title": "Communication for Health Education",
+"dir": "22-communication-for-health-education",
+"file": "ch22_04_practice-of-health-education.md",
+"name": "Practice of health education",
+"p0": 1007,
+"p1": 1011,
+"heads": [
+"PRACTICE OF HEALTH EDUCATION",
+"(3) COMBINED A-V AIDS",
+"PLANNING AND MANAGEMENT"
+],
+"chars": 28293
+},
+{
+"ch": 23,
+"title": "Health Planning and Management",
+"dir": "23-health-planning-and-management",
+"file": "ch23_01_health-planning-and-management.md",
+"name": "Health Planning and Management",
+"p0": 1012,
+"p1": 1014,
+"heads": [
+"DEVELOPMENT PLANNING",
+"HEALTH PLANNING",
+"PLANNING CYCLE"
+],
+"chars": 14475
+},
+{
+"ch": 23,
+"title": "Health Planning and Management",
+"dir": "23-health-planning-and-management",
+"file": "ch23_02_management.md",
+"name": "Management",
+"p0": 1014,
+"p1": 1018,
+"heads": [
+"MANAGEMENT (7)",
+"MANAGEMENT METHODS AND TECHNIQUES (1, 8, 9)",
+"4. INFORMATION SYSTEMS",
+"1. COST-BENEFIT ANALYSIS",
+"2. COST-EFFECTIVE ANALYSIS",
+"5. MODEL",
+"6. SYSTEMS ANALYSIS",
+"7. NETWORK ANALYSIS",
+"8. PLANNING-PROGRAMMING-BUDGETING SYSTEM (PPBS)",
+"9. WORK SAMPLING"
+],
+"chars": 16965
+},
+{
+"ch": 23,
+"title": "Health Planning and Management",
+"dir": "23-health-planning-and-management",
+"file": "ch23_03_health-planning-in-india.md",
+"name": "Health planning in India",
+"p0": 1018,
+"p1": 1020,
+"heads": [
+"HEALTH PLANNING IN INDIA",
+"PLANNING COMMISSION",
+"NITI AAYOG",
+"HEALTH SECTOR PLANNING",
+"FIVE YEAR PLANS (26, 27, 28)"
+],
+"chars": 13158
+},
+{
+"ch": 23,
+"title": "Health Planning and Management",
+"dir": "23-health-planning-and-management",
+"file": "ch23_04_health-system-in-india.md",
+"name": "Health system in India",
+"p0": 1020,
+"p1": 1023,
+"heads": [
+"HEALTH SYSTEM IN INDIA",
+"I – AT THE CENTRE",
+"(1) ORGANIZATION",
+"(2) FUNCTIONS",
+"II – AT THE STATE LEVEL",
+"III – AT THE DISTRICT LEVEL"
+],
+"chars": 21453
+},
+{
+"ch": 23,
+"title": "Health Planning and Management",
+"dir": "23-health-planning-and-management",
+"file": "ch23_05_rural-development.md",
+"name": "Rural development",
+"p0": 1023,
+"p1": 1024,
+"heads": [
+"RURAL DEVELOPMENT"
+],
+"chars": 4992
+},
+{
+"ch": 23,
+"title": "Health Planning and Management",
+"dir": "23-health-planning-and-management",
+"file": "ch23_06_evaluation-of-health-services.md",
+"name": "Evaluation of health services",
+"p0": 1024,
+"p1": 1027,
+"heads": [
+"EVALUATION OF HEALTH SERVICES",
+"HISTORY OF PUBLIC HEALTH IN INDIA"
+],
+"chars": 22339
+},
+{
+"ch": 24,
+"title": "Essential Medicines and Counterfeit Medicines",
+"dir": "24-essential-medicines-and-counterfeit-medi",
+"file": "ch24_01_essential-medicines-and-counterfeit-medicines.md",
+"name": "Essential Medicines and Counterfeit Medicines",
+"p0": 1028,
+"p1": 1039,
+"heads": [],
+"chars": 53743
+},
+{
+"ch": 24,
+"title": "Essential Medicines and Counterfeit Medicines",
+"dir": "24-essential-medicines-and-counterfeit-medi",
+"file": "ch24_02_counterfeit-medicines.md",
+"name": "Counterfeit medicines",
+"p0": 1039,
+"p1": 1040,
+"heads": [
+"COUNTERFEIT MEDICINES"
+],
+"chars": 4541
+},
+{
+"ch": 24,
+"title": "Essential Medicines and Counterfeit Medicines",
+"dir": "24-essential-medicines-and-counterfeit-medi",
+"file": "ch24_03_quality-control-in-drug-sector.md",
+"name": "Quality control in drug sector",
+"p0": 1040,
+"p1": 1040,
+"heads": [
+"QUALITY CONTROL IN DRUG SECTOR IN INDIA"
+],
+"chars": 2414
+},
+{
+"ch": 25,
+"title": "International Health",
+"dir": "25-international-health",
+"file": "ch25_01_international-health.md",
+"name": "International Health",
+"p0": 1041,
+"p1": 1045,
+"heads": [
+"WORLD HEALTH ORGANIZATION",
+"2. DEVELOPMENT OF COMPREHENSIVE HEALTH SERVICES",
+"3. FAMILY HEALTH",
+"4. ENVIRONMENTAL HEALTH",
+"5. HEALTH STATISTICS",
+"6. BIOMEDICAL RESEARCH"
+],
+"chars": 24855
+},
+{
+"ch": 25,
+"title": "International Health",
+"dir": "25-international-health",
+"file": "ch25_02_other-united-nations-agencies.md",
+"name": "Other United Nations agencies",
+"p0": 1045,
+"p1": 1047,
+"heads": [
+"OTHER UNITED NATIONS AGENCIES",
+"UNICEF",
+"UNDP",
+"WORLD BANK",
+"USAID",
+"THE COLOMBO PLAN",
+"SIDA",
+"DANIDA"
+],
+"chars": 13271
+},
+{
+"ch": 25,
+"title": "International Health",
+"dir": "25-international-health",
+"file": "ch25_03_non-governmental.md",
+"name": "Non-governmental",
+"p0": 1047,
+"p1": 1048,
+"heads": [
+"NON-GOVERNMENTAL AND OTHER AGENCIES",
+"CARE"
+],
+"chars": 9702
+}
+]

@@ -1,0 +1,183 @@
+[
+{
+"x0": 49,
+"x1": 530,
+"y0": 272,
+"y1": 343,
+"lines": [
+"  Health information is an integral part of the national",
+"health system. It is a basic tool of management and a key",
+"input for the progress of any society. A health information",
+"system is defined as :"
+]
+},
+{
+"x0": 49,
+"x1": 530,
+"y0": 379,
+"y1": 446,
+"lines": [
+"  \"a mechanism for the collection, processing, analysis and",
+"transmission of information required for organizing",
+"and operating health services, and also for research and",
+"training\" (1, 2)."
+]
+},
+{
+"x0": 49,
+"x1": 530,
+"y0": 481,
+"y1": 684,
+"lines": [
+"  The primary objective of a health information system is to",
+"provide reliable, relevant, up-to-date, adequate, timely and",
+"reasonably complete information for health managers at all",
+"levels (i.e., central, intermediate and local), and at the",
+"sharing of technical and scientific (including bibliographical)",
+"information by all health personnel participating in the",
+"health services of a country; and also to provide at periodic",
+"intervals, data that will show the general performance of the",
+"health services and to assist planners in studying their",
+"current functioning and trends in demand and work load."
+]
+},
+{
+"x0": 49,
+"x1": 530,
+"y0": 715,
+"y1": 896,
+"lines": [
+"  Unfortunately, it is still very difficult to get the",
+"information where it matters most – i.e., at the community",
+"level. It is conceded that no country at the present time has",
+"such a thoughtfully constructed system of health information",
+"in operation, but the concept is receiving much attention.",
+"The whole science of health statistics has undergone",
+"considerable changes in the past two decades (3). In 1973,",
+"the World Health Assembly stressed the need for complete",
+"reconstruction of the health information system."
+]
+},
+{
+"x0": 49,
+"x1": 530,
+"y0": 971,
+"y1": 1244,
+"lines": [
+"  There is more than a subtle semantic difference between",
+"\"data\", \"information\" and \"intelligence\". Data consists of",
+"discrete observations of attributes or events that carry little",
+"meaning when considered alone; data as collected from",
+"operating health care systems or institutions are inadequate",
+"for planning. Data need to be transformed into",
+"information by reducing them, summarizing them and",
+"adjusting them for variations, such as the age and sex",
+"composition of the population so that comparisons over",
+"time and place are possible. It is the transformation of",
+"information through integration and processing with",
+"experience and perceptions based on social and political",
+"values that produces intelligence (4)."
+]
+},
+{
+"x0": 49,
+"x1": 530,
+"y0": 1274,
+"y1": 1363,
+"lines": [
+"  Data that are not transformed into information, and",
+"information that is not transformed into intelligence to",
+"guide decision-makers, policy-makers, planners,",
+"administrators and health care personnel themselves, are of",
+"little value."
+]
+},
+{
+"x0": 564,
+"x1": 1100,
+"y0": 330,
+"y1": 380,
+"lines": [
+"  A WHO Expert Committee (5) identified the following",
+"requirements to be satisfied by the health information",
+"systems :"
+]
+},
+{
+"x0": 564,
+"x1": 1100,
+"y0": 407,
+"y1": 664,
+"lines": [
+"  (1) The system should be population-based;",
+"  (2) The system should avoid the unnecessary",
+"    agglomeration of data;",
+"  (3) The system should be problem-oriented;",
+"  (4) The system should employ functional and",
+"    operational terms (e.g., episodes of illness,",
+"    treatment regimens, laboratory tests);",
+"  (5) The system should express information briefly and",
+"    imaginatively (e.g., tables, charts, percentages);",
+"    and",
+"  (6) The system should make provision for the feed-",
+"    back of data."
+]
+},
+{
+"x0": 564,
+"x1": 1100,
+"y0": 738,
+"y1": 805,
+"lines": [
+"  The health information system is composed of several",
+"related subsystems. A comprehensive health information",
+"system requires information and indicators on the",
+"following subjects (6) :"
+]
+},
+{
+"x0": 564,
+"x1": 1100,
+"y0": 834,
+"y1": 1052,
+"lines": [
+"  (1) demography and vital events;",
+"  (2) environmental health statistics;",
+"  (3) health status : mortality, morbidity, disability, and",
+"    quality of life;",
+"  (4) health resources : facilities, beds, manpower;",
+"  (5) Utilization and non-utilization of health services :",
+"    attendance, admissions, waiting lists;",
+"  (6) indices of outcome of medical care; and",
+"  (7) financial statistics (cost, expenditure) related to",
+"    the particular objective."
+]
+},
+{
+"x0": 564,
+"x1": 1100,
+"y0": 1126,
+"y1": 1150,
+"lines": [
+"  The important uses to which health information may be",
+"applied are :"
+]
+},
+{
+"x0": 564,
+"x1": 1100,
+"y0": 1179,
+"y1": 1365,
+"lines": [
+"  (1) to measure the health status of the people and to",
+"    quantify their health problems and medical and",
+"    health care needs;",
+"  (2) for local, national and international comparisons",
+"    of health status. For such comparisons the data",
+"    need to be subjected to rigorous standardization",
+"    and quality control;",
+"  (3) for planning, administration and effective",
+"    management of health services and programmes;"
+]
+}
+]

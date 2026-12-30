@@ -1,0 +1,1145 @@
+{
+"chapters": [
+[
+1,
+"Man and Medicine: Towards Health for All",
+1
+],
+[
+2,
+"Concept of Health and Disease",
+13
+],
+[
+3,
+"Principles of Epidemiology and Epidemiologic Methods",
+60
+],
+[
+4,
+"Screening for Disease",
+151
+],
+[
+5,
+"Epidemiology of Communicable Diseases",
+159
+],
+[
+6,
+"Epidemiology of Chronic Non-communicable Diseases and Conditions",
+421
+],
+[
+7,
+"Health Programmes in India",
+481
+],
+[
+8,
+"Demography and Family Planning",
+566
+],
+[
+9,
+"Preventive Medicine in Obstetrics, Paediatrics and Geriatrics",
+608
+],
+[
+10,
+"Health Care of the Community",
+706
+],
+[
+11,
+"Nutrition and Health",
+737
+],
+[
+12,
+"Medicine and Social Sciences",
+799
+],
+[
+13,
+"Tribal Health in India",
+836
+],
+[
+14,
+"Sustainable Development Goals",
+840
+],
+[
+15,
+"Environment and Health",
+848
+],
+[
+16,
+"Hospital Waste Management",
+931
+],
+[
+17,
+"Disaster Management",
+937
+],
+[
+18,
+"Occupational Health",
+946
+],
+[
+19,
+"Genetics and Health",
+963
+],
+[
+20,
+"Mental Health",
+973
+],
+[
+21,
+"Health Information and Basic Medical Statistics",
+983
+],
+[
+22,
+"Communication for Health Education",
+998
+],
+[
+23,
+"Health Planning and Management",
+1012
+],
+[
+24,
+"Essential Medicines and Counterfeit Medicines",
+1028
+],
+[
+25,
+"International Health",
+1041
+]
+],
+"topics": {
+"3": [
+[
+"Aims of Epidemiology",
+61
+],
+[
+"Epidemiological approach",
+62
+],
+[
+"Measurement of mortality",
+64
+],
+[
+"Rates and ratios",
+65
+],
+[
+"Measurement of morbidity",
+68
+],
+[
+"Epidemiologic methods",
+70
+],
+[
+"Descriptive epidemiology",
+71
+],
+[
+"Analytical epidemiology",
+78
+],
+[
+"Cohort study",
+83
+],
+[
+"Experimental epidemiology",
+88
+],
+[
+"Association and causation",
+95
+],
+[
+"Uses of epidemiology",
+99
+],
+[
+"Infectious disease epidemiology",
+100
+],
+[
+"Disease transmission",
+102
+],
+[
+"Immunity",
+109
+],
+[
+"Immunizing agents",
+111
+],
+[
+"Cold chain",
+116
+],
+[
+"Open Vial Policy",
+121
+],
+[
+"Adverse events after immunization",
+123
+],
+[
+"Disease prevention and control",
+131
+],
+[
+"Immunization schedule",
+135
+],
+[
+"Disinfection",
+140
+],
+[
+"Investigation of an epidemic",
+147
+]
+],
+"4": [
+[
+"Concept of screening",
+151
+],
+[
+"Uses of screening",
+152
+],
+[
+"Criteria for screening",
+153
+],
+[
+"Sensitivity and specificity",
+155
+],
+[
+"Problems of the borderline",
+157
+]
+],
+"5": [
+[
+"Smallpox",
+159
+],
+[
+"Chickenpox",
+161
+],
+[
+"Measles",
+164
+],
+[
+"Rubella",
+169
+],
+[
+"Mumps",
+170
+],
+[
+"Influenza",
+172
+],
+[
+"Diphtheria",
+178
+],
+[
+"Whooping cough",
+182
+],
+[
+"Meningococcal meningitis",
+184
+],
+[
+"Acute respiratory infections",
+185
+],
+[
+"SARS",
+191
+],
+[
+"COVID-19",
+192
+],
+[
+"Tuberculosis",
+207
+],
+[
+"Poliomyelitis",
+244
+],
+[
+"Viral hepatitis",
+252
+],
+[
+"Acute diarrhoeal diseases",
+267
+],
+[
+"Cholera",
+275
+],
+[
+"Typhoid fever",
+281
+],
+[
+"Food poisoning",
+285
+],
+[
+"Amoebiasis",
+288
+],
+[
+"Ascariasis",
+290
+],
+[
+"Hookworm infection",
+290
+],
+[
+"Dracunculiasis",
+293
+],
+[
+"Dengue syndrome",
+293
+],
+[
+"Malaria",
+305
+],
+[
+"Lymphatic Filariasis",
+322
+],
+[
+"Zika Virus Disease",
+328
+],
+[
+"Rabies",
+329
+],
+[
+"Yellow fever",
+335
+],
+[
+"Nipah virus infection",
+337
+],
+[
+"Japanese encephalitis",
+338
+],
+[
+"KFD",
+342
+],
+[
+"Chikungunya fever",
+343
+],
+[
+"Brucellosis",
+344
+],
+[
+"Leptospirosis",
+345
+],
+[
+"Plague",
+347
+],
+[
+"Human salmonellosis",
+352
+],
+[
+"Rickettsial zoonoses",
+353
+],
+[
+"Scrub typhus",
+354
+],
+[
+"Murine typhus",
+354
+],
+[
+"Tick typhus",
+355
+],
+[
+"Q Fever",
+355
+],
+[
+"Taeniasis",
+356
+],
+[
+"Hydatid disease",
+357
+],
+[
+"Leishmaniasis",
+359
+],
+[
+"Trachoma",
+363
+],
+[
+"Tetanus",
+365
+],
+[
+"Leprosy",
+369
+],
+[
+"STD",
+387
+],
+[
+"Yaws",
+398
+],
+[
+"AIDS",
+400
+],
+[
+"Emerging and re-emerging infectious diseases",
+414
+],
+[
+"Hospital acquired infections",
+418
+]
+],
+"6": [
+[
+"Cardiovascular diseases",
+425
+],
+[
+"Coronary heart disease",
+427
+],
+[
+"Hypertension",
+433
+],
+[
+"Stroke",
+438
+],
+[
+"Rheumatic heart disease",
+440
+],
+[
+"Cancer",
+443
+],
+[
+"Diabetes",
+454
+],
+[
+"Obesity",
+460
+],
+[
+"Blindness",
+465
+],
+[
+"Oral diseases",
+468
+],
+[
+"Accidents and Injuries",
+470
+]
+],
+"1": [
+[
+"Dawn of scientific medicine",
+5
+],
+[
+"Medical revolution",
+9
+]
+],
+"2": [
+[
+"Definition of health",
+14
+],
+[
+"Determinants of health",
+18
+],
+[
+"Ecology of health",
+21
+],
+[
+"Health and development",
+23
+],
+[
+"Indicators of health",
+24
+],
+[
+"Special indicators series",
+28
+],
+[
+"Health service philosophies",
+36
+],
+[
+"Concept of disease",
+39
+],
+[
+"Natural history of disease",
+41
+],
+[
+"Concepts of control",
+46
+],
+[
+"Concepts of prevention",
+47
+],
+[
+"Changing pattern of disease",
+51
+],
+[
+"Population medicine",
+53
+],
+[
+"Disease classification",
+57
+]
+],
+"7": [
+[
+"Elimination of lymphatic filariasis",
+488
+],
+[
+"National leprosy",
+490
+],
+[
+"National TB elimination programme",
+495
+],
+[
+"Management of drug resistant TB",
+500
+],
+[
+"National AIDS control programme",
+504
+],
+[
+"National programme for control of blindness",
+514
+],
+[
+"Iodine deficiency disorders",
+516
+],
+[
+"Immunization programme",
+517
+],
+[
+"National health mission",
+521
+],
+[
+"National rural health mission",
+526
+],
+[
+"Reproductive and child health programme",
+529
+],
+[
+"Janani suraksha yojana",
+532
+],
+[
+"Criteria for admission to NBSU",
+537
+],
+[
+"Newborn and child care",
+545
+],
+[
+"India newborn action plan",
+547
+],
+[
+"National programme for healthcare of the elderly",
+551
+],
+[
+"National tobacco control programme",
+555
+],
+[
+"Integrated disease surveillance project",
+556
+],
+[
+"Ayushman bharat programme",
+558
+],
+[
+"National water supply and sanitation programme",
+560
+]
+],
+"8": [
+[
+"Demographic trends in India",
+568
+],
+[
+"Fertility",
+574
+],
+[
+"Family planning",
+578
+],
+[
+"Contraceptive methods",
+580
+],
+[
+"Intra-uterine devices",
+582
+],
+[
+"Hormonal contraceptives",
+586
+],
+[
+"Depot formulations",
+589
+],
+[
+"Post-conceptional methods",
+591
+],
+[
+"Miscellaneous",
+593
+],
+[
+"Terminal methods",
+595
+],
+[
+"Delivery system",
+599
+],
+[
+"Sociology of family planning",
+604
+]
+],
+"9": [
+[
+"Antenatal care",
+611
+],
+[
+"Intranatal care",
+617
+],
+[
+"Care of children",
+619
+],
+[
+"Neonatal screening",
+623
+],
+[
+"Feeding of infants",
+628
+],
+[
+"Growth and development",
+630
+],
+[
+"The growth chart",
+634
+],
+[
+"Child health problems",
+639
+],
+[
+"Rights of the women and children",
+641
+],
+[
+"Delivering the MCH services",
+646
+],
+[
+"Indicators of MCH care",
+649
+],
+[
+"Stillbirth rate",
+655
+],
+[
+"Perinatal mortality rate",
+656
+],
+[
+"Neonatal mortality rate",
+657
+],
+[
+"Infant mortality rate",
+660
+],
+[
+"1-4 year mortality rate",
+664
+],
+[
+"Child survival index",
+669
+],
+[
+"School health service",
+671
+],
+[
+"Handicapped children",
+675
+],
+[
+"Behaviour problems",
+679
+],
+[
+"Social welfare programmes",
+687
+],
+[
+"Preventive medicine and geriatrics",
+691
+],
+[
+"Annexure A",
+694
+]
+],
+"10": [
+[
+"Health for all",
+708
+],
+[
+"Health care delivery",
+709
+],
+[
+"Health care systems",
+714
+],
+[
+"Indian public health standards",
+716
+],
+[
+"Job description of members",
+726
+],
+[
+"Health insurance",
+733
+]
+],
+"11": [
+[
+"Carbohydrates",
+742
+],
+[
+"Vitamins",
+744
+],
+[
+"B group of vitamins",
+747
+],
+[
+"Minerals",
+750
+],
+[
+"Nutritional profiles of principal foods",
+755
+],
+[
+"Nutritional requirements",
+760
+],
+[
+"Dietary goals",
+768
+],
+[
+"Nutritional problems in public health",
+768
+],
+[
+"Nutritional factors in selected diseases",
+776
+],
+[
+"Nutritional surveillance",
+781
+],
+[
+"Food hygiene",
+785
+],
+[
+"Food toxicants",
+787
+],
+[
+"Community nutrition programmes",
+791
+],
+[
+"Annexure",
+795
+]
+],
+"12": [
+[
+"Concepts in sociology",
+801
+],
+[
+"Psychology",
+804
+],
+[
+"Personality",
+809
+],
+[
+"Social psychology",
+811
+],
+[
+"The family",
+813
+],
+[
+"Cultural factors in health and disease",
+817
+],
+[
+"The community",
+819
+],
+[
+"Hospital sociology",
+822
+],
+[
+"Social agencies",
+829
+],
+[
+"Economics",
+830
+]
+],
+"15": [
+[
+"Water pollution",
+853
+],
+[
+"Purification of water",
+854
+],
+[
+"Water quality",
+862
+],
+[
+"Surveillance of drinking water quality",
+868
+],
+[
+"Air",
+874
+],
+[
+"Ventilation",
+881
+],
+[
+"Noise",
+884
+],
+[
+"Radiation",
+886
+],
+[
+"Meteorological environment",
+888
+],
+[
+"Housing",
+893
+],
+[
+"Disposal of wastes",
+896
+],
+[
+"Excreta disposal",
+899
+],
+[
+"Modern sewage treatment",
+905
+],
+[
+"Medical entomology",
+910
+],
+[
+"Mosquito",
+911
+],
+[
+"Houseflies",
+916
+],
+[
+"Sandflies",
+917
+],
+[
+"Fleas",
+920
+],
+[
+"Ticks and mites",
+922
+],
+[
+"Insecticides",
+925
+],
+[
+"Rodents",
+928
+]
+],
+"18": [
+[
+"Occupational hazards",
+947
+],
+[
+"Occupational diseases",
+948
+],
+[
+"Occupational cancer",
+951
+],
+[
+"Measures for health protection of workers",
+954
+],
+[
+"Legislation",
+958
+],
+[
+"Occupational health in India",
+961
+]
+],
+"19": [
+[
+"Mendelian diseases",
+965
+],
+[
+"Multifactorial disorders",
+968
+],
+[
+"Preventive and social measures",
+970
+]
+],
+"20": [
+[
+"Alcoholism and drug dependence",
+976
+]
+],
+"21": [
+[
+"Elementary statistical methods",
+987
+],
+[
+"Measures of dispersion",
+992
+],
+[
+"Tests of significance",
+994
+]
+],
+"22": [
+[
+"Health communication",
+1000
+],
+[
+"Contents of health education",
+1004
+],
+[
+"Practice of health education",
+1007
+]
+],
+"23": [
+[
+"Management",
+1014
+],
+[
+"National health policy",
+1017
+],
+[
+"Health planning in India",
+1018
+],
+[
+"Health system in India",
+1020
+],
+[
+"Rural development",
+1023
+],
+[
+"Evaluation of health services",
+1024
+]
+],
+"24": [
+[
+"Counterfeit medicines",
+1039
+],
+[
+"Quality control in drug sector",
+1040
+]
+],
+"25": [
+[
+"Other United Nations agencies",
+1045
+],
+[
+"Non-governmental",
+1047
+]
+],
+"17": [
+[
+"Man-made disasters",
+944
+]
+]
+},
+"abbrev": 1049,
+"index": 1051,
+"last": 1060,
+"dup": [
+1013
+]
+}
